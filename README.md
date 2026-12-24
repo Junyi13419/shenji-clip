@@ -367,58 +367,6 @@ Measured on an Apple Silicon Mac (LLM cost estimated with `qwen-plus`; excludes 
 
 ---
 
-## Sponsor ❤️
-
-<p>
-  <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><img src="docs/sponsors/modelgo-banner-en.jpg" alt="ModelGo" width="100%"></a>
-</p>
-
-<p>Thanks to <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a> for flagship sponsoring SHENJI剪辑! <strong>ModelGo</strong> is an all-in-one AI model gateway for developers, teams, and enterprises — offering Claude, GPT, Gemini, DeepSeek, and the latest image, audio, and video multimodal models. Compatible with both OpenAI and Anthropic protocols with <strong>99.99% uptime</strong>, 24/7 engineering support, per-call billing visibility, and budget spend caps.</p>
-
-<p>🎁 Sign up via this <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>exclusive SHENJI剪辑 link</strong></a> for <strong>40% off DeepSeek V4.1 Flash</strong> and up to <strong>$25 bonus credit</strong> on your first top-up · <a href="docs/MODELGO_SETUP.en.md">Setup Guide</a></p>
-
-<table>
-  <tr>
-    <td align="center" width="140">
-      <a href="https://metaso.cn/minimax-h3/?s=shenjiclip"><img src="docs/sponsors/metaso.png" alt="MetaSota" width="96"></a><br>
-      <a href="https://metaso.cn/minimax-h3/?s=shenjiclip"><strong>MetaSota</strong></a>
-    </td>
-    <td>
-      <strong>Video Generation API · MetaSota (秘塔科技)</strong><br>
-      <strong>[MiniMax H3]</strong> High-value video generation backed by <strong>8,000 GPUs</strong>: from <strong>¥0.01/sec (768P)</strong> and <strong>¥0.016/sec (1080P)</strong>. Supports direct <strong>30-second</strong> video output with OpenAI-compatible API and ComfyUI integration — cheaper than self-hosting.<br>
-      <strong>[HappyWan]</strong> Limited-time offer: <strong>42% off</strong>!<br>
-      🎁 Sign up via this <a href="https://metaso.cn/minimax-h3/?s=shenjiclip"><strong>exclusive SHENJI剪辑 link</strong></a> to claim free starter credits and exclusive discounts.
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="140">
-      <a href="https://cogfoundry.ai/?from=shenjiclip"><img src="docs/sponsors/cogfoundry.png" alt="CogFoundry" width="84"></a><br>
-      <a href="https://cogfoundry.ai/?from=shenjiclip"><strong>CogFoundry</strong></a>
-    </td>
-    <td>
-      <strong>CogFoundry</strong> is a Singapore-based, production-grade AI execution platform that gives developers and teams single-key access to leading text, image, video, and audio models, with built-in queue and rate-limit scheduling. We are building the foundation to turn AI capabilities into repeatable, predictable outcomes.<br>
-      🎁 <strong>Exclusive perk for SHENJI剪辑 users:</strong> Sign up via this <a href="https://cogfoundry.ai/?from=shenjiclip"><strong>exclusive link</strong></a> to claim a <strong>$1 welcome bonus</strong> and unlock our limited-time Launch Offer — <strong>5% bonus credit</strong> on your first top-up, <strong>0% platform fee</strong>, and <strong>no top-up minimum</strong>.
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="140">
-      <a href="https://go.apimart.ai/tw-shenjiclip"><img src="docs/sponsors/apimart.png" alt="APIMart" width="88"></a><br>
-      <a href="https://go.apimart.ai/tw-shenjiclip"><strong>APIMart</strong></a>
-    </td>
-    <td>
-      Thanks to <strong>APIMart</strong> for sponsoring SHENJI剪辑! <strong>APIMart</strong> is a low-cost API platform for AI image &amp; video generation — GPT-Image-2 from <strong>$0.006/image</strong> (<strong>160+</strong> images per dollar). One async API covers both image and video: submit a task, get an ID, fetch results via polling or callback. Batch tens of thousands of images without timeouts and switch models without changing code. Pay-as-you-go with no monthly fee — <a href="https://go.apimart.ai/tw-shenjiclip">sign up here</a>.
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="140">
-      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><img src="docs/sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
-      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><strong>SSY Cloud</strong></a>
-    </td>
-    <td>
-      Thanks to <strong>SSY Cloud (胜算云)</strong> for sponsoring SHENJI剪辑! <strong>SSY Cloud</strong> is an all-in-one OpenAI-compatible AI model router gateway — one API key unlocks leading language, vision, image, and video models, with the endpoint pre-configured in SHENJI剪辑. Sign up via this <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑">SHENJI剪辑 referral link</a> to receive <strong>¥5 free credit</strong>.
-    </td>
-  </tr>
-</table>
 
 ### Open-Source Infrastructure & Supporters
 
