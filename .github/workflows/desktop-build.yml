@@ -354,14 +354,16 @@ jobs:
         if: ${{ !cancelled() }}
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.8.2
-          name: SHENJI剪辑 v1.8.2
+          tag_name: v1.8.3
+          name: SHENJI剪辑 v1.8.3
           body: |
             由本仓库 GitHub Actions 自动构建并附加的安装包。
             - macOS (Apple Silicon) .dmg：未做 Apple 公证，首次打开请右键 → 打开
             - Windows x64 .exe：未做代码签名，SmartScreen 提示时点「更多信息 → 仍要运行」
           files: |
             src-tauri/target/release/bundle/macos/*.dmg
+            src-tauri/target/release/bundle/macos/*.app.tar.gz
+            src-tauri/target/release/bundle/macos/*.app.tar.gz.sig
           fail_on_unmatched_files: false
 
       - name: Upload macOS platform QA marker
@@ -727,10 +729,11 @@ jobs:
         if: ${{ !cancelled() }}
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.8.2
-          name: SHENJI剪辑 v1.8.2
+          tag_name: v1.8.3
+          name: SHENJI剪辑 v1.8.3
           files: |
             src-tauri/target/release/bundle/nsis/*-setup.exe
+            src-tauri/target/release/bundle/nsis/*-setup.exe.sig
           fail_on_unmatched_files: false
 
       - name: Upload Windows platform QA marker
