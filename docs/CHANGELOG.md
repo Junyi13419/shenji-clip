@@ -5,6 +5,19 @@
 格式基于 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.0.0/)，
 项目遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [1.8.3] - 2026-12-24
+
+### 要点
+
+- **应用内自动更新上线**：更新清单使用本仓库自有 Minisign 密钥签名，安装 1.8.2 及更早版本的用户此后可以直接在应用内收到并安装新版本
+- **更新源双通道**：优先读取官网 `https://1985.bbroot.com/updates/latest.json`，回退到 GitHub Release 的 `latest.json`
+- **安装包签名状态不变**：macOS 仍为 ad-hoc 签名且未公证（首次打开右键 →「打开」），Windows 仍未做代码签名（SmartScreen 拦一次）
+
+#### English
+
+- **In-app auto-update enabled**: update manifests are signed with the project's own Minisign key, so users on 1.8.2 and earlier can update from inside the app
+- **Dual update endpoints**: prefers `https://1985.bbroot.com/updates/latest.json`, falls back to the GitHub release `latest.json`
+- **Installer signing unchanged**: macOS builds stay ad-hoc signed and not notarized; Windows installers stay unsigned
 ## [未发布]
 
 _（本周尚无改动）_
