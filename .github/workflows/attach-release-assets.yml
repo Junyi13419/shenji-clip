@@ -1,0 +1,62 @@
+name: Attach Release Assets
+
+# One-off repair path: re-attach installers that a build run uploaded as CI
+# artifacts but that did not make it onto the GitHub Release (name mismatch or a
+# narrow `files:` glob). Pulls the artifacts from the source run and uploads them
+# under the exact file names the updater manifest (latest.json) points at.
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to attach to (e.g. v1.8.3)"
+        required: true
+      source_run_id:
+        description: "Run id that produced shenjiclip-desktop-* artifacts"
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download macOS artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: shenjiclip-desktop-macos-arm64
+          path: mac
+          run-id: ${{ inputs.source_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Download Windows artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: shenjiclip-desktop-windows-x64
+          path: win
+          run-id: ${{ inputs.source_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Normalize file names
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          dmg=$(find mac -type f -name '*.dmg' | head -1 || true)
+          tgz=$(find mac -type f -name '*.app.tar.gz' | head -1 || true)
+          exe=$(find win -type f -name '*-setup.exe' | head -1 || true)
+          [ -n "$dmg" ] && cp "$dmg" "out/ShenjiClip_${TAG#v}_aarch64.dmg"
+          [ -n "$tgz" ] && cp "$tgz" "out/ShenjiClip.Desktop_${TAG#v}_aarch64.app.tar.gz"
+          [ -n "$exe" ] && cp "$exe" "out/ShenjiClip_${TAG#v}_x64-setup.exe"
+          ls -la out
+          test -n "$exe"
+        env:
+          TAG: ${{ inputs.tag }}
+
+      - name: Attach to release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.tag }}
+          files: out/*
+          fail_on_unmatched_files: true
