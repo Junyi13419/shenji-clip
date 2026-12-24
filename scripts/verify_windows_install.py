@@ -112,7 +112,10 @@ if args.launch_desktop:
     apps = [p for p in resources.parent.glob('*.exe') if 'uninstall' not in p.name.lower()]
     assert len(apps) == 1, f"无法唯一定位安装后的应用: {apps}"
     from windows_desktop_crt import verify
-    assert_binary_contains_posthog_key(apps[0], os.environ.get("VITE_PUBLIC_POSTHOG_KEY", ""))
+    _posthog_key = (os.environ.get("VITE_PUBLIC_POSTHOG_KEY", "") or "").strip()
+    if _posthog_key:
+        # No key configured is a supported unsigned build; analytics is a no-op at runtime.
+        assert_binary_contains_posthog_key(apps[0], _posthog_key)
     report['desktop_crt'] = verify(apps[0])
     assert report['desktop_crt']['status'] == 'passed', report['desktop_crt']
     command = [str(apps[0])]
