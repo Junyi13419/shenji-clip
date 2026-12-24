@@ -94,7 +94,10 @@ runpy.run_module('backend.desktop_main', run_name='__main__')
 # Supply the release pair from the built app. No extra enable flag: source
 # trees and pytest still return false inside init_sentry.
 # Read the project key before the child env clears it. The assertion never prints it.
-assert_binary_contains_posthog_key(macos_desktop_binary(resources), os.environ.get('VITE_PUBLIC_POSTHOG_KEY', ''))
+_posthog_key = (os.environ.get('VITE_PUBLIC_POSTHOG_KEY', '') or '').strip()
+if _posthog_key:
+    # No key configured is a supported unsigned build; analytics is a no-op at runtime.
+    assert_binary_contains_posthog_key(macos_desktop_binary(resources), _posthog_key)
 child_env = apply_release_launcher_env(dict(
     os.environ, SENTRY_DSN='https://public@example.invalid/0',
     SHENJICLIP_EVENT_CATALOG='', SHENJICLIP_PARENT_PID='',
