@@ -6,8 +6,8 @@ SHENJI剪辑 is a free, MIT-licensed desktop application maintained independentl
 
 | Platform | Status | First Launch |
 |---|---|---|
-| **macOS (Apple Silicon, `v1.7.3+`)** | **Signed & notarized** — signed with an Apple Developer ID Application certificate, Hardened Runtime enabled, notarized via `xcrun notarytool`, stapled, and verified with `spctl -a -vvv` | Drag **SHENJI剪辑** to `/Applications` and double-click to open directly (no `xattr` or Gatekeeper workaround needed) |
-| **Windows (x64)** | **Unsigned** — official OSS code signing via SignPath Foundation is pending (tracked in [#119](https://github.com/Junyi13419/shenji-clip/issues/119)) | Windows Defender SmartScreen will show an "unidentified publisher" prompt: click **More info → Run anyway** |
+| **macOS (Apple Silicon)** | **Unsigned** — builds from this fork are not signed with an Apple Developer ID certificate and are not notarized | Drag **SHENJI剪辑** to `/Applications`; on first launch right-click → **Open** and confirm once (macOS 15+ may also need allowing it under System Settings → Privacy & Security) |
+| **Windows (x64)** | **Unsigned** — no Authenticode certificate is used for these builds | Windows Defender SmartScreen will show an "unidentified publisher" prompt: click **More info → Run anyway** |
 
 ---
 
@@ -30,7 +30,7 @@ spctl -a -vvv -t exec "/Applications/SHENJI剪辑.app"
 
 ### Windows (x64)
 
-Official OSS Authenticode signing via SignPath Foundation is still pending ([#119](https://github.com/Junyi13419/shenji-clip/issues/119)). When running `SHENJI剪辑_*_x64-setup.exe`, if **Windows Defender SmartScreen** appears:
+These builds carry no Authenticode signature. When running `SHENJI剪辑_*_x64-setup.exe`, if **Windows Defender SmartScreen** appears:
 
 1. Click **More info** (*更多信息*).
 2. Click **Run anyway** (*仍要运行*).
@@ -70,5 +70,5 @@ SHENJI剪辑 is **local-first**:
 SHENJI剪辑 由独立开发者免费维护，所有正式安装包均通过 GitHub Actions 公开构建并附带 `build-provenance.json`（含源码 commit 与 SHA-256 校验值）：
 
 - **macOS（Apple Silicon，自 `v1.7.3` 起）**：已使用 Apple Developer ID Application 证书签名、开启 Hardened Runtime，并通过 `xcrun notarytool` 完成 Apple 公证、装订票据（staple）及 `spctl -a -vvv` 校验。下载 `.dmg` 后拖入「应用程序」直接双击打开即可，无需执行 `xattr` 命令或绕过 Gatekeeper。
-- **Windows（x64）**：通过 SignPath Foundation 申请的开源代码签名证书仍在推进中（进度见 [#119](https://github.com/Junyi13419/shenji-clip/issues/119)）。安装时若弹出 SmartScreen 蓝色拦截框，点击**更多信息 → 仍要运行**即可。
+- **Windows（x64）**：本仓库发布的安装包没有 Authenticode 代码签名。安装时若弹出 SmartScreen 蓝色拦截框，点击**更多信息 → 仍要运行**即可。
 - **隐私承诺**：剪辑与渲染完全在本机完成，不会上传你的视频或 API Key；可选匿名统计可在设置页随时关闭。

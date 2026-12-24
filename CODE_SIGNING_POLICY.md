@@ -1,6 +1,6 @@
 # Code Signing Policy
 
-Free code signing **requested from** [SignPath.io](https://signpath.io) / [SignPath Foundation](https://signpath.org). Once the application is approved, Windows installers are signed by SignPath.io using a certificate issued in **SignPath Foundation's name**. Until then, published builds are **unsigned**.
+**Current status: unsigned.** No code-signing certificate or code-signing service (free or paid) is used for these builds. Windows installers carry no Authenticode signature and macOS builds are not signed with a Developer ID nor notarized, so SmartScreen and Gatekeeper warn once on first launch.
 
 ## Scope
 
