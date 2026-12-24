@@ -27,7 +27,7 @@
   <a href="https://1985.bbroot.com/en/"><img src="docs/images/download-button.svg" alt="Download 神☯机▪靐SHENJI" width="248" height="55"></a>&nbsp;&nbsp;
   
 </p>
-<p><sub>macOS (Homebrew): <code>brew install --cask shenjiclip</code></sub></p>
+<p><sub>macOS (Homebrew): <code>download the .dmg installer</code></sub></p>
 <!-- hero-cta:end -->
 
 [Watch finished clips](#examples) · [100+ Free Styles](https://1985.bbroot.com/en/templates/) · [Quick start](#quick-start) · [Docs](https://docs.1985.bbroot.com) · [Releases](https://github.com/Junyi13419/shenji-clip/releases/latest)
@@ -292,13 +292,13 @@ For [stream highlights](https://1985.bbroot.com/en/features/game-streams/), impo
 
 | Use case | Recommended setup | Requirements |
 | :--- | :--- | :--- |
-| **Desktop app (easiest)** | [Download 神☯机▪靐SHENJI](https://1985.bbroot.com/en/) or `brew install --cask shenjiclip` (macOS) | Apple Silicon macOS or Windows 10/11 x64 (Python &amp; FFmpeg bundled) |
+| **Desktop app (easiest)** | [Download 神☯机▪靐SHENJI](https://1985.bbroot.com/en/) or `download the .dmg installer` (macOS) | Apple Silicon macOS or Windows 10/11 x64 (Python &amp; FFmpeg bundled) |
 | **AI agents / CLI / MCP** | `uvx shenjiclip-mcp` or `npx skills add Junyi13419/shenji-clip` | Python 3.10+ (3.11 recommended) &amp; FFmpeg |
 | **Self-hosted / Linux / Intel Mac** | `docker compose up -d --build` | Docker &amp; Compose v2 |
 
 ### 1. Desktop App
 
-1. **macOS (Apple Silicon):** run `brew install --cask shenjiclip` (official Homebrew Cask), or visit the **[神☯机▪靐SHENJI website](https://1985.bbroot.com/en/)** to download the **macOS** or **Windows** installer. For previous versions or checksums, see [GitHub Releases](https://github.com/Junyi13419/shenji-clip/releases).
+1. **macOS (Apple Silicon):** run `download the .dmg installer` (official Homebrew Cask), or visit the **[神☯机▪靐SHENJI website](https://1985.bbroot.com/en/)** to download the **macOS** or **Windows** installer. For previous versions or checksums, see [GitHub Releases](https://github.com/Junyi13419/shenji-clip/releases).
 2. Open **Settings**, pick a cloud provider (or start Ollama / LM Studio), test the connection, and save — or click **Watch a sample** with no API key.
 3. Paste a video link, drop a file, or switch to **Live Replay** to connect OBS or import a stream recording. Pick your platforms and click **Generate**.
 
