@@ -1,6 +1,6 @@
 # Code Signing Policy
 
-Free code signing provided by [SignPath.io](https://signpath.io), certificate by [SignPath Foundation](https://signpath.org).
+Free code signing **requested from** [SignPath.io](https://signpath.io) / [SignPath Foundation](https://signpath.org). Once the application is approved, Windows installers are signed by SignPath.io using a certificate issued in **SignPath Foundation's name**. Until then, published builds are **unsigned**.
 
 ## Scope
 
