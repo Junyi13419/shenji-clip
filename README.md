@@ -304,7 +304,7 @@ For [stream highlights](https://1985.bbroot.com/en/features/game-streams/), impo
 
 > **New to 神☯机▪靐SHENJI?** Follow the **[2-Minute Desktop Quickstart (with UI GIFs) →](docs/QUICKSTART.en.md)** — step-by-step setup with zero paid configuration needed.
 
-> Installers are built publicly on GitHub Actions (`Desktop Build`) with `build-provenance.json` SHA-256 verification. **macOS (Apple Silicon)** is Apple Developer ID signed &amp; notarized — drag to Applications and double-click to open directly. **Windows x64** is currently unsigned: click **More info → Run anyway** on SmartScreen. See **[Code Signing &amp; Verification Guide](docs/CODE_SIGNING.md)** and **[Code Signing Policy](CODE_SIGNING_POLICY.md)** (Windows signing tracked in [#119](https://github.com/Junyi13419/shenji-clip/issues/119)).
+> Installers are built publicly on GitHub Actions (`Desktop Build`) with `build-provenance.json` SHA-256 verification. **macOS (Apple Silicon)** builds produced by this fork are **not Apple-notarized** — on first launch, right-click the app in Finder and choose **Open**. **Windows x64** builds are also unsigned: click **More info → Run anyway** on SmartScreen. See **[Code Signing &amp; Verification Guide](docs/CODE_SIGNING.md)** and **[Code Signing Policy](CODE_SIGNING_POLICY.md)** (Windows signing tracked in [#119](https://github.com/Junyi13419/shenji-clip/issues/119)).
 
 ### 2. CLI &amp; MCP (Claude Code, Cursor, Codex, OpenCode &amp; scripts)
 
