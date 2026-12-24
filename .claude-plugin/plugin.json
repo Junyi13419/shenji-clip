@@ -1,0 +1,27 @@
+{
+  "name": "shenjiclip",
+  "version": "1.8.2",
+  "displayName": "ShenjiClip",
+  "description": "Agent skills and the official ShenjiClip MCP server for local-first AI clipping: turn long videos and links into ready-to-post shorts, covers, and publish kits.",
+  "author": {
+    "name": "Junyi13419",
+    "url": "https://github.com/Junyi13419"
+  },
+  "homepage": "https://1985.bbroot.com",
+  "repository": "https://github.com/Junyi13419/shenji-clip",
+  "license": "MIT",
+  "keywords": [
+    "shenjiclip",
+    "video",
+    "clips",
+    "short-form",
+    "mcp",
+    "tiktok",
+    "youtube-shorts",
+    "ffmpeg",
+    "agent-skills"
+  ],
+  "icon": "./packaging/mcpb/icon.png",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

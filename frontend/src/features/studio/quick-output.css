@@ -1,0 +1,7 @@
+/* ShenjiClip Studio Quick-Output — Domain Stylesheet Entrypoint (preserves exact cascade order) */
+@import './styles/quick-output-platform-feedback.css';
+@import './styles/quick-output-cover.css';
+@import './styles/quick-output-results.css';
+@import './styles/quick-output-style-picker.css';
+@import './styles/quick-output-launcher.css';
+@import './styles/smart-range.css';

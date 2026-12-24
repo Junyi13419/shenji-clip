@@ -1,0 +1,28 @@
+cask "shenjiclip" do
+  version "@VERSION@"
+  sha256 "@DMG_SHA@"
+
+  url "https://github.com/Junyi13419/shenji-clip/releases/download/v#{version}/ShenjiClip.Desktop_#{version}_aarch64.dmg"
+  name "ShenjiClip"
+  desc "Create video highlights and compilations with AI"
+  homepage "https://tianji55555.cc.cd/"
+
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
+  auto_updates true
+  depends_on arch: :arm64
+  depends_on macos: :ventura
+
+  app "ShenjiClip.app"
+
+  zap trash: [
+    "~/Library/Application Support/com.shenjiclip.desktop",
+    "~/Library/Caches/com.shenjiclip.desktop",
+    "~/Library/Logs/com.shenjiclip.desktop",
+    "~/Library/Preferences/com.shenjiclip.desktop.plist",
+    "~/Library/WebKit/com.shenjiclip.desktop",
+  ]
+end

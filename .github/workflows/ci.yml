@@ -1,0 +1,428 @@
+name: CI
+
+on:
+  workflow_call:
+  pull_request:
+  push:
+    branches:
+      - main
+      - master
+
+permissions:
+  contents: read
+
+jobs:
+  diagnostics:
+    name: Diagnostics SQL and recovery contracts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020  # v4
+        with:
+          node-version: "22.22.0"
+          cache: npm
+          cache-dependency-path: packaging/services/diagnostics-api/package-lock.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: "3.11"
+      - run: npm ci --prefix packaging/services/diagnostics-api
+      - run: python scripts/quality_gate.py --group diagnostics --report quality/diagnostics.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02  # v4
+        if: always()
+        with:
+          name: quality-diagnostics
+          path: quality/diagnostics.json
+          if-no-files-found: error
+
+  windows-runtime:
+    uses: ./.github/workflows/windows-asyncio.yml
+
+  contracts:
+    name: Release contract checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: "3.11"
+      - name: Versions, translations and acceptance gate regressions
+        run: python scripts/quality_gate.py --group contracts --report quality/contracts.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02  # v4
+        if: always()
+        with:
+          name: quality-contracts
+          path: quality/contracts.json
+          if-no-files-found: error
+
+  redline:
+    name: Redline contracts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install video test runtime
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-cjk
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -r packaging/requirements/requirements-test.txt
+
+      - name: Set up Node for redline frontend tests
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020  # v4
+        with:
+          node-version: "22.22.0"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install frontend dependencies
+        run: npm ci --prefix frontend
+
+      - name: Required red-line contracts (RL)
+        run: python scripts/quality_gate.py --group redline --report quality/redline.json
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02  # v4
+        if: always()
+        with:
+          name: quality-redline
+          path: quality/redline.json
+          if-no-files-found: error
+
+  backend-shards:
+    name: Backend tests (shard ${{ matrix.shard }}/4)
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install video test runtime
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-cjk
+          ffmpeg -version
+          ffprobe -version
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -r packaging/requirements/requirements-test.txt
+
+      - name: Set up Node for model settings round-trip tests
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020  # v4
+        with:
+          node-version: "22.22.0"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install frontend dependencies
+        run: npm ci --prefix frontend
+
+      - name: Report existing Python style debt (advisory)
+        if: matrix.shard == 1
+        continue-on-error: true
+        run: ruff check backend
+
+      - name: Blocking correctness and sharded backend suite (${{ matrix.shard }}/4)
+        env:
+          DASHSCOPE_API_KEY: test_api_key
+          LOG_FORMAT: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+        run: python scripts/quality_gate.py --group backend --shard ${{ matrix.shard }}/4 --exclude-redline --report quality/backend-shard-${{ matrix.shard }}.json
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02  # v4
+        if: always()
+        with:
+          name: quality-backend-shard-${{ matrix.shard }}
+          path: quality/backend-shard-${{ matrix.shard }}.json
+          if-no-files-found: error
+
+  backend-smoke:
+    name: Wheel and source launcher smoke
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install video test runtime
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-cjk
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -r packaging/requirements/requirements-test.txt
+
+      - name: Set up Node for source launcher
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020  # v4
+        with:
+          node-version: "22.22.0"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install frontend dependencies
+        run: npm ci --prefix frontend
+
+      - name: Installed wheel portrait framing smoke
+        run: |
+          pip wheel --no-deps --wheel-dir /tmp/shenjiclip-wheel .
+          python scripts/verify_python_wheel.py /tmp/shenjiclip-wheel/shenjiclip_mcp-*-py3-none-any.whl --video backend/assets/example/source.mp4 --report /tmp/shenjiclip-wheel/portrait-report.json
+
+      - name: Community board and feedback ingest checks
+        run: |
+          python3 scripts/test_community_board.py
+          python3 scripts/test_ingest_feedback.py
+
+      - name: Source launcher and scoped shutdown smoke
+        run: |
+          python -m venv --system-site-packages venv
+          cp env.example .env
+          ./scripts/ops/quick_start.sh
+          ./scripts/ops/status_shenjiclip.sh
+          ./scripts/ops/stop_shenjiclip.sh
+          if ./scripts/ops/status_shenjiclip.sh; then echo 'Stopped services incorrectly reported healthy'; exit 1; fi
+      - name: Source runtime logs on failure
+        if: failure()
+        run: cat logs/backend.log logs/frontend.log 2>/dev/null || true
+      - name: Clean up source smoke
+        if: always()
+        run: ./scripts/ops/stop_shenjiclip.sh || true
+
+  backend:
+    name: Backend tests
+    needs: [redline, backend-shards, backend-smoke]
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require all backend dependencies to succeed
+        env:
+          REDLINE_RESULT: ${{ needs.redline.result }}
+          SHARDS_RESULT: ${{ needs.backend-shards.result }}
+          SMOKE_RESULT: ${{ needs.backend-smoke.result }}
+        run: |
+          echo "redline=${REDLINE_RESULT} backend-shards=${SHARDS_RESULT} backend-smoke=${SMOKE_RESULT}"
+          if [ "${REDLINE_RESULT}" != "success" ] || [ "${SHARDS_RESULT}" != "success" ] || [ "${SMOKE_RESULT}" != "success" ]; then
+            echo "One or more required backend jobs did not succeed."
+            exit 1
+          fi
+
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: "3.11"
+
+      - name: Download sharded backend and redline quality reports
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093  # v4
+        with:
+          pattern: quality-*
+          path: quality
+          merge-multiple: true
+
+      - name: Verify 100% module coverage and merge quality/backend.json
+        run: |
+          python scripts/quality_gate.py \
+            --merge-reports \
+              quality/backend-shard-1.json \
+              quality/backend-shard-2.json \
+              quality/backend-shard-3.json \
+              quality/backend-shard-4.json \
+            --redline-report quality/redline.json \
+            --report quality/backend.json
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02  # v4
+        if: always()
+        with:
+          name: quality-backend
+          path: |
+            quality/backend.json
+            quality/redline.json
+          if-no-files-found: error
+
+  frontend:
+    name: Frontend checks
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020  # v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: "3.11"
+      - name: Blocking lint, types, tests and production build
+        working-directory: .
+        run: python scripts/quality_gate.py --group frontend --report quality/frontend.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02  # v4
+        if: always()
+        with:
+          name: quality-frontend
+          path: quality/frontend.json
+          if-no-files-found: error
+
+  # Guards the README's recommended `docker compose` path, which was broken for months
+  # without anything in CI noticing (issue #88): the image failed to build, the worker
+  # consumed the wrong queues, and a hardcoded localhost Redis check failed every project.
+  docker-smoke:
+    name: Docker compose smoke
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+
+      - name: Build image
+        run: docker compose build shenjiclip
+
+      - name: Start the default Compose stack
+        run: |
+          # Bind-mounted dirs are created root-owned by the daemon; the container runs as
+          # a non-root user, so pre-create them writable.
+          mkdir -p data logs uploads && chmod -R 777 data logs uploads
+          # A throwaway .env, the way DOCKER.md tells users to configure the LLM.
+          printf 'LLM_PROVIDER=openai\nOPENAI_BASE_URL=http://llm.example.test/v1\nAPI_MODEL_NAME=smoke-model\n' > .env
+          docker compose up -d --no-build
+
+      - name: Guarded installer child starts under container PID 1
+        run: |
+          docker compose run --rm --no-deps --entrypoint python shenjiclip -c '
+          import os, sys
+          from backend.services import pip_install
+          assert os.getpid() == 1
+          code, lines = pip_install.stream([sys.executable, "-c", "print(123)"], 10, 10)
+          assert code == 0 and lines == ["123"], (code, lines)
+          '
+
+      - name: Wait for API health
+        run: |
+          for i in $(seq 1 60); do
+            if curl -fsS http://localhost:8000/api/v1/health/ >/dev/null 2>&1; then
+              echo "API healthy after ${i} tries"; exit 0
+            fi
+            sleep 3
+          done
+          echo "API never became healthy"; exit 1
+
+      - name: Production frontend and API share the published origin
+        run: |
+          curl -fsS http://localhost:3000/ -o /tmp/shenjiclip-index.html
+          grep -q '<script' /tmp/shenjiclip-index.html
+          asset=$(python -c 'import re; print(re.search(r"src=\"(\./assets/[^\"]+\.js)\"", open("/tmp/shenjiclip-index.html").read())[1])')
+          curl -fsS "http://localhost:3000/${asset#./}" -o /dev/null
+          curl -fsS http://localhost:3000/api/v1/health/
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://localhost:3000/assets/not-found.js)" = 404
+
+      - name: yt-dlp is importable on the image's Python
+        run: docker compose exec -T shenjiclip python -m yt_dlp --version
+
+      - name: LLM settings from .env reach the single-kernel container
+        run: |
+          docker compose exec -T shenjiclip python - <<'EOF'
+          import os, sys
+          sys.path.insert(0, "/app")
+          from backend.core.llm_manager import LLMManager
+          info = LLMManager().get_current_provider_info()
+          assert info["provider"] == "openai", info
+          assert info["model"] == "smoke-model", info
+          assert info.get("base_url") == "http://llm.example.test/v1", info
+          assert info["available"] is True, info
+          print("OK", os.environ.get("HOSTNAME"), info)
+          EOF
+
+      - name: Single-kernel durable multi-task queue is active in Docker
+        run: |
+          python - <<'EOF'
+          import json, urllib.request
+          with urllib.request.urlopen("http://localhost:8000/api/v1/studio/readiness", timeout=10) as resp:
+              readiness = json.loads(resp.read().decode())
+          assert readiness.get("persistent_batch_import") is True, readiness
+          with urllib.request.urlopen("http://localhost:8000/api/v1/studio/import-queue", timeout=10) as resp:
+              assert resp.status == 200
+              queue = json.loads(resp.read().decode())
+          assert "batches" in queue and "counts" in queue and queue.get("coordinator") == "running", queue
+          print("Single-kernel durable queue verified:", queue.get("counts"))
+          EOF
+
+      - name: Dump logs on failure
+        if: failure()
+        run: docker compose logs --no-color
+
+      - name: Tear down
+        if: always()
+        run: docker compose down -v --remove-orphans
+
+  docker-dev-smoke:
+    name: Docker development compose smoke
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - name: Build development image
+        run: docker compose -f docker/docker-compose.dev.yml build shenjiclip-dev
+      - name: Start development services through compatibility entrypoint
+        run: ./docker/docker-start.sh dev --no-build
+      - name: Wait for both development servers and durable queue
+        run: |
+          for i in $(seq 1 90); do
+            if curl -fsS http://localhost:8000/api/v1/health/ >/dev/null 2>&1 && curl -fsS http://localhost:3000/ >/dev/null 2>&1; then break; fi
+            sleep 3
+          done
+          curl -fsS http://localhost:8000/api/v1/health/
+          curl -fsS http://localhost:3000/ >/dev/null
+          curl -fsS http://localhost:8000/api/v1/studio/import-queue >/dev/null
+          for i in $(seq 1 20); do
+            if ./docker/docker-status.sh dev >/dev/null 2>&1; then break; fi
+            sleep 2
+          done
+          ./docker/docker-status.sh dev
+      - name: Stop through compatibility entrypoint
+        run: |
+          ./docker/docker-stop.sh dev
+          if ./docker/docker-status.sh dev; then echo 'Stopped containers incorrectly reported healthy'; exit 1; fi
+      - name: Dump logs on failure
+        if: failure()
+        run: docker compose -f docker/docker-compose.dev.yml logs --no-color
+      - name: Tear down CI resources
+        if: always()
+        run: docker compose -f docker/docker-compose.dev.yml down -v --remove-orphans

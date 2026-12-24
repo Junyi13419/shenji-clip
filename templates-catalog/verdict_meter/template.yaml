@@ -1,0 +1,48 @@
+id: verdict_meter
+version: 2
+name: { zh: "红黑裁判", en: "Verdict Bar" }
+fit:
+  formats: {vlog: 1.0, sit_down_interview: 0.95, podcast_studio: 0.9, keynote_stage: 0.9}
+  needs_face: false
+canvas: {aspects: [portrait], overlay_px: [1080, 1920], fps: 30}
+base:
+  framing: window
+  face_y: 0.45
+  head_zone: [656, 1264]
+  zoom:
+    mode: creep
+    creep: 0.0
+  transitions: {broll: none, max: 0}
+  grade: "eq=contrast=1.05:saturation=1.02"
+  picture_layout: fit
+overlay:
+  entry: index.html
+  slots:
+    hook: {top: 228, alt_top: 228}
+    subtitle: {top: 1350, max_rows: 2}
+  safe_area: tiktok
+  limits: {emphasis_gap_s: 2.5}
+fields:
+  required: [title_lines, cues]
+  optional: [kicker, emphasis, speakers]
+audio: {bgm: none}
+cover: {layout: street_9x16, from_overlay: true}
+caption_layout:
+  font_px: 33
+  inset_px: 124
+  source_limit: 38
+  paging_mode: phrase
+  bilingual_align: synced
+  strip_speaker_prefix: true
+  en_key_propagates: false
+  burn_cover_title: true
+  keep_punctuation: true
+meta:
+  desc: {zh: "宽屏实测取景框，只给原文明确标出的结论盖章", en: "A widescreen test monitor stamps only explicitly supplied verdicts"}
+  tags: [review, verdict, myth, tech, animated]
+  category: knowledge
+  order: 74
+  package_version: "1.2.0"
+  author: ShenjiClip
+  preview_layout: fit
+qa: {}

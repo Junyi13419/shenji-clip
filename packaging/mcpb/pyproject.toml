@@ -1,0 +1,13 @@
+[project]
+name = "shenjiclip-mcpb"
+version = "1.8.2"
+description = "Thin MCPB launcher for the published shenjiclip-mcp stdio server"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "shenjiclip-mcp==1.8.2",
+]
+
+[tool.uv]
+package = false

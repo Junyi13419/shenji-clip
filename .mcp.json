@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "shenjiclip": {
+      "command": "uvx",
+      "args": ["shenjiclip-mcp"],
+      "env": {
+        "SHENJICLIP_API_KEY": "${SHENJICLIP_API_KEY}"
+      },
+      "startup_timeout_sec": 120
+    }
+  }
+}

@@ -1,0 +1,43 @@
+name: I18n Documentation Sync
+
+on:
+  push:
+    paths:
+      - 'README*.md'
+      - '.github/README*.md'
+      - 'docs/**'
+      - 'docs/DOCKER.md'
+      - '.github/CONTRIBUTING.md'
+      - 'docs/CHANGELOG.md'
+      - 'LICENSE'
+      - 'skills/shenjiclip/SKILL.md'
+      - 'src-tauri/icons/128x128.png'
+      - 'scripts/check_readmes.py'
+      - '.github/workflows/i18n-sync.yml'
+  pull_request:
+    paths:
+      - 'README*.md'
+      - '.github/README*.md'
+      - 'docs/**'
+      - 'docs/DOCKER.md'
+      - '.github/CONTRIBUTING.md'
+      - 'docs/CHANGELOG.md'
+      - 'LICENSE'
+      - 'skills/shenjiclip/SKILL.md'
+      - 'src-tauri/icons/128x128.png'
+      - 'scripts/check_readmes.py'
+      - '.github/workflows/i18n-sync.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  check-readmes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: '3.11'
+      - name: Check all eight README translations
+        run: python scripts/check_readmes.py

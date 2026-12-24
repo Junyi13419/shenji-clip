@@ -1,0 +1,200 @@
+# 发版分两步：tag 触发 desktop-build.yml 先发 Pre-release（应用内更新拿不到），
+# 真机冒烟和观察期过了再跑这里转正。发现坏版本时用 halt 让应用内更新退回上一个好版本。
+# 流程见 RELEASE_CHECKLIST.md。
+name: Promote / Halt Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "版本 tag，例如 v1.4.1"
+        required: true
+        type: string
+      action:
+        description: "promote = 转正并推给所有用户；halt = 撤下该版本，应用内更新退回 fallback_tag"
+        required: true
+        type: choice
+        options: [promote, halt]
+      fallback_tag:
+        description: "halt 时恢复为最新的好版本，例如 v1.4.0（promote 时忽略）"
+        required: false
+        type: string
+      acceptance_run_id:
+        description: "promote 必填：通过的 Release Acceptance run ID（halt 忽略）"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: release-promotion
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ${{ inputs.tag }}
+      FALLBACK: ${{ inputs.fallback_tag }}
+      ACCEPTANCE_RUN_ID: ${{ inputs.acceptance_run_id }}
+      WEBSITE_DISPATCH_TOKEN: ${{ secrets.WEBSITE_DISPATCH_TOKEN }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: "3.11"
+      - name: Require verified acceptance before promotion
+        if: inputs.action == 'promote'
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import os, re
+          assert re.fullmatch(r'v\d+\.\d+\.\d+', os.environ['TAG']), 'invalid tag'
+          assert re.fullmatch(r'[1-9]\d*', os.environ['ACCEPTANCE_RUN_ID']), 'promote requires a Release Acceptance run ID'
+          PY
+          gh api "repos/$GH_REPO/actions/runs/$ACCEPTANCE_RUN_ID" > acceptance-run.json
+          python - <<'PY'
+          import json
+          run = json.load(open('acceptance-run.json'))
+          assert run['path'] == '.github/workflows/release-acceptance.yml', 'wrong evidence workflow'
+          assert run['status'] == 'completed' and run['conclusion'] == 'success', 'acceptance did not pass'
+          PY
+          gh run download "$ACCEPTANCE_RUN_ID" --name release-acceptance --dir accepted
+          BUILD_RUN_ID=$(python - <<'PY'
+          import json
+          value = json.load(open('accepted/acceptance.json'))['build_run_id']
+          assert type(value) is int and value > 0, 'invalid build run ID'
+          print(value)
+          PY
+          )
+          git fetch --no-tags origin "refs/tags/$TAG:refs/tags/$TAG"
+          TARGET_COMMIT=$(git rev-parse "$TAG^{commit}")
+          gh api "repos/$GH_REPO/actions/runs/$BUILD_RUN_ID" > build-run.json
+          gh api "repos/$GH_REPO/actions/runs/$BUILD_RUN_ID/jobs?per_page=100" > build-jobs.json
+          gh release download "$TAG" --dir release-assets
+          python scripts/release_acceptance.py source-commits --manifest accepted/acceptance.json > evidence-source-commits.txt
+          while IFS= read -r source; do
+            git fetch --no-tags origin "$source"
+          done < evidence-source-commits.txt
+          python scripts/release_acceptance.py validate --tag "$TAG" --commit "$TARGET_COMMIT" \
+            --assets release-assets --manifest accepted/acceptance.json --repository "$GH_REPO" \
+            --build-run build-run.json --build-jobs build-jobs.json
+      - name: Check release assets
+        run: |
+          set -e
+          assets=$(gh release view "$TAG" --json assets -q '.assets[].name')
+          echo "$assets"
+          if [ "${{ inputs.action }}" = "promote" ]; then
+            echo "$assets" | grep -q '^latest.json$' || { echo "::error::$TAG 缺少 latest.json，应用内更新会拿不到"; exit 1; }
+            echo "$assets" | grep -q '\.dmg$' || { echo "::error::$TAG 缺少 macOS DMG"; exit 1; }
+            echo "$assets" | grep -q 'setup\.exe$' || { echo "::error::$TAG 缺少 Windows 安装包"; exit 1; }
+          fi
+
+      - name: Promote
+        id: promote
+        if: inputs.action == 'promote'
+        run: |
+          gh release edit "$TAG" --prerelease=false --latest
+          echo "$TAG 已转正：releases/latest/download/latest.json 现在指向它" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Halt
+        if: inputs.action == 'halt'
+        run: |
+          set -e
+          [ -n "$FALLBACK" ] || { echo "::error::halt 需要 fallback_tag"; exit 1; }
+          gh release view "$FALLBACK" --json assets -q '.assets[].name' | grep -q '^latest.json$' \
+            || { echo "::error::$FALLBACK 没有 latest.json，不能作为回退目标"; exit 1; }
+          gh release edit "$FALLBACK" --prerelease=false --latest
+          gh release edit "$TAG" --prerelease=true
+          {
+            echo "$TAG 已撤回为 Pre-release，应用内更新退回 $FALLBACK。"
+            echo "已经升级到 $TAG 的用户不会被降级，需要尽快发补丁版。"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      # 通知官网仓库同步当前正式版（shenjiclip_intro/.github/workflows/sync-release.yml）。
+      # 只在 promote / halt 之后发送。打 tag 产生的 Pre-release 不走这里。
+      # 没配 WEBSITE_DISPATCH_TOKEN 就跳过，官网每日 cron 仍会读 GitHub Latest。见 scripts/website/README.md。
+      - name: Notify website (repository_dispatch)
+        if: env.WEBSITE_DISPATCH_TOKEN != ''
+        run: |
+          set -euo pipefail
+          current="$TAG"
+          if [ "${{ inputs.action }}" = "halt" ]; then current="$FALLBACK"; fi
+          if gh release view "$current" --json isDraft,isPrerelease > /tmp/website-release.json; then
+            py=0
+            python3 - <<'PY' || py=$?
+          import json, sys
+          rel = json.load(open("/tmp/website-release.json"))
+          sys.exit(2 if rel.get("isDraft") or rel.get("isPrerelease") else 0)
+          PY
+            if [ "$py" -eq 2 ]; then
+              echo "::warning::$current 仍是 draft 或 prerelease，不通知官网。官网只跟正式 Latest。"
+              exit 0
+            fi
+            if [ "$py" -ne 0 ]; then exit "$py"; fi
+          else
+            echo "::warning::读不到 $current 的发布状态，仍发送通知；官网脚本会拒绝预发布并且不改页面"
+          fi
+          curl -sS -f -X POST \
+            -H "Authorization: Bearer $WEBSITE_DISPATCH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/Junyi13419/shenji-clip_intro/dispatches \
+            -d "{\"event_type\":\"shenjiclip-release\",\"client_payload\":{\"tag\":\"$current\"}}"
+          echo "已通知官网同步到 $current"
+
+      # 正式转正后自动同步 PyPI（shenjiclip-mcp）：推送 mcp-vX.Y.Z 并显式派发 publish-pypi.yml。
+      # 沿用 pypi environment 的 mcp-v* tag 保护策略，不削弱 OIDC 权限；仅在 Promote 步骤已成功且未取消时执行，不受官网通知瞬时失败阻断。
+      - name: Sync shenjiclip-mcp to PyPI
+        if: ${{ !cancelled() && inputs.action == 'promote' && steps.promote.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          if ! gh release view "$TAG" --json isDraft,isPrerelease > /tmp/pypi-release.json; then
+            echo "::error::无法读取 $TAG 的 Release 状态，跳过 PyPI 同步"
+            exit 1
+          fi
+          python3 - <<'PY'
+          import json, sys
+          rel = json.load(open("/tmp/pypi-release.json"))
+          if rel.get("isDraft") or rel.get("isPrerelease"):
+              sys.exit(2)
+          PY
+          TARGET_COMMIT=$(git rev-parse "$TAG^{commit}")
+          EXPECTED_VER="${TAG#v}"
+          PY_VER=$(git show "$TAG:pyproject.toml" | python3 -c 'import sys, tomllib; d = tomllib.loads(sys.stdin.read())["project"]; assert d["name"] == "shenjiclip-mcp", d["name"]; print(d["version"])')
+          if [ "$PY_VER" != "$EXPECTED_VER" ]; then
+            echo "::error::pyproject.toml version ($PY_VER) does not match promoted tag $TAG"
+            exit 1
+          fi
+          MCP_TAG="mcp-$TAG"
+          EXISTING_COMMIT=$(git ls-remote --tags origin "refs/tags/$MCP_TAG^{}" | awk '{print $1}')
+          if [ -z "$EXISTING_COMMIT" ]; then
+            EXISTING_COMMIT=$(git ls-remote --tags origin "refs/tags/$MCP_TAG" | awk '{print $1}')
+          fi
+          if [ -n "$EXISTING_COMMIT" ]; then
+            if [ "$EXISTING_COMMIT" != "$TARGET_COMMIT" ]; then
+              echo "::error::$MCP_TAG 已存在但指向 $EXISTING_COMMIT（期望 $TARGET_COMMIT），拒绝修改已有 tag"
+              exit 1
+            fi
+            echo "$MCP_TAG 已存在于远端且指向 $TARGET_COMMIT"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git tag -a "$MCP_TAG" "$TARGET_COMMIT" -m "Publish shenjiclip-mcp $EXPECTED_VER to PyPI (auto-synced from $TAG promotion)"
+            git push origin "refs/tags/$MCP_TAG"
+          fi
+          if curl -sSf "https://pypi.org/pypi/shenjiclip-mcp/$EXPECTED_VER/json" >/dev/null 2>&1; then
+            echo "PyPI 已存在 shenjiclip-mcp==$EXPECTED_VER，跳过重复派发"
+            echo "PyPI 已同步：shenjiclip-mcp==$EXPECTED_VER 已上线" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          gh api --method POST \
+            "/repos/$GH_REPO/actions/workflows/publish-pypi.yml/dispatches" \
+            -f "ref=$MCP_TAG" \
+            -f "inputs[target]=pypi"
+          echo "已自动同步 $MCP_TAG 并触发 Publish shenjiclip-mcp to PyPI" >> "$GITHUB_STEP_SUMMARY"

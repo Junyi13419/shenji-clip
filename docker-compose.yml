@@ -1,0 +1,47 @@
+services:
+  # 单内核主应用服务（Web UI + API + SQLite 持久批量队列 + 有界线程池）
+  shenjiclip:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: shenjiclip:local
+    container_name: shenjiclip-app
+    restart: unless-stopped
+    ports:
+      - "${SHENJICLIP_BIND_HOST:-127.0.0.1}:8000:8000"  # 后端 API（默认仅绑定本机回环）
+      - "${SHENJICLIP_BIND_HOST:-127.0.0.1}:3000:8000"  # 前端界面和 /api 共用后端监听端口
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./uploads:/app/uploads
+    environment:
+      - DATABASE_URL=sqlite:///./data/shenjiclip.db
+      - SHENJICLIP_DATA_DIR=/app/data
+      - ENVIRONMENT=production
+      - DEBUG=false
+      - LOG_LEVEL=INFO
+      # LLM 配置从宿主机 .env / shell 透传（compose 会自动读项目根目录的 .env 做变量替换）。
+      - LLM_PROVIDER=${LLM_PROVIDER:-dashscope}
+      - API_MODEL_NAME=${API_MODEL_NAME:-qwen-plus}
+      - API_DASHSCOPE_API_KEY=${API_DASHSCOPE_API_KEY:-}
+      - API_OPENAI_API_KEY=${API_OPENAI_API_KEY:-}
+      - OPENAI_BASE_URL=${OPENAI_BASE_URL:-}
+      - DASHSCOPE_BASE_URL=${DASHSCOPE_BASE_URL:-}
+      - API_GEMINI_API_KEY=${API_GEMINI_API_KEY:-}
+      - API_SILICONFLOW_API_KEY=${API_SILICONFLOW_API_KEY:-}
+      - UPLOAD_POST_API_KEY=${UPLOAD_POST_API_KEY:-}
+      - SHENJICLIP_ALLOWED_ORIGINS=${SHENJICLIP_ALLOWED_ORIGINS:-}
+      - SHENJICLIP_ALLOWED_HOSTS=${SHENJICLIP_ALLOWED_HOSTS:-}
+      - SHENJICLIP_API_TOKEN=${SHENJICLIP_API_TOKEN:-}
+      - UPLOAD_POST_USER=${UPLOAD_POST_USER:-}
+      - SHENJICLIP_YT_SUBTITLE_LANGS=${SHENJICLIP_YT_SUBTITLE_LANGS:-}
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/health/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+networks:
+  default:
+    name: shenjiclip-network

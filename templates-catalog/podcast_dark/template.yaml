@@ -1,0 +1,48 @@
+id: podcast_dark
+version: 2
+name: { zh: "午夜电台", en: "Midnight FM" }
+fit:
+  formats: {podcast_studio: 1.0, sit_down_interview: 0.9, keynote_stage: 0.75}
+  needs_face: true
+canvas: {aspects: [portrait], overlay_px: [1080, 1920], fps: 30}
+base:
+  framing: window
+  face_y: 0.45
+  head_zone: [656, 1264]
+  zoom:
+    mode: creep
+    creep: 0.0
+  transitions: {broll: none, max: 0}
+  grade: "eq=contrast=1.05:saturation=1.02"
+  picture_layout: fit
+overlay:
+  entry: index.html
+  slots:
+    hook: {top: 152, alt_top: 152}
+    subtitle: {top: 1310, max_rows: 2}
+  safe_area: douyin
+  limits: {emphasis_gap_s: 3.0}
+fields:
+  required: [title_lines, cues]
+  optional: [kicker, emphasis, speakers]
+audio: {bgm: none}
+cover: {layout: podcast_dark_3x4, from_overlay: true}
+caption_layout:
+  font_px: 33
+  inset_px: 124
+  source_limit: 38
+  paging_mode: phrase
+  bilingual_align: synced
+  strip_speaker_prefix: true
+  en_key_propagates: false
+  burn_cover_title: true
+  keep_punctuation: true
+meta:
+  desc: {zh: "琥珀调谐刻度随时间推进，横屏双人镜头下方展示大号引语", en: "An amber tuning dial frames wide conversations and prominent quotes"}
+  tags: [podcast, tech, dark, bilingual]
+  category: podcast
+  order: 12
+  package_version: "1.2.0"
+  author: ShenjiClip
+  preview_layout: fit
+qa: {}

@@ -1,0 +1,47 @@
+services:
+  # 单内核主应用服务（开发模式）
+  shenjiclip-dev:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.dev
+    image: shenjiclip:dev
+    container_name: shenjiclip-app-dev
+    restart: unless-stopped
+    ports:
+      - "8000:8000"  # 后端 API
+      - "3000:3000"  # 前端开发界面
+    volumes:
+      - ../backend:/app/backend
+      - ../frontend:/app/frontend
+      - ../data:/app/data
+      - ../logs:/app/logs
+      - ../uploads:/app/uploads
+      - frontend_dev_modules:/app/frontend/node_modules
+    environment:
+      - DATABASE_URL=sqlite:///./data/shenjiclip.db
+      - SHENJICLIP_DATA_DIR=/app/data
+      - ENVIRONMENT=development
+      - DEBUG=true
+      - LOG_LEVEL=DEBUG
+      - LLM_PROVIDER=${LLM_PROVIDER:-dashscope}
+      - API_MODEL_NAME=${API_MODEL_NAME:-qwen-plus}
+      - API_DASHSCOPE_API_KEY=${API_DASHSCOPE_API_KEY:-}
+      - API_OPENAI_API_KEY=${API_OPENAI_API_KEY:-}
+      - OPENAI_BASE_URL=${OPENAI_BASE_URL:-}
+      - DASHSCOPE_BASE_URL=${DASHSCOPE_BASE_URL:-}
+      - API_GEMINI_API_KEY=${API_GEMINI_API_KEY:-}
+      - API_SILICONFLOW_API_KEY=${API_SILICONFLOW_API_KEY:-}
+      - SHENJICLIP_YT_SUBTITLE_LANGS=${SHENJICLIP_YT_SUBTITLE_LANGS:-}
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/health/"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 60s
+
+volumes:
+  frontend_dev_modules:
+
+networks:
+  default:
+    name: shenjiclip-dev-network

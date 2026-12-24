@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultlocale.1.6.0.schema.json
+
+PackageIdentifier: Junyi13419.ShenjiClip
+PackageVersion: '@VERSION@'
+PackageLocale: en-US
+Publisher: shenjiclip
+PackageName: ShenjiClip
+PackageUrl: https://github.com/Junyi13419/shenji-clip
+License: MIT
+LicenseUrl: https://github.com/Junyi13419/shenji-clip/blob/v@VERSION@/LICENSE
+ShortDescription: Create video highlights and compilations from long videos with AI.
+ReleaseNotesUrl: https://github.com/Junyi13419/shenji-clip/releases/tag/v@VERSION@
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
