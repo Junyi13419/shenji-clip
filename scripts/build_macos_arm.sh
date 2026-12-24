@@ -75,9 +75,20 @@ build_frontend
 # ---- Tauri build ----
 echo "==> Building Tauri application (this takes a few minutes)"
 clean_shipped_bundles
-cd src-tauri
 # Skip the bundler-driven dmg step (it's flaky on macOS 26); we'll create the dmg ourselves
-cargo tauri build --bundles app
+cd src-tauri
+# An empty APPLE_SIGNING_IDENTITY (no Developer ID secret configured) makes the
+# Tauri bundler call `codesign --sign ""`, which fails with
+# "The specified item could not be found in the keychain".
+# Scope an ad-hoc identity ("-") to this one command so the later
+# sign/notarize helpers still see "no Developer ID configured" and use their
+# own ad-hoc fallback.
+if [ -z "${APPLE_SIGNING_IDENTITY:-}" ]; then
+    echo "==> No Developer ID configured: ad-hoc signing for the Tauri bundle step"
+    APPLE_SIGNING_IDENTITY="-" cargo tauri build --bundles app
+else
+    cargo tauri build --bundles app
+fi
 cd ..
 
 APP_PATH="src-tauri/target/release/bundle/macos/ShenjiClip.app"
