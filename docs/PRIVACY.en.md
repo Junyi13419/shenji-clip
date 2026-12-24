@@ -1,4 +1,4 @@
-# 神☯机▪靐SHENJI Privacy Policy
+# SHENJI剪辑 Privacy Policy
 
 *[中文版 →](./PRIVACY.md)*
 
@@ -7,7 +7,7 @@
 
 > ⚠️ This is a draft template. Please have legal counsel review it before publishing (see "Clauses Requiring Legal Review" at the end).
 
-神☯机▪靐SHENJI ("the Software", "we", "us") is a **local-first** desktop video clipping tool. We take your privacy seriously. This policy explains what information we collect, how we use, store, and protect it, and the rights you have.
+SHENJI剪辑 ("the Software", "we", "us") is a **local-first** desktop video clipping tool. We take your privacy seriously. This policy explains what information we collect, how we use, store, and protect it, and the rights you have.
 
 This policy is drafted with reference to China's Personal Information Protection Law (PIPL), Cybersecurity Law, and Data Security Law. For users in other regions, see "International Transfers" and the compliance notes below.
 
@@ -56,7 +56,7 @@ To help troubleshoot failed jobs, the Software offers optional failure diagnosti
 - **Separate explicit opt-in**: Data is sent only after you check the corresponding option in the failure prompt or under **Settings → App**:
   1. **Anonymous diagnostic logs**: Contains error code, failing stage, sanitized execution metadata, app version, and OS/architecture. **Never includes** API keys, subtitle text, project names, or personal file paths.
   2. **Redacted video clip (up to 60s, separate opt-in, disabled until logs are checked)**: Uploaded only if you separately check the media option; link-imported tasks send only the sanitized source URL, never the downloaded video. Full original video remains off unless explicitly enabled.
-- **Use & retention**: Used solely to troubleshoot and improve 神☯机▪靐SHENJI, **never to train AI models**. Uploaded diagnostics are automatically deleted after **14 days**.
+- **Use & retention**: Used solely to troubleshoot and improve SHENJI剪辑, **never to train AI models**. Uploaded diagnostics are automatically deleted after **14 days**.
 - **Withdrawal & deletion**: You can turn diagnostics off at any time in **Settings → App** (canceling pending uploads), delete an uploaded case in-app, or email **chengjunyi1220@gmail.com** to request deletion.
 
 ### 2.4 Information You Provide
@@ -71,7 +71,7 @@ To help troubleshoot failed jobs, the Software offers optional failure diagnosti
 - Plaintext third-party API keys
 - Name, phone number, geolocation, ID documents, or other personally identifying information. An email is collected only if you type it into feedback, and it is not published on GitHub
 
-“We do not collect” means 神☯机▪靐SHENJI and our servers. The cloud provider you configure receives the subtitles or copy that route needs, or sampled frames and the necessary text.
+“We do not collect” means SHENJI剪辑 and our servers. The cloud provider you configure receives the subtitles or copy that route needs, or sampled frames and the necessary text.
 
 ---
 
@@ -110,8 +110,8 @@ To exercise these rights or file a complaint, contact us using the details below
 ## 5. Data Storage and Retention
 
 - **Local data** (projects, videos, subtitles, settings, keys): stored on your device and fully under your control; deleting a project removes its data. Uninstalling keeps this data by default so a reinstall can pick it up:
-  - Windows: tick "Also delete my 神☯机▪靐SHENJI data (projects, settings, API keys)" in the uninstaller to also delete `%APPDATA%\神☯机▪靐SHENJI` and the app's WebView data (`%APPDATA%\com.shenjiclip.desktop`, `%LOCALAPPDATA%\com.shenjiclip.desktop`); it is unticked by default. A silent uninstall deletes the same directories only when `/DELETEAPPDATA` is passed explicitly; upgrades never delete them.
-  - macOS / Linux: delete the data directory `~/Library/Application Support/神☯机▪靐SHENJI` or `~/.local/share/神☯机▪靐SHENJI` manually.
+  - Windows: tick "Also delete my SHENJI剪辑 data (projects, settings, API keys)" in the uninstaller to also delete `%APPDATA%\SHENJI剪辑` and the app's WebView data (`%APPDATA%\com.shenjiclip.desktop`, `%LOCALAPPDATA%\com.shenjiclip.desktop`); it is unticked by default. A silent uninstall deletes the same directories only when `/DELETEAPPDATA` is passed explicitly; upgrades never delete them.
+  - macOS / Linux: delete the data directory `~/Library/Application Support/SHENJI剪辑` or `~/.local/share/SHENJI剪辑` manually.
 - **Anonymous analytics data**: stored by PostHog, retained according to our retention policy (by default no longer than **12 months**), after which it is automatically deleted or anonymized.
 - **Crash reports**: stored by Sentry, retained for no longer than **90 days** by default.
 - **Opt-in failure diagnostics (off by default)**: uploaded only with your explicit opt-in, automatically deleted after **14 days**, or earlier on request via in-app deletion or `chengjunyi1220@gmail.com`.

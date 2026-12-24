@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="../../src-tauri/icons/128x128.png" alt="神☯机▪靐SHENJI" width="76" height="76">
+<img src="../../src-tauri/icons/128x128.png" alt="SHENJI剪辑" width="76" height="76">
 
-# 神☯机▪靐SHENJI
+# SHENJI剪辑
 
 ### Zet elke video, link of livestream om in direct publiceerbare clips.
 
@@ -24,7 +24,7 @@
 
 <!-- hero-cta:start -->
 <p>
-  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download 神☯机▪靐SHENJI" width="248" height="55"></a>&nbsp;&nbsp;
+  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download SHENJI剪辑" width="248" height="55"></a>&nbsp;&nbsp;
   
 </p>
 <p><sub>macOS (Homebrew): <code>brew install --cask shenjiclip</code></sub></p>
@@ -64,8 +64,8 @@
 <table width="100%">
   <tr>
     <td align="center">
-      <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with 神☯机▪靐SHENJI</strong></a><br>
-      <sub>Put your AI API or creator tool in front of 神☯机▪靐SHENJI users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
+      <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with SHENJI剪辑</strong></a><br>
+      <sub>Put your AI API or creator tool in front of SHENJI剪辑 users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
     </td>
   </tr>
 </table>
@@ -77,11 +77,11 @@
 
 ## Overzicht
 
-Voeg een link, lokale video of **livestream-herhaling** toe — 神☯机▪靐SHENJI vindt de beste momenten, volgt de spreker, brandt ondertitels in, genereert omslagen en exporteert direct publiceerbare clips voor TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu en Bilibili.
+Voeg een link, lokale video of **livestream-herhaling** toe — SHENJI剪辑 vindt de beste momenten, volgt de spreker, brandt ondertitels in, genereert omslagen en exporteert direct publiceerbare clips voor TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu en Bilibili.
 
 **Ontworpen als local-first:** knippen en renderen draaien rechtstreeks op je computer, zonder uploadwachtrijen en zonder maandelijkse kosten. Gebruik je eigen API-sleutel of draai 100% offline met **Ollama / LM Studio + Whisper / SenseVoice**.
 
-![神☯机▪靐SHENJI v1.6 Live Stream Replays Walkthrough](../images/v1.6/shenjiclip-v1.6-demo.gif)
+![SHENJI剪辑 v1.6 Live Stream Replays Walkthrough](../images/v1.6/shenjiclip-v1.6-demo.gif)
 
 <p align="center"><em>Start → 6 bronnen voor Live-opnames → OBS WebSocket-instelling → Twitch-import → Voltooide clip met ondertitels &amp; publiceren met één klik.</em></p>
 
@@ -135,7 +135,7 @@ Voeg een link, lokale video of **livestream-herhaling** toe — 神☯机▪靐S
 
 ## Voorbeelden
 
-Klik op een miniatuur of **▶ Afspelen** om volledige clips te bekijken die door 神☯机▪靐SHENJI zijn gerenderd. Taallabels geven de taal van de ingebrande ondertitels aan.
+Klik op een miniatuur of **▶ Afspelen** om volledige clips te bekijken die door SHENJI剪辑 zijn gerenderd. Taallabels geven de taal van de ingebrande ondertitels aan.
 
 ### Staand · Interview &amp; Podcast
 
@@ -348,9 +348,9 @@ Gemeten op een Apple Silicon Mac (LLM-kosten geschat met `qwen-plus`; exclusief 
   <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><img src="../sponsors/modelgo-banner-en.jpg" alt="ModelGo" width="100%"></a>
 </p>
 
-<p>Bedankt aan <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a> als hoofdsponsor van 神☯机▪靐SHENJI! <strong>ModelGo</strong> is een alles-in-één AI-modelgateway voor ontwikkelaars, teams en bedrijven met Claude, GPT, Gemini, DeepSeek en de nieuwste beeld-, audio- en videomodellen. Compatibel met OpenAI- en Anthropic-protocollen, <strong>99,99%</strong> uptime, 24/7 ondersteuning, transparante kosten per aanroep en budgetlimieten.</p>
+<p>Bedankt aan <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a> als hoofdsponsor van SHENJI剪辑! <strong>ModelGo</strong> is een alles-in-één AI-modelgateway voor ontwikkelaars, teams en bedrijven met Claude, GPT, Gemini, DeepSeek en de nieuwste beeld-, audio- en videomodellen. Compatibel met OpenAI- en Anthropic-protocollen, <strong>99,99%</strong> uptime, 24/7 ondersteuning, transparante kosten per aanroep en budgetlimieten.</p>
 
-<p>🎁 Meld je aan via deze <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>exclusieve 神☯机▪靐SHENJI-link</strong></a> voor <strong>40% korting op DeepSeek V4.1 Flash</strong> en tot <strong>$25 bonustegoed</strong> bij je eerste opwaardering · <a href="../MODELGO_SETUP.en.md">Handleiding</a></p>
+<p>🎁 Meld je aan via deze <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>exclusieve SHENJI剪辑-link</strong></a> voor <strong>40% korting op DeepSeek V4.1 Flash</strong> en tot <strong>$25 bonustegoed</strong> bij je eerste opwaardering · <a href="../MODELGO_SETUP.en.md">Handleiding</a></p>
 
 <table>
   <tr>
@@ -359,23 +359,23 @@ Gemeten op een Apple Silicon Mac (LLM-kosten geschat met `qwen-plus`; exclusief 
       <a href="https://go.apimart.ai/tw-shenjiclip"><strong>APIMart</strong></a>
     </td>
     <td>
-      Dank aan <strong>APIMart</strong> voor het sponsoren van 神☯机▪靐SHENJI! <strong>APIMart</strong> is een voordelig API-platform voor AI-beeld- en videogeneratie — GPT-Image-2 vanaf <strong>$0.006/afbeelding</strong> (<strong>160+</strong> afbeeldingen per dollar). Eén asynchrone API dekt zowel beeld als video: dien een taak in, ontvang een ID en haal resultaten op via polling of callback. Verwerk tienduizenden afbeeldingen in batch zonder time-outs en wissel van model zonder code te wijzigen. Pay-as-you-go zonder maandelijkse kosten — <a href="https://go.apimart.ai/tw-shenjiclip">meld je hier aan</a>.
+      Dank aan <strong>APIMart</strong> voor het sponsoren van SHENJI剪辑! <strong>APIMart</strong> is een voordelig API-platform voor AI-beeld- en videogeneratie — GPT-Image-2 vanaf <strong>$0.006/afbeelding</strong> (<strong>160+</strong> afbeeldingen per dollar). Eén asynchrone API dekt zowel beeld als video: dien een taak in, ontvang een ID en haal resultaten op via polling of callback. Verwerk tienduizenden afbeeldingen in batch zonder time-outs en wissel van model zonder code te wijzigen. Pay-as-you-go zonder maandelijkse kosten — <a href="https://go.apimart.ai/tw-shenjiclip">meld je hier aan</a>.
     </td>
   </tr>
   <tr>
     <td align="center" width="140">
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><img src="../sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><strong>SSY Cloud</strong></a>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><img src="../sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><strong>SSY Cloud</strong></a>
     </td>
     <td>
-      Bedankt aan <strong>SSY Cloud (胜算云)</strong> voor het sponsoren van 神☯机▪靐SHENJI! <strong>SSY Cloud</strong> is een alles-in-één OpenAI-compatibele AI-modelgateway — één API-sleutel geeft toegang tot toonaangevende taal-, visie-, beeld- en videomodellen, met een vooraf ingesteld endpoint in 神☯机▪靐SHENJI. Meld je aan via deze <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI">神☯机▪靐SHENJI-link</a> voor <strong>¥5 gratis tegoed</strong>.
+      Bedankt aan <strong>SSY Cloud (胜算云)</strong> voor het sponsoren van SHENJI剪辑! <strong>SSY Cloud</strong> is een alles-in-één OpenAI-compatibele AI-modelgateway — één API-sleutel geeft toegang tot toonaangevende taal-, visie-, beeld- en videomodellen, met een vooraf ingesteld endpoint in SHENJI剪辑. Meld je aan via deze <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑">SHENJI剪辑-link</a> voor <strong>¥5 gratis tegoed</strong>.
     </td>
   </tr>
 </table>
 
 ### Open-source-infrastructuur & supporters
 
-Dank aan de open-source- en startup-programma's die de engineering, CI-beveiliging, documentatie en wereldwijde lokalisatie van 神☯机▪靐SHENJI ondersteunen:
+Dank aan de open-source- en startup-programma's die de engineering, CI-beveiliging, documentatie en wereldwijde lokalisatie van SHENJI剪辑 ondersteunen:
 
 <table>
   <tr>
@@ -439,9 +439,9 @@ Dank aan de open-source- en startup-programma's die de engineering, CI-beveiligi
 ## Veelgestelde vragen (FAQ)
 
 <details>
-<summary>Is 神☯机▪靐SHENJI gratis? Heb ik een API-sleutel nodig?</summary>
+<summary>Is SHENJI剪辑 gratis? Heb ik een API-sleutel nodig?</summary>
 
-Ja — 神☯机▪靐SHENJI is gratis en MIT-gelicentieerd. Cloudanalyse, transcriptie en AI-omslagen gebruiken je eigen API-sleutels tegen de tarieven van de aanbieder (lokale omslagopmaak is standaard gratis). Ollama en LM Studio vereisen geen cloudsleutel. Direct publiceren gebruikt je eigen Bilibili- of [Upload-Post](https://www.upload-post.com)-account.
+Ja — SHENJI剪辑 is gratis en MIT-gelicentieerd. Cloudanalyse, transcriptie en AI-omslagen gebruiken je eigen API-sleutels tegen de tarieven van de aanbieder (lokale omslagopmaak is standaard gratis). Ollama en LM Studio vereisen geen cloudsleutel. Direct publiceren gebruikt je eigen Bilibili- of [Upload-Post](https://www.upload-post.com)-account.
 
 </details>
 
@@ -481,17 +481,17 @@ Controleer de mislukte stap: ondertitels/transcriptie, modelverbinding, FFmpeg, 
 | Modellen &amp; probleemoplossing | [Multi-LLM-configuratie](../MULTI_LLM_PROVIDER_GUIDE.md) (ZH) · [FAQ](../FAQ.en.md) |
 | Releases &amp; privacy | [Changelog](../CHANGELOG.md) · [Codeondertekening](../CODE_SIGNING.md) · [Roadmap](../ROADMAP.md) (ZH) · [Community Board](../COMMUNITY_BOARD.md) (ZH) · [Privacy](../PRIVACY.en.md) |
 | Onderzoek | [Pick the Moment, Not the Effect](../research/2026-10-what-drives-views/article-en.md) · [中文](../research/2026-10-what-drives-views/article-zh.md) |
-| Bijdragen &amp; vertalen | [Bijdragen](../../.github/CONTRIBUTING.md) (ZH) · [神☯机▪靐SHENJI vertalen](../TRANSLATING.md) · [Vertaalgids](../i18n.md) (ZH) |
+| Bijdragen &amp; vertalen | [Bijdragen](../../.github/CONTRIBUTING.md) (ZH) · [SHENJI剪辑 vertalen](../TRANSLATING.md) · [Vertaalgids](../i18n.md) (ZH) |
 
 ## Bijdragen
 
-PR's, bugrapporten, voorbeeldclips en vertalingen zijn van harte welkom. Als 神☯机▪靐SHENJI je tijd bespaart, helpt een ⭐ ster enorm!
+PR's, bugrapporten, voorbeeldclips en vertalingen zijn van harte welkom. Als SHENJI剪辑 je tijd bespaart, helpt een ⭐ ster enorm!
 
 - **Community:** [GitHub Discussions](https://github.com/Junyi13419/shenji-clip/discussions) · [Eerste-clip Q&amp;A](https://github.com/Junyi13419/shenji-clip/discussions/128) · [Functie-ideeën](https://github.com/Junyi13419/shenji-clip/discussions/129)
 - **Bugrapporten:** gebruik het [issue-sjabloon](https://github.com/Junyi13419/shenji-clip/issues/new/choose) met besturingssysteem, versie, model, reproductiestappen en geanonimiseerde logs
 - **Partnerschappen:** [chengjunyi1220@gmail.com](mailto:chengjunyi1220@gmail.com)
 
-神☯机▪靐SHENJI wordt door één persoon onderhouden — houd rekening met asynchrone reacties (geen live- of 1-op-1-installatieondersteuning).
+SHENJI剪辑 wordt door één persoon onderhouden — houd rekening met asynchrone reacties (geen live- of 1-op-1-installatieondersteuning).
 
 ![Star History](https://api.star-history.com/svg?repos=Junyi13419/shenji-clip&type=Date)
 

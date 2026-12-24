@@ -1,4 +1,4 @@
-# 神☯机▪靐SHENJI TemplateSpec v2 速查表
+# SHENJI剪辑 TemplateSpec v2 速查表
 
 ## 1. 安全与确定性红线（违反会被 `registry.load_folder` 直接拒绝）
 

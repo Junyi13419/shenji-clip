@@ -1,8 +1,8 @@
-# Guía de 神☯机▪靐SHENJI MCP y Agentes IA
+# Guía de SHENJI剪辑 MCP y Agentes IA
 
 [English](MCP.en.md) · [简体中文](CLI_AND_MCP.md) · [日本語](MCP.ja.md) · [한국어](MCP.ko.md) · **Español** · [Deutsch](MCP.de.md)
 
-Conecta Claude Code, Cursor, Windsurf, OpenCode o cualquier cliente MCP a 神☯机▪靐SHENJI para convertir podcasts, entrevistas o transmisiones en clips verticales listos para publicar. Usa exactamente el mismo motor local que la app de escritorio: sin suscripciones, sin muros de pago y 100% en tu equipo.
+Conecta Claude Code, Cursor, Windsurf, OpenCode o cualquier cliente MCP a SHENJI剪辑 para convertir podcasts, entrevistas o transmisiones en clips verticales listos para publicar. Usa exactamente el mismo motor local que la app de escritorio: sin suscripciones, sin muros de pago y 100% en tu equipo.
 
 ---
 
@@ -38,7 +38,7 @@ npx skills add Junyi13419/shenji-clip
 
 | Herramienta | Función |
 | :--- | :--- |
-| `get_version` | Devuelve la versión instalada de 神☯机▪靐SHENJI |
+| `get_version` | Devuelve la versión instalada de SHENJI剪辑 |
 | `list_styles` | Lista los estilos disponibles (`editorial`, `street`, `news`, `cinema`, `classic` y plantillas en la nube) |
 | `start_quick_output` | Inicia una tarea asíncrona de recorte, subtítulos y portada |
 | `get_quick_output_status` | Consulta progreso (`progress`, `stage`, `eta`) y rutas finales de salida |

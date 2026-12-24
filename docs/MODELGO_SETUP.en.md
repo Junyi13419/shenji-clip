@@ -1,10 +1,10 @@
-# ModelGo Setup Guide (神☯机▪靐SHENJI)
+# ModelGo Setup Guide (SHENJI剪辑)
 
 **English** · [简体中文](MODELGO_SETUP.md)
 
 **ModelGo** is an all-in-one AI model gateway for developers, teams, and enterprises. With one API key, you can call leading text models (Claude, GPT, Gemini, DeepSeek) alongside multimodal image, audio, and video models. It supports both OpenAI and Anthropic protocols with 99.99% uptime, 24/7 engineering support, per-call billing visibility, and budget spend caps.
 
-> **神☯机▪靐SHENJI Exclusive Offer**: Sign up via the [神☯机▪靐SHENJI × ModelGo link](https://modelgo.ai/?utm_source=shenjiclip&utm_medium=sponsorship&utm_content=docs&campaign_id=shenjiclip&ad_group_id=docs) for **40% off DeepSeek V4.1 Flash** and up to **$25 in bonus credit** on your first top-up.
+> **SHENJI剪辑 Exclusive Offer**: Sign up via the [SHENJI剪辑 × ModelGo link](https://modelgo.ai/?utm_source=shenjiclip&utm_medium=sponsorship&utm_content=docs&campaign_id=shenjiclip&ad_group_id=docs) for **40% off DeepSeek V4.1 Flash** and up to **$25 in bonus credit** on your first top-up.
 
 ---
 
@@ -16,11 +16,11 @@
 
 ---
 
-## Step 2: Connect ModelGo in 神☯机▪靐SHENJI
+## Step 2: Connect ModelGo in SHENJI剪辑
 
 ### Option A: One-Click Preset (`v1.6.3+`)
 
-1. Open 神☯机▪靐SHENJI — **ModelGo** is pre-selected first in the First-Run setup dialog and pinned at the top of **Settings → AI Models → Recommended**.
+1. Open SHENJI剪辑 — **ModelGo** is pre-selected first in the First-Run setup dialog and pinned at the top of **Settings → AI Models → Recommended**.
 2. Paste your ModelGo API key.
 3. Click **Test connection** / **Auto-configure models** to automatically wire analysis, vision, and AI cover generation.
 

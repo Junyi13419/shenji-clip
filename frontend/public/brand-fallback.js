@@ -1,8 +1,8 @@
 /* 品牌名字形回退：字体缺 ☯ / ▪ / 靐 时自动降级为上屏可见的备用写法，避免出现“豆腐块”方框 */
 (function () {
-  var FULL = '神☯机▪靐SHENJI';
+  var FULL = 'SHENJI剪辑';
   var NO_TAIJI = '神机▪靐SHENJI';
-  var PLAIN = '神机SHENJI';
+  var PLAIN = 'SHENJI剪辑';
   var FALLBACK_FONT = '72px "Segoe UI Symbol", "Noto Sans Symbols 2", "Noto Sans CJK SC", Symbola, serif';
 
   var probe;

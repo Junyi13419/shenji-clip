@@ -1,4 +1,4 @@
-# 神☯机▪靐SHENJI 命令行、MCP 与本地模型
+# SHENJI剪辑 命令行、MCP 与本地模型
 
 **简体中文** · [English](MCP.en.md) · [日本語](MCP.ja.md) · [한국어](MCP.ko.md) · [Español](MCP.es.md) · [Deutsch](MCP.de.md)
 
@@ -7,7 +7,7 @@
 | 形态 | 一句话 | 入口 |
 |---|---|---|
 | CLI | `shenjiclip produce video.mp4 --platform douyin` 一键出片；`run` 保留旧切片入口 | `backend/cli.py` |
-| MCP server | 让 opencode / Cursor / Claude Code / 任何 MCP 客户端直接调 神☯机▪靐SHENJI | `backend/mcp_server.py` |
+| MCP server | 让 opencode / Cursor / Claude Code / 任何 MCP 客户端直接调 SHENJI剪辑 | `backend/mcp_server.py` |
 | 本地模型预设 | 设置页 / CLI 直接选 Ollama、LM Studio，不用填 key | `backend/core/local_presets.py` |
 
 1.5 一键出片共用 `backend/services/quick_output_runner.py` 与桌面 Studio；旧切片入口的共享逻辑在 `backend/services/local_runner.py`：不起 FastAPI / Celery，在当前进程里跑 `SimplePipelineAdapter`，
@@ -100,7 +100,7 @@ shenjiclip --version
 
 ```bash
 shenjiclip doctor
-# 数据目录 ~/Library/Application Support/神☯机▪靐SHENJI · Python 3.11.9
+# 数据目录 ~/Library/Application Support/SHENJI剪辑 · Python 3.11.9
 # ✓ ffmpeg   /opt/homebrew/bin/ffmpeg
 # ✓ whisper  faster-whisper 已安装
 # ✓ 模型     ollama · qwen2.5:7b · http://localhost:11434/v1
@@ -137,7 +137,7 @@ shenjiclip publish --list-profiles                        # 已配置的 Upload-
 - `--provider` 等模型参数不改用户的正式设置，只在数据目录写一份 `cli-settings.json`。
 - 视频默认**硬链接**进项目目录（不占双份空间），跨盘时自动复制；`--copy` 强制复制。
 - `--no-db` 不写 SQLite（桌面应用里就看不到这个项目）。
-- 数据目录：默认与桌面应用一致（mac `~/Library/Application Support/神☯机▪靐SHENJI`、Windows `%APPDATA%\神☯机▪靐SHENJI`、Linux `~/.local/share/神☯机▪靐SHENJI`），
+- 数据目录：默认与桌面应用一致（mac `~/Library/Application Support/SHENJI剪辑`、Windows `%APPDATA%\SHENJI剪辑`、Linux `~/.local/share/SHENJI剪辑`），
   `--data-dir` 或 `SHENJICLIP_DATA_DIR` 可换。日志在 `<数据目录>/logs/cli.log`，`-v` 同时打到终端。
 - `--min-score` 覆盖 step3 的阈值（0–1，默认 0.7）；**切片为 0 先试 0.5**。
 
@@ -234,7 +234,7 @@ claude mcp add shenjiclip -- /path/to/shenjiclip/venv/bin/shenjiclip mcp
 }
 ```
 
-也可以让 神☯机▪靐SHENJI 自己写：`shenjiclip mcp install opencode`（`--scope project --dir .` 写项目配置、`--print` 只打印片段、
+也可以让 SHENJI剪辑 自己写：`shenjiclip mcp install opencode`（`--scope project --dir .` 写项目配置、`--print` 只打印片段、
 `--force` 在现有配置带注释时先备份再重写）。重装会保留同名条目里的 `environment` / `timeout` 等自定义字段；存在
 `opencode.jsonc` 时优先写它，两份配置冲突会在写入前直接拒绝。接入后在 opencode 里给一个视频路径即可出片，详见 `docs/OPENCODE.md`。
 

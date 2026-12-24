@@ -1,8 +1,8 @@
-# 神☯机▪靐SHENJI MCP & AI Agent Guide
+# SHENJI剪辑 MCP & AI Agent Guide
 
 **English** · [简体中文](CLI_AND_MCP.md) · [日本語](MCP.ja.md) · [한국어](MCP.ko.md) · [Español](MCP.es.md) · [Deutsch](MCP.de.md)
 
-Turn Claude Code, Cursor, Windsurf, OpenCode, or any MCP-compatible AI agent into an autonomous short-form video editor. 神☯机▪靐SHENJI's MCP server reuses the exact same local-first pipeline, rendering engine, and model settings as the desktop app — zero subscriptions, no paywall, 100% local rendering.
+Turn Claude Code, Cursor, Windsurf, OpenCode, or any MCP-compatible AI agent into an autonomous short-form video editor. SHENJI剪辑's MCP server reuses the exact same local-first pipeline, rendering engine, and model settings as the desktop app — zero subscriptions, no paywall, 100% local rendering.
 
 ---
 
@@ -42,7 +42,7 @@ Once connected, just ask your agent in natural language:
 
 - *"Clip `/path/to/podcast.mp4` into vertical TikTok and YouTube Shorts using the `editorial` style, and export ready-to-post kits."*
 - *"Download this YouTube interview URL, generate 9:16 Reels with burned-in English captions, and give me the output folder."*
-- *"List all available 神☯机▪靐SHENJI editing styles (`list_styles`) and re-render clip #2 in `street` style."*
+- *"List all available SHENJI剪辑 editing styles (`list_styles`) and re-render clip #2 in `street` style."*
 
 ---
 
@@ -50,7 +50,7 @@ Once connected, just ask your agent in natural language:
 
 | Tool | Purpose |
 | :--- | :--- |
-| `get_version` | Return the installed 神☯机▪靐SHENJI package version |
+| `get_version` | Return the installed SHENJI剪辑 package version |
 | `list_styles` | List available packaging styles (`editorial`, `street`, `news`, `cinema`, `classic`, plus cloud templates) |
 | `start_quick_output` | Start an async clipping + packaging job (accepts local path or HTTPS YouTube/Bilibili URL) |
 | `list_recordings` | Read-only scan of OBS / local recording folders (`directory`, `limit`, `since_hours`) sorted newest-first |
@@ -58,7 +58,7 @@ Once connected, just ask your agent in natural language:
 | `cancel_job` | Safely terminate an active job's FFmpeg processes and keep any already-completed clips |
 
 ### One-Click Cursor Install & Built-in MCP Prompt Recipes
-- **Cursor One-Click MCP Install**: [Add 神☯机▪靐SHENJI to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=shenjiclip&config=eyJjb21tYW5kIjoidXZ4IiwiYXJncyI6WyJhdXRvY2xpcC1tY3AiXX0=).
+- **Cursor One-Click MCP Install**: [Add SHENJI剪辑 to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=shenjiclip&config=eyJjb21tYW5kIjoidXZ4IiwiYXJncyI6WyJhdXRvY2xpcC1tY3AiXX0=).
 - **Built-in MCP Prompts** (available via `/` in Claude Code, Cursor, Codex, and Antigravity):
   - `clip_obs_gaming_highlights` — Scan last night's OBS recording (`list_recordings`) → detect wipes/screams (`goal: "highlight"`, `replay_source: "obs"`) → export `N` vertical Shorts with punchy captions
   - `clip_podcast_to_shorts` — Repurpose a podcast/interview link or file into multi-platform publish kits
@@ -87,8 +87,8 @@ Supported platform IDs: `tiktok`, `youtube_shorts`, `instagram_reels`, `youtube_
 
 ## Keys, Privacy & Local Models
 
-- **API keys are never passed in MCP tool arguments.** 神☯机▪靐SHENJI reads your saved desktop settings or the `SHENJICLIP_API_KEY` environment variable.
-- **100% offline mode:** configure **Ollama** or **LM Studio** plus local **Whisper / SenseVoice** in 神☯机▪靐SHENJI Settings — no cloud key required.
+- **API keys are never passed in MCP tool arguments.** SHENJI剪辑 reads your saved desktop settings or the `SHENJICLIP_API_KEY` environment variable.
+- **100% offline mode:** configure **Ollama** or **LM Studio** plus local **Whisper / SenseVoice** in SHENJI剪辑 Settings — no cloud key required.
 - **Isolated data directory:** set `SHENJICLIP_DATA_DIR=/path/to/demo-data` to keep agent runs separate from your main desktop library.
 
 For full CLI flags and architecture details, see [CLI & MCP Reference (ZH)](CLI_AND_MCP.md) and [OpenCode Guide](OPENCODE.en.md).

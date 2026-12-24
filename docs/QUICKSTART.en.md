@@ -1,17 +1,17 @@
-# 神☯机▪靐SHENJI — 2-Minute Quickstart
+# SHENJI剪辑 — 2-Minute Quickstart
 
-> 神☯机▪靐SHENJI is a **free, open-source desktop app** for macOS and Windows. It runs locally on your computer (not a web clipper, no monthly subscription, no paid setup service needed). Follow these 3 steps to get your first ready-to-post clips in 2 minutes.
+> SHENJI剪辑 is a **free, open-source desktop app** for macOS and Windows. It runs locally on your computer (not a web clipper, no monthly subscription, no paid setup service needed). Follow these 3 steps to get your first ready-to-post clips in 2 minutes.
 
 ---
 
 ## Step 1: Download & Install the Desktop App
 
-Go to **[GitHub Releases (Latest)](https://github.com/Junyi13419/shenji-clip/releases/latest)** (or the [神☯机▪靐SHENJI Website](https://1985.bbroot.com/en/)) and download the installer for your OS:
+Go to **[GitHub Releases (Latest)](https://github.com/Junyi13419/shenji-clip/releases/latest)** (or the [SHENJI剪辑 Website](https://1985.bbroot.com/en/)) and download the installer for your OS:
 
 | Your Computer | Installer File | How to Install |
 | --- | --- | --- |
-| **Windows 10 / 11 (64-bit)** | `神☯机▪靐SHENJI_*_x64-setup.exe` | Double-click to install |
-| **macOS (Apple Silicon M1–M4)** | `神☯机▪靐SHENJI_*_aarch64.dmg` | Open `.dmg` and drag to **Applications** |
+| **Windows 10 / 11 (64-bit)** | `SHENJI剪辑_*_x64-setup.exe` | Double-click to install |
+| **macOS (Apple Silicon M1–M4)** | `SHENJI剪辑_*_aarch64.dmg` | Open `.dmg` and drag to **Applications** |
 
 ### Seeing an OS security prompt on first launch?
 - **macOS (Apple Silicon, v1.7.3+)**: Officially Apple Developer ID signed & notarized — drag to **Applications** and double-click to open directly.
@@ -21,18 +21,18 @@ Go to **[GitHub Releases (Latest)](https://github.com/Junyi13419/shenji-clip/rel
 
 ## Step 2: Connect an AI Model in 30 Seconds
 
-神☯机▪靐SHENJI itself is 100% free. You only need an LLM to find highlights and write titles/captions — either a low-cost cloud API (~$0.02–$0.05 per 1-hour video) or **free local Ollama**.
+SHENJI剪辑 itself is 100% free. You only need an LLM to find highlights and write titles/captions — either a low-cost cloud API (~$0.02–$0.05 per 1-hour video) or **free local Ollama**.
 
 ### Option A: Cloud API (Fastest, works on any laptop)
 1. Create an API key from any supported provider:
    - **Google Gemini**: [aistudio.google.com/apikey](https://aistudio.google.com/apikey) (free tier available)
    - **OpenRouter**: [openrouter.ai/keys](https://openrouter.ai/keys) (one key for many models)
    - **OpenAI / DeepSeek / DashScope (Qwen)**: also built-in as presets
-2. **Copy your API key and switch back to 神☯机▪靐SHENJI**:
-   - 神☯机▪靐SHENJI detects the key in your clipboard and pops up a one-click **Fill into Provider** bar at the bottom. Confirm once and you're done.
+2. **Copy your API key and switch back to SHENJI剪辑**:
+   - SHENJI剪辑 detects the key in your clipboard and pops up a one-click **Fill into Provider** bar at the bottom. Confirm once and you're done.
    - Or open **Settings → Providers & models**, choose your provider, paste the key, click **Test & enable**, and then **Save settings**.
 
-![神☯机▪靐SHENJI API key setup walkthrough](./images/quickstart/step2-api-setup-en.gif)
+![SHENJI剪辑 API key setup walkthrough](./images/quickstart/step2-api-setup-en.gif)
 
 ### Option B: Local Ollama (100% Free & Offline)
 Install [Ollama](https://ollama.com/), pull a model (e.g. `qwen2.5:7b`), and select **Ollama** in **Settings → AI Model**.
@@ -41,27 +41,27 @@ Install [Ollama](https://ollama.com/), pull a model (e.g. `qwen2.5:7b`), and sel
 
 ## Step 3: Import a Video & Export Clips
 
-1. **Import**: Drag a local video (MP4 / MOV / MKV) into 神☯机▪靐SHENJI, or paste a **YouTube / Bilibili / livestream VOD** link.
+1. **Import**: Drag a local video (MP4 / MOV / MKV) into SHENJI剪辑, or paste a **YouTube / Bilibili / livestream VOD** link.
 2. **Pick target platforms & template**:
    - **TikTok / Instagram Reels / YouTube Shorts**: Portrait 9:16 with automatic framing, animated captions, and cover/post copy. Toggle captions or brand outro on/off right from the import screen.
    - **YouTube Landscape (16:9)**: Keeps widescreen framing with title, cover, and description ready to publish.
 3. **Click "Generate videos"**:
-   - 神☯机▪靐SHENJI transcribes, selects the strongest moments, reframes, packages captions/covers, and renders clips locally.
+   - SHENJI剪辑 transcribes, selects the strongest moments, reframes, packages captions/covers, and renders clips locally.
    - Preview each clip, tweak titles or trim points if needed, and export straight to your folder.
 
-![神☯机▪靐SHENJI import video and select platforms walkthrough](./images/quickstart/step3-import-output-en.gif)
+![SHENJI剪辑 import video and select platforms walkthrough](./images/quickstart/step3-import-output-en.gif)
 
-![神☯机▪靐SHENJI generated clip cards preview](./images/v1.6/en-05-result-card.jpg)
+![SHENJI剪辑 generated clip cards preview](./images/v1.6/en-05-result-card.jpg)
 
 ---
 
 ## Top 4 New-User Questions
 
-1. **Is 神☯机▪靐SHENJI an online website?**
+1. **Is SHENJI剪辑 an online website?**
    No — it is a local desktop app. Don't paste YouTube URLs into GitHub Discussions; download the installer from [Releases](https://github.com/Junyi13419/shenji-clip/releases/latest) instead.
-2. **Why do I need an API key? Does 神☯机▪靐SHENJI charge me?**
-   神☯机▪靐SHENJI is free and open-source. You pay your chosen model provider directly (or run Ollama locally for $0). We never charge for setup or subscriptions.
+2. **Why do I need an API key? Does SHENJI剪辑 charge me?**
+   SHENJI剪辑 is free and open-source. You pay your chosen model provider directly (or run Ollama locally for $0). We never charge for setup or subscriptions.
 3. **What if a YouTube URL fails to download?**
-   Some videos require browser cookies or hit regional limits. Enable browser cookie import in the URL dialog, or download the MP4 locally and drag it into 神☯机▪靐SHENJI.
+   Some videos require browser cookies or hit regional limits. Enable browser cookie import in the URL dialog, or download the MP4 locally and drag it into SHENJI剪辑.
 4. **Need more help?**
-   Check the [FAQ](./FAQ.en.md) or open an issue on [GitHub Issues](https://github.com/Junyi13419/shenji-clip/issues/new/choose) with your 神☯机▪靐SHENJI version and screenshot.
+   Check the [FAQ](./FAQ.en.md) or open an issue on [GitHub Issues](https://github.com/Junyi13419/shenji-clip/issues/new/choose) with your SHENJI剪辑 version and screenshot.

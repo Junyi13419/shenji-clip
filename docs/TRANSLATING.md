@@ -1,6 +1,6 @@
-# Translating 神☯机▪靐SHENJI
+# Translating SHENJI剪辑
 
-神☯机▪靐SHENJI currently ships with **21 languages** across the desktop UI, tray menus, and READMEs. Contributions to improve existing translations or add new languages are warmly welcome!
+SHENJI剪辑 currently ships with **21 languages** across the desktop UI, tray menus, and READMEs. Contributions to improve existing translations or add new languages are warmly welcome!
 
 ## Supported Languages (21)
 
@@ -42,4 +42,4 @@
    python3 scripts/check_locales.py --check
    python3 scripts/check_readmes.py
    ```
-6. Open a pull request — thank you for helping make 神☯机▪靐SHENJI accessible worldwide!
+6. Open a pull request — thank you for helping make SHENJI剪辑 accessible worldwide!

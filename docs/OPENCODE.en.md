@@ -1,7 +1,7 @@
-# Connect 神☯机▪靐SHENJI to opencode CLI (MCP)
+# Connect SHENJI剪辑 to opencode CLI (MCP)
 
-[opencode](https://opencode.ai) is a terminal AI agent. Register 神☯机▪靐SHENJI as a local MCP server and you can
-point opencode at a video path — it will call 神☯机▪靐SHENJI to clip highlights, export vertical videos, and publish.
+[opencode](https://opencode.ai) is a terminal AI agent. Register SHENJI剪辑 as a local MCP server and you can
+point opencode at a video path — it will call SHENJI剪辑 to clip highlights, export vertical videos, and publish.
 
 | Goal | How |
 |---|---|
@@ -12,7 +12,7 @@ point opencode at a video path — it will call 神☯机▪靐SHENJI to clip hi
 
 ## 1. Prerequisites
 
-- 神☯机▪靐SHENJI CLI installed (`pip install -r requirements.txt && pip install -e .`) — see the CLI / MCP guide;
+- SHENJI剪辑 CLI installed (`pip install -r requirements.txt && pip install -e .`) — see the CLI / MCP guide;
   running from the repo (`python -m backend.mcp_server`) also works
 - `ffmpeg` on PATH and a working model: `shenjiclip doctor`
 - opencode installed (`opencode --version`)

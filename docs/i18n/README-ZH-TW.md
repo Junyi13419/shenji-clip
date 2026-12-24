@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="../../src-tauri/icons/128x128.png" alt="神☯机▪靐SHENJI" width="72" height="72">
+<img src="../../src-tauri/icons/128x128.png" alt="SHENJI剪辑" width="72" height="72">
 
-# 神☯机▪靐SHENJI
+# SHENJI剪辑
 
 ### 一個連結，一鍵出片
 
@@ -19,7 +19,7 @@
 
 <!-- hero-cta:start -->
 <p>
-  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download 神☯机▪靐SHENJI" width="248" height="55"></a>&nbsp;&nbsp;
+  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download SHENJI剪辑" width="248" height="55"></a>&nbsp;&nbsp;
   
 </p>
 <p><sub>macOS (Homebrew): <code>brew install --cask shenjiclip</code></sub></p>
@@ -33,8 +33,8 @@
 <table width="100%">
   <tr>
     <td align="center">
-      <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with 神☯机▪靐SHENJI</strong></a><br>
-      <sub>Put your AI API or creator tool in front of 神☯机▪靐SHENJI users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
+      <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with SHENJI剪辑</strong></a><br>
+      <sub>Put your AI API or creator tool in front of SHENJI剪辑 users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
     </td>
   </tr>
 </table>
@@ -42,7 +42,7 @@
 
 </div>
 
-![神☯机▪靐SHENJI v1.6 Live Stream Replays](../images/v1.6/shenjiclip-v1.6-demo.gif)
+![SHENJI剪辑 v1.6 Live Stream Replays](../images/v1.6/shenjiclip-v1.6-demo.gif)
 
 **[最新正式版](https://github.com/Junyi13419/shenji-clip/releases/latest)**，桌面版、CLI 與 MCP 同步更新。版本以 `shenjiclip --version` 與 MCP `get_version` 為準。一鍵出片、字幕分頁、人物取景與長影片佇列修復詳見 [更新日誌](../CHANGELOG.md)。舊版使用者請升級。
 
@@ -186,7 +186,7 @@
 
 ### 成片自動包裝
 
-抖音 / 小紅書預設訪談式，TikTok / Reels / Shorts 預設滿版 Podcast 式；直式也可自行選擇兩種版式。字幕與文案語言仍依平台而定，B 站 / YouTube 為橫式。畫面會跟隨說話者，無人鏡頭保留完整畫面。自動品牌片尾預設開啟，可在設定中關閉；複製發佈文案不會附上 神☯机▪靐SHENJI 署名。
+抖音 / 小紅書預設訪談式，TikTok / Reels / Shorts 預設滿版 Podcast 式；直式也可自行選擇兩種版式。字幕與文案語言仍依平台而定，B 站 / YouTube 為橫式。畫面會跟隨說話者，無人鏡頭保留完整畫面。自動品牌片尾預設開啟，可在設定中關閉；複製發佈文案不會附上 SHENJI剪辑 署名。
 
 ### 全程在你的電腦上完成
 
@@ -311,18 +311,18 @@ Docker 存取宿主機模型服務時，`localhost` 指向容器本身，需改�
   </tr>
   <tr>
     <td align="center" width="140">
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><img src="../sponsors/shengsuanyun.png" alt="勝算雲" width="88"></a><br>
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><strong>勝算雲</strong></a>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><img src="../sponsors/shengsuanyun.png" alt="勝算雲" width="88"></a><br>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><strong>勝算雲</strong></a>
     </td>
     <td>
-      感謝 <strong>勝算雲（SSY Cloud）</strong> 贊助了本專案！<strong>勝算雲</strong> 是一站式 AI 模型聚合路由平台，一個 API Key 即可呼叫主流語言、視覺、圖像與影片大模型，完整相容 OpenAI 介面，神☯机▪靐SHENJI 已內建預設位址，開箱即用。透過此 神☯机▪靐SHENJI 專屬<a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI">註冊連結</a>註冊即可獲得 <strong>5 元體驗餘額</strong>。
+      感謝 <strong>勝算雲（SSY Cloud）</strong> 贊助了本專案！<strong>勝算雲</strong> 是一站式 AI 模型聚合路由平台，一個 API Key 即可呼叫主流語言、視覺、圖像與影片大模型，完整相容 OpenAI 介面，SHENJI剪辑 已內建預設位址，開箱即用。透過此 SHENJI剪辑 專屬<a href="https://www.shengsuanyun.com/?from=SHENJI剪辑">註冊連結</a>註冊即可獲得 <strong>5 元體驗餘額</strong>。
     </td>
   </tr>
 </table>
 
 ### 開源基礎設施與工具支援
 
-感謝以下開源與新創支援計畫為 神☯机▪靐SHENJI 提供研發、品質門檻、文件與全球化基礎設施支援：
+感謝以下開源與新創支援計畫為 SHENJI剪辑 提供研發、品質門檻、文件與全球化基礎設施支援：
 
 <table>
   <tr>
@@ -428,7 +428,7 @@ Docker 存取宿主機模型服務時，`localhost` 指向容器本身，需改�
 
 ## 參與貢獻
 
-歡迎提交修復、出片範例、使用回饋與翻譯改進。如果 神☯机▪靐SHENJI 對你有幫助，歡迎給專案一顆 Star。
+歡迎提交修復、出片範例、使用回饋與翻譯改進。如果 SHENJI剪辑 對你有幫助，歡迎給專案一顆 Star。
 
 - **提問與交流**：[GitHub Discussions](https://github.com/Junyi13419/shenji-clip/discussions) · [第一次出片問答](https://github.com/Junyi13419/shenji-clip/discussions/128) · [分享想法](https://github.com/Junyi13419/shenji-clip/discussions/129)
 - **回報問題**：使用 [Issue 範本](https://github.com/Junyi13419/shenji-clip/issues/new/choose)，附上系統、版本、所選模型、重現步驟與已去識別化的日誌

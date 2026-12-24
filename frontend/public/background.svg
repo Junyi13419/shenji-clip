@@ -97,11 +97,11 @@
     </circle>
   </g>
   
-  <!-- 神☯机▪靐SHENJI 主标题 -->
+  <!-- SHENJI剪辑 主标题 -->
   <text x="960" y="540" text-anchor="middle" dominant-baseline="middle" 
         font-family="Arial, sans-serif" font-size="180" font-weight="bold" 
         fill="url(#textGradient)" filter="url(#textGlow)">
-    神☯机▪靐SHENJI
+    SHENJI剪辑
   </text>
   
   <!-- 装饰线条 -->

@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="../../src-tauri/icons/128x128.png" alt="神☯机▪靐SHENJI" width="72" height="72">
+<img src="../../src-tauri/icons/128x128.png" alt="SHENJI剪辑" width="72" height="72">
 
-# 神☯机▪靐SHENJI
+# SHENJI剪辑
 
 ### 링크 하나, 클릭 한 번.
 
@@ -19,7 +19,7 @@
 
 <!-- hero-cta:start -->
 <p>
-  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download 神☯机▪靐SHENJI" width="248" height="55"></a>&nbsp;&nbsp;
+  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download SHENJI剪辑" width="248" height="55"></a>&nbsp;&nbsp;
   
 </p>
 <p><sub>macOS (Homebrew): <code>brew install --cask shenjiclip</code></sub></p>
@@ -33,8 +33,8 @@
 <table width="100%">
   <tr>
     <td align="center">
-      <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with 神☯机▪靐SHENJI</strong></a><br>
-      <sub>Put your AI API or creator tool in front of 神☯机▪靐SHENJI users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
+      <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with SHENJI剪辑</strong></a><br>
+      <sub>Put your AI API or creator tool in front of SHENJI剪辑 users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
     </td>
   </tr>
 </table>
@@ -42,7 +42,7 @@
 
 </div>
 
-![神☯机▪靐SHENJI v1.6 Live Stream Replays](../images/v1.6/shenjiclip-v1.6-demo.gif)
+![SHENJI剪辑 v1.6 Live Stream Replays](../images/v1.6/shenjiclip-v1.6-demo.gif)
 
 **[최신 정식 릴리스](https://github.com/Junyi13419/shenji-clip/releases/latest)**. 버전은 `shenjiclip --version`이 보여 주는 값입니다. 데스크톱·CLI·MCP를 함께 업데이트했습니다. 자동 제작, 자막 페이지 분할, 인물 구도, 긴 영상 대기열 수정은 [변경 기록](../CHANGELOG.md)을 확인하고 이전 버전에서 업그레이드하세요.
 
@@ -186,7 +186,7 @@
 
 ### 포장은 자동
 
-抖音 / 小红书 기본은 인터뷰형, TikTok / Reels / Shorts는 전체 화면 팟캐스트형. 세로 레이아웃은 선택할 수 있으며 자막과 문구 언어는 플랫폼을 따릅니다. Bilibili / YouTube는 가로형. 인물을 따라가고 인물이 없는 장면은 전체를 보존합니다. 브랜드 엔딩은 기본 켜짐, 설정에서 끌 수 있습니다. 복사한 게시 문구에 神☯机▪靐SHENJI 서명은 없습니다.
+抖音 / 小红书 기본은 인터뷰형, TikTok / Reels / Shorts는 전체 화면 팟캐스트형. 세로 레이아웃은 선택할 수 있으며 자막과 문구 언어는 플랫폼을 따릅니다. Bilibili / YouTube는 가로형. 인물을 따라가고 인물이 없는 장면은 전체를 보존합니다. 브랜드 엔딩은 기본 켜짐, 설정에서 끌 수 있습니다. 복사한 게시 문구에 SHENJI剪辑 서명은 없습니다.
 
 ### 내 컴퓨터에서
 
@@ -295,9 +295,9 @@ Docker 안 `localhost`는 컨테이너입니다. 호스트 모델은 컨테이�
   <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><img src="../sponsors/modelgo-banner-en.jpg" alt="ModelGo" width="100%"></a>
 </p>
 
-<p>神☯机▪靐SHENJI 플래그십 스폰서 <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a>에 감사드립니다! <strong>ModelGo</strong>는 개발자·팀·기업을 위한 올인원 AI 모델 게이트웨이로 Claude, GPT, Gemini, DeepSeek 및 최신 이미지·오디오·비디오 멀티모달 모델을 지원합니다. OpenAI 및 Anthropic 프로토콜 호환, <strong>99.99%</strong> 가용성, 24/7 기술 지원, 호출별 비용 조회 및 예산 한도 관리를 제공합니다.</p>
+<p>SHENJI剪辑 플래그십 스폰서 <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a>에 감사드립니다! <strong>ModelGo</strong>는 개발자·팀·기업을 위한 올인원 AI 모델 게이트웨이로 Claude, GPT, Gemini, DeepSeek 및 최신 이미지·오디오·비디오 멀티모달 모델을 지원합니다. OpenAI 및 Anthropic 프로토콜 호환, <strong>99.99%</strong> 가용성, 24/7 기술 지원, 호출별 비용 조회 및 예산 한도 관리를 제공합니다.</p>
 
-<p>🎁 <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>神☯机▪靐SHENJI 전용 링크</strong></a>로 가입 시 <strong>DeepSeek V4.1 Flash 40% 할인</strong>, 첫 충전 시 최대 <strong>$25 보너스</strong> · <a href="../MODELGO_SETUP.en.md">설정 가이드</a></p>
+<p>🎁 <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>SHENJI剪辑 전용 링크</strong></a>로 가입 시 <strong>DeepSeek V4.1 Flash 40% 할인</strong>, 첫 충전 시 최대 <strong>$25 보너스</strong> · <a href="../MODELGO_SETUP.en.md">설정 가이드</a></p>
 
 <table>
   <tr>
@@ -311,18 +311,18 @@ Docker 안 `localhost`는 컨테이너입니다. 호스트 모델은 컨테이�
   </tr>
   <tr>
     <td align="center" width="140">
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><img src="../sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><strong>SSY Cloud</strong></a>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><img src="../sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><strong>SSY Cloud</strong></a>
     </td>
     <td>
-      神☯机▪靐SHENJI을 후원해 주신 <strong>SSY Cloud(胜算云)</strong>에 감사드립니다! <strong>SSY Cloud</strong>는 OpenAI 호환 올인원 AI 모델 라우터 게이트웨이로, API 키 하나로 주요 언어·비전·이미지·비디오 모델을 사용할 수 있으며 神☯机▪靐SHENJI에 엔드포인트가 기본 내장되어 있습니다. 이 <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI">神☯机▪靐SHENJI 전용 가입 링크</a>로 가입하면 <strong>5위안 체험 크레딧</strong>을 받을 수 있습니다.
+      SHENJI剪辑을 후원해 주신 <strong>SSY Cloud(胜算云)</strong>에 감사드립니다! <strong>SSY Cloud</strong>는 OpenAI 호환 올인원 AI 모델 라우터 게이트웨이로, API 키 하나로 주요 언어·비전·이미지·비디오 모델을 사용할 수 있으며 SHENJI剪辑에 엔드포인트가 기본 내장되어 있습니다. 이 <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑">SHENJI剪辑 전용 가입 링크</a>로 가입하면 <strong>5위안 체험 크레딧</strong>을 받을 수 있습니다.
     </td>
   </tr>
 </table>
 
 ### 오픈소스 인프라 및 도구 지원
 
-神☯机▪靐SHENJI의 엔지니어링, CI 보안, 문서화 및 다국어 현지화를 지원해 주는 오픈소스·스타트업 프로그램에 감사드립니다:
+SHENJI剪辑의 엔지니어링, CI 보안, 문서화 및 다국어 현지화를 지원해 주는 오픈소스·스타트업 프로그램에 감사드립니다:
 
 <table>
   <tr>

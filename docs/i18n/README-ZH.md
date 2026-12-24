@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="../../src-tauri/icons/128x128.png" alt="神☯机▪靐SHENJI" width="76" height="76">
+<img src="../../src-tauri/icons/128x128.png" alt="SHENJI剪辑" width="76" height="76">
 
-# 神☯机▪靐SHENJI
+# SHENJI剪辑
 
 ### 放入链接、视频或直播回放，直接生成可发布成片。
 
@@ -24,7 +24,7 @@
 
 <!-- hero-cta:start -->
 <p>
-  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download 神☯机▪靐SHENJI" width="248" height="55"></a>&nbsp;&nbsp;
+  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download SHENJI剪辑" width="248" height="55"></a>&nbsp;&nbsp;
   
 </p>
 <p><sub>macOS (Homebrew): <code>brew install --cask shenjiclip</code></sub></p>
@@ -42,24 +42,24 @@
 
 ## 产品概览
 
-贴入链接、拖入本地视频，或接入 **直播回放** —— 神☯机▪靐SHENJI 自动挑选高光片段、跟随说话人取景、烧录字幕、生成封面，直接输出适配抖音、小红书、TikTok、Shorts、Reels、B 站与 YouTube 的可发布成片。
+贴入链接、拖入本地视频，或接入 **直播回放** —— SHENJI剪辑 自动挑选高光片段、跟随说话人取景、烧录字幕、生成封面，直接输出适配抖音、小红书、TikTok、Shorts、Reels、B 站与 YouTube 的可发布成片。
 
 **本机优先：** 剪辑与渲染全部在本机完成，无需上传原片排队，也没有订阅费。支持自带云端 API Key，或搭配 **Ollama / LM Studio + Whisper / SenseVoice** 实现 100% 离线运行。
 
-![神☯机▪靐SHENJI 从首页导入、创建任务到编辑成片与发布排期](../images/v1.7/overview.webp)
+![SHENJI剪辑 从首页导入、创建任务到编辑成片与发布排期](../images/v1.7/overview.webp)
 
 <p align="center"><em>粘贴链接或拖入视频 → 选择平台并创建任务 → 回到首页查看卡片进度 → 完成后打开成片 → 在 Studio 调整字幕 → 批量排期。任务进度和排期为示例，处理过程已加速。</em></p>
 
-**[观看发布短片 · 0:52](https://pub-3fb92949b9c2480b89feec5ec03f3540.r2.dev/cases/readme-20261214-v7/神☯机▪靐SHENJI.mp4)** · 先看直播回放里的高光，再看同一场访谈的三条竖屏短片。每条都与参考视频并排播放，最后展示一周的示例排期。
+**[观看发布短片 · 0:52](https://pub-3fb92949b9c2480b89feec5ec03f3540.r2.dev/cases/readme-20261214-v7/SHENJI剪辑.mp4)** · 先看直播回放里的高光，再看同一场访谈的三条竖屏短片。每条都与参考视频并排播放，最后展示一周的示例排期。
 
-首次打开点 **先看示例**，无需 API Key 就能体验内置项目。神☯机▪靐SHENJI 免费开源，云模型按服务商标准计费。
+首次打开点 **先看示例**，无需 API Key 就能体验内置项目。SHENJI剪辑 免费开源，云模型按服务商标准计费。
 
 <!-- top-sponsors:start -->
 <table width="100%">
   <tr>
     <td align="center">
-      <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with 神☯机▪靐SHENJI</strong></a><br>
-      <sub>Put your AI API or creator tool in front of 神☯机▪靐SHENJI users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
+      <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with SHENJI剪辑</strong></a><br>
+      <sub>Put your AI API or creator tool in front of SHENJI剪辑 users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
     </td>
   </tr>
 </table>
@@ -67,7 +67,7 @@
 
 ## 真实成片
 
-点击封面播放 神☯机▪靐SHENJI 导出的完整片段，或打开原片对照。竖屏版重新取景并添加英文字幕，横屏版保留节目原有的中文字幕。
+点击封面播放 SHENJI剪辑 导出的完整片段，或打开原片对照。竖屏版重新取景并添加英文字幕，横屏版保留节目原有的中文字幕。
 
 ### 竖屏 · 直播、访谈与播客
 
@@ -279,13 +279,13 @@
 
 | 使用场景 | 推荐方式 | 环境要求 |
 | :--- | :--- | :--- |
-| **桌面端（最省心）** | [官网下载 神☯机▪靐SHENJI](https://1985.bbroot.com/) 或 `brew install --cask shenjiclip`（macOS） | Apple Silicon macOS 或 Windows 10/11 x64（内置 Python 与 FFmpeg） |
+| **桌面端（最省心）** | [官网下载 SHENJI剪辑](https://1985.bbroot.com/) 或 `brew install --cask shenjiclip`（macOS） | Apple Silicon macOS 或 Windows 10/11 x64（内置 Python 与 FFmpeg） |
 | **AI Agent / CLI / MCP** | `uvx shenjiclip-mcp` 或 `npx skills add Junyi13419/shenji-clip` | Python 3.10+（推荐 3.11）与 FFmpeg |
 | **自建 Web / Linux / Intel Mac** | `docker compose up -d --build` | Docker 与 Compose v2 |
 
 ### 1. 桌面端
 
-1. **macOS（Apple Silicon）** 可直接运行 `brew install --cask shenjiclip`（Homebrew 官方 Cask 一键安装），或打开 **[神☯机▪靐SHENJI 官网](https://1985.bbroot.com/)** 选择 **macOS** / **Windows** 安装包下载安装。需要旧版本或校验文件？查看 [GitHub Releases](https://github.com/Junyi13419/shenji-clip/releases)。
+1. **macOS（Apple Silicon）** 可直接运行 `brew install --cask shenjiclip`（Homebrew 官方 Cask 一键安装），或打开 **[SHENJI剪辑 官网](https://1985.bbroot.com/)** 选择 **macOS** / **Windows** 安装包下载安装。需要旧版本或校验文件？查看 [GitHub Releases](https://github.com/Junyi13419/shenji-clip/releases)。
 2. 打开 **设置**，选择云端模型服务商（或启动 Ollama / LM Studio），测试连接后保存；也可以免 Key 直接点 **先看示例** 体验。
 3. 贴入链接、拖入本地文件，或切到 **直播回放** 连接 OBS / 导入录像，选好发布平台点 **生成**。
 
@@ -380,7 +380,7 @@ docker compose up -d --build
     </td>
     <td>
       <strong>CogFoundry</strong> 是一家位于新加坡的生产级 AI 执行平台，支持开发者与团队通过单一密钥，一站式接入主流文本、图像、视频与音频模型，并内置队列与限流调度能力，致力于将 AI 能力转化为可复用、可预期的稳定产出。<br>
-      🎁 <strong>神☯机▪靐SHENJI 用户专属福利：</strong>点击<a href="https://cogfoundry.ai/?from=shenjiclip"><strong>专属链接注册</strong></a>即可获赠 <strong>$1 新人体验金</strong>；叠加限时首发优惠（Launch Offer），还可享<strong>首充加赠 5%</strong>、<strong>0% 平台费</strong>、<strong>无最低充值门槛</strong>。
+      🎁 <strong>SHENJI剪辑 用户专属福利：</strong>点击<a href="https://cogfoundry.ai/?from=shenjiclip"><strong>专属链接注册</strong></a>即可获赠 <strong>$1 新人体验金</strong>；叠加限时首发优惠（Launch Offer），还可享<strong>首充加赠 5%</strong>、<strong>0% 平台费</strong>、<strong>无最低充值门槛</strong>。
     </td>
   </tr>
   <tr>
@@ -394,18 +394,18 @@ docker compose up -d --build
   </tr>
   <tr>
     <td align="center" width="140">
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><img src="../sponsors/shengsuanyun.png" alt="胜算云" width="88"></a><br>
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><strong>胜算云</strong></a>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><img src="../sponsors/shengsuanyun.png" alt="胜算云" width="88"></a><br>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><strong>胜算云</strong></a>
     </td>
     <td>
-      感谢 <strong>胜算云（SSY Cloud）</strong> 赞助了本项目！<strong>胜算云</strong> 是一站式 AI 模型聚合路由平台，一个 API Key 即可调用主流语言、视觉、图像与视频大模型，完全兼容 OpenAI 接口，神☯机▪靐SHENJI 已内置预设地址，开箱即用。通过此 神☯机▪靐SHENJI 专属<a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI">注册链接</a>注册即可获得 <strong>5 元体验余额</strong>。
+      感谢 <strong>胜算云（SSY Cloud）</strong> 赞助了本项目！<strong>胜算云</strong> 是一站式 AI 模型聚合路由平台，一个 API Key 即可调用主流语言、视觉、图像与视频大模型，完全兼容 OpenAI 接口，SHENJI剪辑 已内置预设地址，开箱即用。通过此 SHENJI剪辑 专属<a href="https://www.shengsuanyun.com/?from=SHENJI剪辑">注册链接</a>注册即可获得 <strong>5 元体验余额</strong>。
     </td>
   </tr>
 </table>
 
 ### 开源基础设施与工具支持
 
-感谢以下开源与初创支持计划为 神☯机▪靐SHENJI 提供研发、质量门禁、文档与全球化基础设施支持：
+感谢以下开源与初创支持计划为 SHENJI剪辑 提供研发、质量门禁、文档与全球化基础设施支持：
 
 <table>
   <tr>
@@ -515,7 +515,7 @@ docker compose up -d --build
 
 ## 参与贡献
 
-欢迎提交修复、出片样例、使用反馈和翻译改进。如果 神☯机▪靐SHENJI 帮到了你，欢迎给项目一个 ⭐ Star。
+欢迎提交修复、出片样例、使用反馈和翻译改进。如果 SHENJI剪辑 帮到了你，欢迎给项目一个 ⭐ Star。
 
 - **提问与交流：** [GitHub Discussions](https://github.com/Junyi13419/shenji-clip/discussions) · [第一次出片问答](https://github.com/Junyi13419/shenji-clip/discussions/128) · [分享想法](https://github.com/Junyi13419/shenji-clip/discussions/129)
 - **报告故障：** 使用 [Issue 模板](https://github.com/Junyi13419/shenji-clip/issues/new/choose)，附上系统、版本、所选模型、复现步骤与已脱敏日志

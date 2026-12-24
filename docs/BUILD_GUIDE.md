@@ -1,4 +1,4 @@
-# 🚀 神☯机▪靐SHENJI 构建指南
+# 🚀 SHENJI剪辑 构建指南
 
 桌面客户端只有**一条**打包路线：python-build-standalone（PBS）。它把便携 Python 运行时、
 后端源码、静态 ffmpeg/ffprobe 全部打进 `.app`，用户机器**无需预装 Python 或 ffmpeg**。
@@ -14,8 +14,8 @@
 产物：
 ```
 src-tauri/target/release/bundle/macos/
-├── 神☯机▪靐SHENJI.app                    # 应用包（~550M）
-└── 神☯机▪靐SHENJI_1.0.0_aarch64.dmg      # DMG 安装包（~260M）
+├── SHENJI剪辑.app                    # 应用包（~550M）
+└── SHENJI剪辑_1.0.0_aarch64.dmg      # DMG 安装包（~260M）
 ```
 
 脚本各步骤说明见 [`scripts/README.md`](scripts/README.md)。
@@ -46,15 +46,15 @@ git push origin v1.0.0
 
 DMG 是 ad-hoc 签名（未做 Apple 公证），所以：
 
-1. 双击 DMG，把 `神☯机▪靐SHENJI` 拖到 Applications
+1. 双击 DMG，把 `SHENJI剪辑` 拖到 Applications
 2. **首次打开右键点应用 → 选「打开」** 以绕过 Gatekeeper
-3. 后端会自动启动并在 `~/Library/Application Support/神☯机▪靐SHENJI` 建数据目录
+3. 后端会自动启动并在 `~/Library/Application Support/SHENJI剪辑` 建数据目录
 
 ## 故障排除
 
 命令行直接跑 app 看后端输出：
 ```bash
-'/Applications/神☯机▪靐SHENJI.app/Contents/MacOS/shenjiclip-desktop'
+'/Applications/SHENJI剪辑.app/Contents/MacOS/shenjiclip-desktop'
 ```
 应看到 `Backend started on port: XXXXX` 和 `Application startup complete`。
 

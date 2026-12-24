@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="../../src-tauri/icons/128x128.png" alt="神☯机▪靐SHENJI" width="72" height="72">
+<img src="../../src-tauri/icons/128x128.png" alt="SHENJI剪辑" width="72" height="72">
 
-# 神☯机▪靐SHENJI
+# SHENJI剪辑
 
 ### Tek bağlantı. Tek tık.
 
@@ -19,7 +19,7 @@ Uygulama ücretsizdir; bulut modeller kullanıma göre ücretlendirilir. Ayarlam
 
 <!-- hero-cta:start -->
 <p>
-  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download 神☯机▪靐SHENJI" width="248" height="55"></a>&nbsp;&nbsp;
+  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download SHENJI剪辑" width="248" height="55"></a>&nbsp;&nbsp;
   
 </p>
 <p><sub>macOS (Homebrew): <code>brew install --cask shenjiclip</code></sub></p>
@@ -33,8 +33,8 @@ Uygulama ücretsizdir; bulut modeller kullanıma göre ücretlendirilir. Ayarlam
 <table width="100%">
   <tr>
     <td align="center">
-      <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with 神☯机▪靐SHENJI</strong></a><br>
-      <sub>Put your AI API or creator tool in front of 神☯机▪靐SHENJI users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
+      <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with SHENJI剪辑</strong></a><br>
+      <sub>Put your AI API or creator tool in front of SHENJI剪辑 users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
     </td>
   </tr>
 </table>
@@ -42,7 +42,7 @@ Uygulama ücretsizdir; bulut modeller kullanıma göre ücretlendirilir. Ayarlam
 
 </div>
 
-![神☯机▪靐SHENJI v1.6 Live Stream Replays](../images/v1.6/shenjiclip-v1.6-demo.gif)
+![SHENJI剪辑 v1.6 Live Stream Replays](../images/v1.6/shenjiclip-v1.6-demo.gif)
 
 **[En son sürüm](https://github.com/Junyi13419/shenji-clip/releases/latest)**, `shenjiclip --version` çıktısında görünen sürümdür; masaüstü, CLI ve MCP birlikte güncellenir. Hızlı çıktı, altyazı sayfalama, konuşmacı kadrajı ve uzun video kuyruğu düzeltmeleri için [değişiklik günlüğüne](../CHANGELOG.md) bakın. Eski kurulumları lütfen güncelleyin.
 
@@ -182,11 +182,11 @@ Videoları, kapakları ve paylaşım metinlerini **[örnek kütüphanesinde →]
 
 ### Bağlantıyı yapıştırın, klipleri alın
 
-Bir platform seçin; 神☯机▪靐SHENJI o platformun kadraj ve süre kurallarına uygun üretim yapar. Her platform için uygun adaylar arasından en yüksek sıralı en fazla 10 klip otomatik olarak render edilir; kalanlar isteğe bağlı alternatiflerdir. Her klip bir kapak görseli, başlık, açıklama, etiketler (hashtag) ve ZIP biçiminde bir yayın paketi içerir.
+Bir platform seçin; SHENJI剪辑 o platformun kadraj ve süre kurallarına uygun üretim yapar. Her platform için uygun adaylar arasından en yüksek sıralı en fazla 10 klip otomatik olarak render edilir; kalanlar isteğe bağlı alternatiflerdir. Her klip bir kapak görseli, başlık, açıklama, etiketler (hashtag) ve ZIP biçiminde bir yayın paketi içerir.
 
 ### Paketleme dahilidir
 
-Douyin / Xiaohongshu varsayılan olarak röportaj stilini, TikTok / Reels / Shorts ise tam ekran podcast stilini kullanır. Platformun altyazı/metin dilini değiştirmeden iki dikey düzenden birini seçebilirsiniz. Bilibili / YouTube yatay düzen kullanır. Kadraj konuşmacıyı takip eder; kişi bulunamazsa tam kare korunur. Marka kapanış sahnesi varsayılan olarak açıktır ve Ayarlar'dan kapatılabilir; kopyalanan paylaşım metninde 神☯机▪靐SHENJI künyesi bulunmaz.
+Douyin / Xiaohongshu varsayılan olarak röportaj stilini, TikTok / Reels / Shorts ise tam ekran podcast stilini kullanır. Platformun altyazı/metin dilini değiştirmeden iki dikey düzenden birini seçebilirsiniz. Bilibili / YouTube yatay düzen kullanır. Kadraj konuşmacıyı takip eder; kişi bulunamazsa tam kare korunur. Marka kapanış sahnesi varsayılan olarak açıktır ve Ayarlar'dan kapatılabilir; kopyalanan paylaşım metninde SHENJI剪辑 künyesi bulunmaz.
 
 ### Bilgisayarınızda kalır
 
@@ -297,9 +297,9 @@ Docker içinde `localhost` konteynerin kendisidir. Konteynerin erişebildiği bi
   <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><img src="../sponsors/modelgo-banner-en.jpg" alt="ModelGo" width="100%"></a>
 </p>
 
-<p>神☯机▪靐SHENJI'in ana sponsoru <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a>'ya teşekkürler! <strong>ModelGo</strong>; geliştiriciler, ekipler ve kurumlar için Claude, GPT, Gemini, DeepSeek ile güncel görsel, ses ve video modellerini tek çatı altında sunan yapay zeka API platformudur. OpenAI ve Anthropic protokolleriyle uyumlu, <strong>%99,99</strong> erişilebilirlik, 7/24 teknik destek, çağrı bazlı şeffaf faturalandırma ve bütçe limiti sunar.</p>
+<p>SHENJI剪辑'in ana sponsoru <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a>'ya teşekkürler! <strong>ModelGo</strong>; geliştiriciler, ekipler ve kurumlar için Claude, GPT, Gemini, DeepSeek ile güncel görsel, ses ve video modellerini tek çatı altında sunan yapay zeka API platformudur. OpenAI ve Anthropic protokolleriyle uyumlu, <strong>%99,99</strong> erişilebilirlik, 7/24 teknik destek, çağrı bazlı şeffaf faturalandırma ve bütçe limiti sunar.</p>
 
-<p>🎁 <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>神☯机▪靐SHENJI özel bağlantısı</strong></a> ile kaydolarak <strong>DeepSeek V4.1 Flash'ta %40 indirim</strong> ve ilk yüklemede <strong>$25'a kadar bonus kredi</strong> kazanın · <a href="../MODELGO_SETUP.en.md">Kurulum</a></p>
+<p>🎁 <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>SHENJI剪辑 özel bağlantısı</strong></a> ile kaydolarak <strong>DeepSeek V4.1 Flash'ta %40 indirim</strong> ve ilk yüklemede <strong>$25'a kadar bonus kredi</strong> kazanın · <a href="../MODELGO_SETUP.en.md">Kurulum</a></p>
 
 <table>
   <tr>
@@ -313,18 +313,18 @@ Docker içinde `localhost` konteynerin kendisidir. Konteynerin erişebildiği bi
   </tr>
   <tr>
     <td align="center" width="140">
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><img src="../sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><strong>SSY Cloud</strong></a>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><img src="../sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><strong>SSY Cloud</strong></a>
     </td>
     <td>
-      神☯机▪靐SHENJI’e sponsor olduğu için <strong>SSY Cloud (胜算云)</strong>’a teşekkürler! <strong>SSY Cloud</strong>, OpenAI uyumlu hepsi bir arada bir AI model yönlendirici ağ geçididir — tek bir API anahtarıyla önde gelen dil, görüntü, görsel ve video modellerine erişebilirsiniz; uç nokta 神☯机▪靐SHENJI’te önceden yapılandırılmıştır. <strong>¥5 ücretsiz kredi</strong> kazanmak için bu <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI">神☯机▪靐SHENJI bağlantısıyla kaydolun</a>.
+      SHENJI剪辑’e sponsor olduğu için <strong>SSY Cloud (胜算云)</strong>’a teşekkürler! <strong>SSY Cloud</strong>, OpenAI uyumlu hepsi bir arada bir AI model yönlendirici ağ geçididir — tek bir API anahtarıyla önde gelen dil, görüntü, görsel ve video modellerine erişebilirsiniz; uç nokta SHENJI剪辑’te önceden yapılandırılmıştır. <strong>¥5 ücretsiz kredi</strong> kazanmak için bu <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑">SHENJI剪辑 bağlantısıyla kaydolun</a>.
     </td>
   </tr>
 </table>
 
 ### Açık Kaynak Altyapısı ve Destekçiler
 
-神☯机▪靐SHENJI'in mühendislik, CI güvenliği, dokümantasyon ve küresel yerelleştirme süreçlerini destekleyen açık kaynak ve girişim programlarına teşekkürler:
+SHENJI剪辑'in mühendislik, CI güvenliği, dokümantasyon ve küresel yerelleştirme süreçlerini destekleyen açık kaynak ve girişim programlarına teşekkürler:
 
 <table>
   <tr>
@@ -432,7 +432,7 @@ Başarısız olan aşamayı kontrol edin: altyazı/transkripsiyon, model bağlan
 
 ## Katkıda bulunun
 
-Hata düzeltmeleri, klip örnekleri, geri bildirimler ve çeviri iyileştirmeleri memnuniyetle karşılanır. 神☯机▪靐SHENJI işinize yaradıysa bir yıldız çok makbule geçer.
+Hata düzeltmeleri, klip örnekleri, geri bildirimler ve çeviri iyileştirmeleri memnuniyetle karşılanır. SHENJI剪辑 işinize yaradıysa bir yıldız çok makbule geçer.
 
 - **Sohbet:** [GitHub Discussions](https://github.com/Junyi13419/shenji-clip/discussions) · [İlk klip soruları](https://github.com/Junyi13419/shenji-clip/discussions/128) · [Fikirler](https://github.com/Junyi13419/shenji-clip/discussions/129)
 - **Hatalar:** işletim sistemi, sürüm, model, adımlar ve temizlenmiş günlüklerle [issue formunu](https://github.com/Junyi13419/shenji-clip/issues/new/choose) kullanın

@@ -30,9 +30,9 @@
 产物：
 ```
 src-tauri/target/release/bundle/macos/
-├── 神☯机▪靐SHENJI.app
-├── 神☯机▪靐SHENJI_<version>_aarch64.dmg
-└── 神☯机▪靐SHENJI.Desktop_<version>_aarch64.app.tar.gz   # 应用内更新；有密钥时还有 .sig
+├── SHENJI剪辑.app
+├── SHENJI剪辑_<version>_aarch64.dmg
+└── SHENJI剪辑.Desktop_<version>_aarch64.app.tar.gz   # 应用内更新；有密钥时还有 .sig
 ```
 
 ### Windows x64
@@ -46,7 +46,7 @@ bash scripts/build_windows_x64.sh
 产物：
 ```
 src-tauri/target/release/bundle/nsis/
-└── 神☯机▪靐SHENJI_<version>_x64-setup.exe
+└── SHENJI剪辑_<version>_x64-setup.exe
 ```
 
 Windows 与 macOS 的唯一结构差异：macOS 是构建后把 `python/ backend/ ffmpeg/` 注入 `.app`
@@ -70,8 +70,8 @@ Tauri 合并，不影响 macOS。
 
 - Python：`resources/python/bin/python3`（unix）或 `resources/python/python.exe`（Windows）
 - ffmpeg：`resources/ffmpeg/ffmpeg[.exe]`，通过 `SHENJICLIP_FFMPEG_PATH` / `SHENJICLIP_FFPROBE_PATH` 传给后端
-- 数据目录：Rust 侧设置 `SHENJICLIP_APP_DIR=<平台数据目录>/神☯机▪靐SHENJI`
-  （macOS `~/Library/Application Support/神☯机▪靐SHENJI`，Windows `%APPDATA%\神☯机▪靐SHENJI`）
+- 数据目录：Rust 侧设置 `SHENJICLIP_APP_DIR=<平台数据目录>/SHENJI剪辑`
+  （macOS `~/Library/Application Support/SHENJI剪辑`，Windows `%APPDATA%\SHENJI剪辑`）
 - Windows 额外：`PYTHONUTF8=1`（后端 stdout 有 emoji，否则 GBK 控制台直接 UnicodeEncodeError）、
   `CREATE_NO_WINDOW`（不弹黑框）
 

@@ -1,6 +1,6 @@
 # Contributing Guide
 
-神☯机▪靐SHENJI accepts bug fixes, documentation and translation improvements, and feature contributions with a confirmed scope. If this is your first contribution, start with the [README](../README.md), [repository layout](../docs/REPOSITORY_LAYOUT.md), and [roadmap](../docs/ROADMAP.md). This is maintained independently in personal spare time, so response times may vary.
+SHENJI剪辑 accepts bug fixes, documentation and translation improvements, and feature contributions with a confirmed scope. If this is your first contribution, start with the [README](../README.md), [repository layout](../docs/REPOSITORY_LAYOUT.md), and [roadmap](../docs/ROADMAP.md). This is maintained independently in personal spare time, so response times may vary.
 
 ## Choose a Feedback Channel
 

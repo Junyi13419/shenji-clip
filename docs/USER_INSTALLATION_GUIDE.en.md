@@ -2,7 +2,7 @@
 
 [简体中文](USER_INSTALLATION_GUIDE.md) · [README](../README.md) · [Troubleshooting](FAQ.en.md)
 
-## Choose how to run 神☯机▪靐SHENJI
+## Choose how to run SHENJI剪辑
 
 | Environment | Recommended option |
 | --- | --- |
@@ -18,7 +18,7 @@ Large files and local models need additional memory and disk space. Allow space 
 
 ### macOS
 
-Open the `.dmg`, drag 神☯机▪靐SHENJI into Applications, and double-click to launch it directly. Starting in **v1.7.3**, macOS (Apple Silicon) builds are signed with an Apple Developer ID certificate and notarized by Apple, so no Gatekeeper workaround is needed. Confirm the installer came from this repository’s Releases.
+Open the `.dmg`, drag SHENJI剪辑 into Applications, and double-click to launch it directly. Starting in **v1.7.3**, macOS (Apple Silicon) builds are signed with an Apple Developer ID certificate and notarized by Apple, so no Gatekeeper workaround is needed. Confirm the installer came from this repository’s Releases.
 
 ### Windows
 
@@ -28,10 +28,10 @@ Run `x64-setup.exe` and follow the installer. Installation is per user; routine 
 
 Starting in **v1.7.3**, macOS (Apple Silicon) builds are signed with an Apple Developer ID certificate and notarized by Apple. Windows x64 installers do not yet carry a code-signing certificate (tracked in [#119](https://github.com/Junyi13419/shenji-clip/issues/119)) and bundle portable Python + FFmpeg, so fresh Windows releases can trigger Windows SmartScreen or antivirus false positives. Every release installer is built publicly on GitHub Actions (`Desktop Build`) from the tagged source commit and ships with `build-provenance.json` listing the exact commit SHA and installer SHA-256 hashes:
 
-- Windows PowerShell: `Get-FileHash 神☯机▪靐SHENJI.Desktop_<version>_x64-setup.exe -Algorithm SHA256`
-- macOS Terminal: `shasum -a 256 神☯机▪靐SHENJI.Desktop_<version>_aarch64.dmg`
+- Windows PowerShell: `Get-FileHash SHENJI剪辑.Desktop_<version>_x64-setup.exe -Algorithm SHA256`
+- macOS Terminal: `shasum -a 256 SHENJI剪辑.Desktop_<version>_aarch64.dmg`
 
-If you prefer not to run unsigned binaries, you can run 神☯机▪靐SHENJI via Docker (`DOCKER.md`), CLI/MCP (`uvx shenjiclip-mcp`), or directly from source.
+If you prefer not to run unsigned binaries, you can run SHENJI剪辑 via Docker (`DOCKER.md`), CLI/MCP (`uvx shenjiclip-mcp`), or directly from source.
 
 ## First run
 
@@ -60,8 +60,8 @@ Common sticking points on a first run are in [Discussion #128](https://github.co
 | Option | What you need |
 | --- | --- |
 | Cloud API | A provider account, working API key, access to the selected model, and network access; the provider bills API usage |
-| Ollama | Start Ollama, run `ollama pull qwen2.5:7b`, and select Ollama in 神☯机▪靐SHENJI; for long videos raise the context to 16384 or more (`OLLAMA_CONTEXT_LENGTH` or `num_ctx`) |
-| LM Studio | Download and load a model, start Local Server, and select an available model in 神☯机▪靐SHENJI; for long videos set Context Length to 16384 or more when loading the model |
+| Ollama | Start Ollama, run `ollama pull qwen2.5:7b`, and select Ollama in SHENJI剪辑; for long videos raise the context to 16384 or more (`OLLAMA_CONTEXT_LENGTH` or `num_ctx`) |
+| LM Studio | Download and load a model, start Local Server, and select an available model in SHENJI剪辑; for long videos set Context Length to 16384 or more when loading the model |
 
 Local presets do not require a cloud API key, but inference uses your hardware. Whisper converts speech to text. The subtitle route uses a language model on subtitles or copy. The visual route needs a multimodal model and sends sampled frames only after you explicitly enable it. Configure each one separately.
 
@@ -73,11 +73,11 @@ Default desktop data directories:
 
 | Platform | Directory |
 | --- | --- |
-| macOS | `~/Library/Application Support/神☯机▪靐SHENJI` |
-| Windows | `%APPDATA%\神☯机▪靐SHENJI` |
-| Linux / CLI | `~/.local/share/神☯机▪靐SHENJI` |
+| macOS | `~/Library/Application Support/SHENJI剪辑` |
+| Windows | `%APPDATA%\SHENJI剪辑` |
+| Linux / CLI | `~/.local/share/SHENJI剪辑` |
 
-If you set `--data-dir` / `SHENJICLIP_DATA_DIR`, use that directory instead. Logs are usually in its `logs` subdirectory. Back up the project files, database, and settings together. Settings may contain API keys, so protect your backups. Do not uninstall, delete the database, or clear your data directory as a routine troubleshooting step. Do not assume an automatic backup exists. Uninstalling on Windows keeps the data directory by default; `%APPDATA%\神☯机▪靐SHENJI` is deleted only if you tick "Also delete my 神☯机▪靐SHENJI data (projects, settings, API keys)" in the uninstaller, and upgrades never delete it.
+If you set `--data-dir` / `SHENJICLIP_DATA_DIR`, use that directory instead. Logs are usually in its `logs` subdirectory. Back up the project files, database, and settings together. Settings may contain API keys, so protect your backups. Do not uninstall, delete the database, or clear your data directory as a routine troubleshooting step. Do not assume an automatic backup exists. Uninstalling on Windows keeps the data directory by default; `%APPDATA%\SHENJI剪辑` is deleted only if you tick "Also delete my SHENJI剪辑 data (projects, settings, API keys)" in the uninstaller, and upgrades never delete it.
 
 ## Help
 

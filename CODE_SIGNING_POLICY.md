@@ -4,7 +4,7 @@ Free code signing provided by [SignPath.io](https://signpath.io), certificate by
 
 ## Scope
 
-This policy applies to all officially published Windows installers and executable artifacts of **神☯机▪靐SHENJI** released through the [Junyi13419/shenji-clip](https://github.com/Junyi13419/shenji-clip) GitHub repository.
+This policy applies to all officially published Windows installers and executable artifacts of **SHENJI剪辑** released through the [Junyi13419/shenji-clip](https://github.com/Junyi13419/shenji-clip) GitHub repository.
 
 ## Team Roles
 
@@ -18,10 +18,10 @@ All release artifacts are built reproducibly on GitHub Actions ([`.github/workfl
 
 ## Privacy Policy
 
-神☯机▪靐SHENJI is a local-first desktop application. It does not upload your media files, subtitles, or API keys to 神☯机▪靐SHENJI servers unless you explicitly opt in or initiate an action that requires a third-party service.
+SHENJI剪辑 is a local-first desktop application. It does not upload your media files, subtitles, or API keys to SHENJI剪辑 servers unless you explicitly opt in or initiate an action that requires a third-party service.
 
 Specifically:
-- **Local media processing**: Video cutting, reframing, caption burning, and rendering run locally on the user's machine; source videos are never uploaded to any 神☯机▪靐SHENJI server by default.
+- **Local media processing**: Video cutting, reframing, caption burning, and rendering run locally on the user's machine; source videos are never uploaded to any SHENJI剪辑 server by default.
 - **User-configured AI providers**: Model API keys are stored locally on the device and sent only to the model provider endpoint explicitly configured by the user (or run completely offline with Ollama / LM Studio).
 - **Strict opt-in failure diagnostics**: Failure diagnostic logs and redacted video clips (up to 60 seconds) are **disabled by default** (`off`) and are only uploaded after the user explicitly checks the consent options; uploaded diagnostics are automatically deleted after 14 days and are never used to train models.
 - **Anonymous analytics & crash reporting**: Anonymous usage analytics (PostHog) and optional crash reports (Sentry, when configured at build time; `send_default_pii` disabled, no video/subtitles/keys) are documented in [Privacy Policy](docs/PRIVACY.en.md) and can be disabled individually at any time in **Settings → App**.

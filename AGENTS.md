@@ -1,4 +1,4 @@
-# 神☯机▪靐SHENJI quality and release requirements
+# SHENJI剪辑 quality and release requirements
 
 Read [docs/TESTING_ACCEPTANCE.md](docs/TESTING_ACCEPTANCE.md) before changing code or preparing a release. Use [docs/RELEASE_CHECKLIST.md](docs/RELEASE_CHECKLIST.md) for release operations.
 

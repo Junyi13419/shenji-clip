@@ -1,4 +1,4 @@
-# 神☯机▪靐SHENJI 社区看板
+# SHENJI剪辑 社区看板
 
 公开想法进 GitHub Discussions，已经决定要跟的事进 GitHub Issues，公开路线图用 GitHub Projects。
 这三样都在公开仓库的免费额度里。第二阶段再考虑自建 Quackback，现在不建。
@@ -8,7 +8,7 @@
 
 ## 为什么现在就定这套
 
-神☯机▪靐SHENJI 的用户已经在 GitHub 上。v1.2.1 的下载以 Windows 安装包为主，仓库里同时有桌面、Docker 和 CLI 用户。
+SHENJI剪辑 的用户已经在 GitHub 上。v1.2.1 的下载以 Windows 安装包为主，仓库里同时有桌面、Docker 和 CLI 用户。
 再引入一套账号、投票和看板，等于让同一个人维护两个产品。
 
 现在的反馈是散的：应用内一句、GitHub Issue 一堆，Discussions 开着但还是默认分类，没有公开路线图。飞书表格不再收反馈：界面有八种语言，一张中文表跟着走不了。
@@ -42,7 +42,7 @@ Issue 区曾经被「用不了」和「我觉得应该」混在一起。入口�
             GitHub Issue
                  │
                  ▼
-         神☯机▪靐SHENJI Roadmap
+         SHENJI剪辑 Roadmap
      Exploring → Researching → Planned → Building → Testing → Shipped
                  │
                  ▼
@@ -57,7 +57,7 @@ Discussions 里的帖子不是承诺。Issue 才是进入 backlog 的需求。Pr
 
 | 分类 | 谁来写 | 写什么 |
 | --- | --- | --- |
-| Ideas | 任何人 | 希望 神☯机▪靐SHENJI 支持什么。先写场景 |
+| Ideas | 任何人 | 希望 SHENJI剪辑 支持什么。先写场景 |
 | Use Cases | 任何人 | 拿它做游戏切片、播客、课程、短剧 |
 | AI Models | 任何人 | 希望支持哪个模型，现在缺在名单里还是效果不行 |
 | Q&A | 任何人 | 怎么用。能复现的故障仍开 Issue |
@@ -69,7 +69,7 @@ Polls 留给维护者发起投票，不作为日常入口。
 
 ## 路线图六列
 
-Project 名称是 **神☯机▪靐SHENJI Roadmap**，设为公开。Status 只有这六列：
+Project 名称是 **SHENJI剪辑 Roadmap**，设为公开。Status 只有这六列：
 
 | 列 | 含义 | 谁能放进去 |
 | --- | --- | --- |
@@ -101,7 +101,7 @@ Agent 读完后写出本周信号：哪几条是同一件事、哪几条已经�
 1. 按 [issue-body.md](community/issue-body.md) 建 Issue，标题 `[Feature] …`
 2. 打上 `feature` 和对应的 `status:*`
 3. 正文链到相关 Discussions
-4. 把 Issue 加进 神☯机▪靐SHENJI Roadmap，Status 设成你说的那一列
+4. 把 Issue 加进 SHENJI剪辑 Roadmap，Status 设成你说的那一列
 5. 回讨论帖，链到 Issue
 
 你说「最近 30 天呼声最高、还没进路线图的需求」时，Agent 只分析，不开 Issue。
@@ -143,7 +143,7 @@ Building 和 Testing 现在是空的：更新日志里没有「已写完、还�
 
 下一次发行看 Building 里已经攒了什么，不按单个 PR 决定。社区新想法默认停在 Exploring，不插进已经排好的顺序，除非它就是其中一件的复现。
 
-1. **看板是排期本身。** 六列装在公开 Project「神☯机▪靐SHENJI Roadmap」上。种子 Issue 按 `docs/community/roadmap-seed.json` 放进对应列。
+1. **看板是排期本身。** 六列装在公开 Project「SHENJI剪辑 Roadmap」上。种子 Issue 按 `docs/community/roadmap-seed.json` 放进对应列。
 2. **v1.3.1 之后按这个顺序做产品，社区新想法默认停在 Exploring：**
    - Windows 真机验证。安装包已经是下载主力，交接记录里仍没有干净机器跑通的结论。
    - Apple 公证和 Windows 代码签名。应用内更新和崩溃上报已经在 v1.3.1，未签名仍会拦住安装。

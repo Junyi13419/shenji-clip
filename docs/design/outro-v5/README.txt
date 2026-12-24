@@ -1,4 +1,4 @@
-神☯机▪靐SHENJI outro v5 — SILVER CUT / 1.8 seconds / 60 fps
+SHENJI剪辑 outro v5 — SILVER CUT / 1.8 seconds / 60 fps
 
 V4 motion and sound retained. Credit caption enlarged from 16 to 28 design
 pixels, brightened to light gray, changed to readable title case,

@@ -1,10 +1,10 @@
-# ModelGo 接入指南（神☯机▪靐SHENJI）
+# ModelGo 接入指南（SHENJI剪辑）
 
 [English](MODELGO_SETUP.en.md) · **简体中文**
 
 **ModelGo** 是面向开发者、团队和企业的一站式 AI 模型聚合平台，通过一个 API Key 即可调用 Claude、GPT、Gemini、DeepSeek 等热门文本模型以及图片、语音、视频多模态模型，完整兼容 OpenAI 与 Anthropic 协议，服务可用性 99.99%，并提供 7×24 小时技术支持与逐笔账单/预算上限管理。
 
-> **神☯机▪靐SHENJI 专属福利**：通过 [ModelGo 专属链接](https://modelgo.ai/?utm_source=shenjiclip&utm_medium=sponsorship&utm_content=docs&campaign_id=shenjiclip&ad_group_id=docs) 注册即享 **6 折 DeepSeek V4.1 Flash**，首次充值最高可享 **25 美元奖励**。
+> **SHENJI剪辑 专属福利**：通过 [ModelGo 专属链接](https://modelgo.ai/?utm_source=shenjiclip&utm_medium=sponsorship&utm_content=docs&campaign_id=shenjiclip&ad_group_id=docs) 注册即享 **6 折 DeepSeek V4.1 Flash**，首次充值最高可享 **25 美元奖励**。
 
 ---
 
@@ -16,13 +16,13 @@
 
 ---
 
-## 第二步：在 神☯机▪靐SHENJI 中一键接入
+## 第二步：在 SHENJI剪辑 中一键接入
 
 ### 方式 A：推荐位直接选择（`v1.6.3+` 开箱即用）
 
-1. 打开 神☯机▪靐SHENJI，首次启动弹窗中默认已选中 **ModelGo**；或前往 **设置 → AI 模型**，在「推荐」首位点击 **ModelGo**。
+1. 打开 SHENJI剪辑，首次启动弹窗中默认已选中 **ModelGo**；或前往 **设置 → AI 模型**，在「推荐」首位点击 **ModelGo**。
 2. 将上一步创建的 ModelGo API Key 粘贴到密钥输入框。
-3. 点击 **测试连接** / **一键配置模型**，神☯机▪靐SHENJI 会自动完成分析、视觉与封面生图模型匹配。
+3. 点击 **测试连接** / **一键配置模型**，SHENJI剪辑 会自动完成分析、视觉与封面生图模型匹配。
 
 ### 方式 B：手动填写 OpenAI 兼容接口（任意版本通用）
 

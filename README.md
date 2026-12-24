@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="src-tauri/icons/128x128.png" alt="神☯机▪靐SHENJI" width="76" height="76">
+<img src="src-tauri/icons/128x128.png" alt="SHENJI剪辑" width="76" height="76">
 
-# 神☯机▪靐SHENJI
+# SHENJI剪辑
 
 ### Turn any video, link, or live stream into ready-to-post clips.
 
@@ -24,7 +24,7 @@
 
 <!-- hero-cta:start -->
 <p>
-  <a href="https://1985.bbroot.com/en/"><img src="docs/images/download-button.svg" alt="Download 神☯机▪靐SHENJI" width="248" height="55"></a>&nbsp;&nbsp;
+  <a href="https://1985.bbroot.com/en/"><img src="docs/images/download-button.svg" alt="Download SHENJI剪辑" width="248" height="55"></a>&nbsp;&nbsp;
   
 </p>
 <p><sub>macOS (Homebrew): <code>download the .dmg installer</code></sub></p>
@@ -43,11 +43,11 @@
 
 - **GitHub**：https://github.com/Junyi13419
 - **X (Twitter)**：https://x.com/SHENJI134
-- **YouTube**：https://youtube.com/@神机SHENJI
+- **YouTube**：https://youtube.com/@SHENJI剪辑
 - **Email**：chengjunyi1220@gmail.com
 - **官网**：https://1985.bbroot.com
 
-> 本仓库基于开源项目 AutoClip（MIT）二次开发并改名为 神☯机▪靐SHENJI / 神机剪辑，原项目版权与许可声明见 LICENSE。
+> 本仓库基于开源项目 AutoClip（MIT）二次开发并改名为 SHENJI剪辑 / SHENJI剪辑，原项目版权与许可声明见 LICENSE。
 <!-- shenji-contact:end -->
 
 
@@ -55,24 +55,24 @@
 
 ## Overview
 
-Drop in a link, local video, or **live stream replay** — 神☯机▪靐SHENJI finds the best moments, tracks the speaker, burns in captions, generates covers, and exports ready-to-post clips for TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu, and Bilibili.
+Drop in a link, local video, or **live stream replay** — SHENJI剪辑 finds the best moments, tracks the speaker, burns in captions, generates covers, and exports ready-to-post clips for TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu, and Bilibili.
 
 **Local-first by design:** cutting and rendering run directly on your computer with no upload queues and no monthly fee. Bring your own API key or run 100% offline with **Ollama / LM Studio + Whisper / SenseVoice**.
 
-![神☯机▪靐SHENJI walkthrough from import to finished clips and scheduling](docs/images/v1.7/overview.webp)
+![SHENJI剪辑 walkthrough from import to finished clips and scheduling](docs/images/v1.7/overview.webp)
 
 <p align="center"><em>Paste a link or drop in a file → Choose a platform and start a task → Track progress on the home screen → Open the finished clips → Edit captions in Studio → Schedule posts. Processing is sped up. Progress and dates are illustrative.</em></p>
 
-**[Watch the film · 0:52](https://pub-3fb92949b9c2480b89feec5ec03f3540.r2.dev/cases/readme-20261214-v7/神☯机▪靐SHENJI.mp4)** · See how a replay becomes a short. Compare three reference styles with the vertical clips 神☯机▪靐SHENJI made from an interview, then see a sample publishing week.
+**[Watch the film · 0:52](https://pub-3fb92949b9c2480b89feec5ec03f3540.r2.dev/cases/readme-20261214-v7/SHENJI剪辑.mp4)** · See how a replay becomes a short. Compare three reference styles with the vertical clips SHENJI剪辑 made from an interview, then see a sample publishing week.
 
-Choose **Watch a sample** to explore the bundled project without a key. 神☯机▪靐SHENJI is MIT-licensed. Cloud providers may charge for usage.
+Choose **Watch a sample** to explore the bundled project without a key. SHENJI剪辑 is MIT-licensed. Cloud providers may charge for usage.
 
 <!-- top-sponsors:start -->
 <table width="100%">
   <tr>
     <td align="center">
-      <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with 神☯机▪靐SHENJI</strong></a><br>
-      <sub>Put your AI API or creator tool in front of 神☯机▪靐SHENJI users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
+      <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with SHENJI剪辑</strong></a><br>
+      <sub>Put your AI API or creator tool in front of SHENJI剪辑 users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
     </td>
   </tr>
 </table>
@@ -80,7 +80,7 @@ Choose **Watch a sample** to explore the bundled project without a key. 神☯�
 
 ## Examples
 
-Play each full 神☯机▪靐SHENJI export or open the source for comparison. Vertical clips are reframed with English captions. Landscape clips keep the original Chinese subtitles.
+Play each full SHENJI剪辑 export or open the source for comparison. Vertical clips are reframed with English captions. Landscape clips keep the original Chinese subtitles.
 
 ### Vertical · Streams, interviews and podcasts
 
@@ -265,7 +265,7 @@ For [stream highlights](https://1985.bbroot.com/en/features/game-streams/), impo
 
 **Schedule the clips** · Select finished clips, choose posting days and review the queue in the publishing calendar. Scheduling requires a connected account and a supported platform.
 
-## Inside 神☯机▪靐SHENJI
+## Inside SHENJI剪辑
 
 <table>
 <tr>
@@ -292,17 +292,17 @@ For [stream highlights](https://1985.bbroot.com/en/features/game-streams/), impo
 
 | Use case | Recommended setup | Requirements |
 | :--- | :--- | :--- |
-| **Desktop app (easiest)** | [Download 神☯机▪靐SHENJI](https://1985.bbroot.com/en/) or `download the .dmg installer` (macOS) | Apple Silicon macOS or Windows 10/11 x64 (Python &amp; FFmpeg bundled) |
+| **Desktop app (easiest)** | [Download SHENJI剪辑](https://1985.bbroot.com/en/) or `download the .dmg installer` (macOS) | Apple Silicon macOS or Windows 10/11 x64 (Python &amp; FFmpeg bundled) |
 | **AI agents / CLI / MCP** | `uvx shenjiclip-mcp` or `npx skills add Junyi13419/shenji-clip` | Python 3.10+ (3.11 recommended) &amp; FFmpeg |
 | **Self-hosted / Linux / Intel Mac** | `docker compose up -d --build` | Docker &amp; Compose v2 |
 
 ### 1. Desktop App
 
-1. **macOS (Apple Silicon):** run `download the .dmg installer` (official Homebrew Cask), or visit the **[神☯机▪靐SHENJI website](https://1985.bbroot.com/en/)** to download the **macOS** or **Windows** installer. For previous versions or checksums, see [GitHub Releases](https://github.com/Junyi13419/shenji-clip/releases).
+1. **macOS (Apple Silicon):** run `download the .dmg installer` (official Homebrew Cask), or visit the **[SHENJI剪辑 website](https://1985.bbroot.com/en/)** to download the **macOS** or **Windows** installer. For previous versions or checksums, see [GitHub Releases](https://github.com/Junyi13419/shenji-clip/releases).
 2. Open **Settings**, pick a cloud provider (or start Ollama / LM Studio), test the connection, and save — or click **Watch a sample** with no API key.
 3. Paste a video link, drop a file, or switch to **Live Replay** to connect OBS or import a stream recording. Pick your platforms and click **Generate**.
 
-> **New to 神☯机▪靐SHENJI?** Follow the **[2-Minute Desktop Quickstart (with UI GIFs) →](docs/QUICKSTART.en.md)** — step-by-step setup with zero paid configuration needed.
+> **New to SHENJI剪辑?** Follow the **[2-Minute Desktop Quickstart (with UI GIFs) →](docs/QUICKSTART.en.md)** — step-by-step setup with zero paid configuration needed.
 
 > Installers are built publicly on GitHub Actions (`Desktop Build`) with `build-provenance.json` SHA-256 verification. **macOS (Apple Silicon)** builds produced by this fork are **not Apple-notarized** — on first launch, right-click the app in Finder and choose **Open**. **Windows x64** builds are also unsigned: click **More info → Run anyway** on SmartScreen. See **[Code Signing &amp; Verification Guide](docs/CODE_SIGNING.md)** and **[Code Signing Policy](CODE_SIGNING_POLICY.md)** (Windows signing tracked in [#119](https://github.com/Junyi13419/shenji-clip/issues/119)).
 
@@ -373,9 +373,9 @@ Measured on an Apple Silicon Mac (LLM cost estimated with `qwen-plus`; excludes 
   <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><img src="docs/sponsors/modelgo-banner-en.jpg" alt="ModelGo" width="100%"></a>
 </p>
 
-<p>Thanks to <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a> for flagship sponsoring 神☯机▪靐SHENJI! <strong>ModelGo</strong> is an all-in-one AI model gateway for developers, teams, and enterprises — offering Claude, GPT, Gemini, DeepSeek, and the latest image, audio, and video multimodal models. Compatible with both OpenAI and Anthropic protocols with <strong>99.99% uptime</strong>, 24/7 engineering support, per-call billing visibility, and budget spend caps.</p>
+<p>Thanks to <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a> for flagship sponsoring SHENJI剪辑! <strong>ModelGo</strong> is an all-in-one AI model gateway for developers, teams, and enterprises — offering Claude, GPT, Gemini, DeepSeek, and the latest image, audio, and video multimodal models. Compatible with both OpenAI and Anthropic protocols with <strong>99.99% uptime</strong>, 24/7 engineering support, per-call billing visibility, and budget spend caps.</p>
 
-<p>🎁 Sign up via this <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>exclusive 神☯机▪靐SHENJI link</strong></a> for <strong>40% off DeepSeek V4.1 Flash</strong> and up to <strong>$25 bonus credit</strong> on your first top-up · <a href="docs/MODELGO_SETUP.en.md">Setup Guide</a></p>
+<p>🎁 Sign up via this <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>exclusive SHENJI剪辑 link</strong></a> for <strong>40% off DeepSeek V4.1 Flash</strong> and up to <strong>$25 bonus credit</strong> on your first top-up · <a href="docs/MODELGO_SETUP.en.md">Setup Guide</a></p>
 
 <table>
   <tr>
@@ -387,7 +387,7 @@ Measured on an Apple Silicon Mac (LLM cost estimated with `qwen-plus`; excludes 
       <strong>Video Generation API · MetaSota (秘塔科技)</strong><br>
       <strong>[MiniMax H3]</strong> High-value video generation backed by <strong>8,000 GPUs</strong>: from <strong>¥0.01/sec (768P)</strong> and <strong>¥0.016/sec (1080P)</strong>. Supports direct <strong>30-second</strong> video output with OpenAI-compatible API and ComfyUI integration — cheaper than self-hosting.<br>
       <strong>[HappyWan]</strong> Limited-time offer: <strong>42% off</strong>!<br>
-      🎁 Sign up via this <a href="https://metaso.cn/minimax-h3/?s=shenjiclip"><strong>exclusive 神☯机▪靐SHENJI link</strong></a> to claim free starter credits and exclusive discounts.
+      🎁 Sign up via this <a href="https://metaso.cn/minimax-h3/?s=shenjiclip"><strong>exclusive SHENJI剪辑 link</strong></a> to claim free starter credits and exclusive discounts.
     </td>
   </tr>
   <tr>
@@ -397,7 +397,7 @@ Measured on an Apple Silicon Mac (LLM cost estimated with `qwen-plus`; excludes 
     </td>
     <td>
       <strong>CogFoundry</strong> is a Singapore-based, production-grade AI execution platform that gives developers and teams single-key access to leading text, image, video, and audio models, with built-in queue and rate-limit scheduling. We are building the foundation to turn AI capabilities into repeatable, predictable outcomes.<br>
-      🎁 <strong>Exclusive perk for 神☯机▪靐SHENJI users:</strong> Sign up via this <a href="https://cogfoundry.ai/?from=shenjiclip"><strong>exclusive link</strong></a> to claim a <strong>$1 welcome bonus</strong> and unlock our limited-time Launch Offer — <strong>5% bonus credit</strong> on your first top-up, <strong>0% platform fee</strong>, and <strong>no top-up minimum</strong>.
+      🎁 <strong>Exclusive perk for SHENJI剪辑 users:</strong> Sign up via this <a href="https://cogfoundry.ai/?from=shenjiclip"><strong>exclusive link</strong></a> to claim a <strong>$1 welcome bonus</strong> and unlock our limited-time Launch Offer — <strong>5% bonus credit</strong> on your first top-up, <strong>0% platform fee</strong>, and <strong>no top-up minimum</strong>.
     </td>
   </tr>
   <tr>
@@ -406,23 +406,23 @@ Measured on an Apple Silicon Mac (LLM cost estimated with `qwen-plus`; excludes 
       <a href="https://go.apimart.ai/tw-shenjiclip"><strong>APIMart</strong></a>
     </td>
     <td>
-      Thanks to <strong>APIMart</strong> for sponsoring 神☯机▪靐SHENJI! <strong>APIMart</strong> is a low-cost API platform for AI image &amp; video generation — GPT-Image-2 from <strong>$0.006/image</strong> (<strong>160+</strong> images per dollar). One async API covers both image and video: submit a task, get an ID, fetch results via polling or callback. Batch tens of thousands of images without timeouts and switch models without changing code. Pay-as-you-go with no monthly fee — <a href="https://go.apimart.ai/tw-shenjiclip">sign up here</a>.
+      Thanks to <strong>APIMart</strong> for sponsoring SHENJI剪辑! <strong>APIMart</strong> is a low-cost API platform for AI image &amp; video generation — GPT-Image-2 from <strong>$0.006/image</strong> (<strong>160+</strong> images per dollar). One async API covers both image and video: submit a task, get an ID, fetch results via polling or callback. Batch tens of thousands of images without timeouts and switch models without changing code. Pay-as-you-go with no monthly fee — <a href="https://go.apimart.ai/tw-shenjiclip">sign up here</a>.
     </td>
   </tr>
   <tr>
     <td align="center" width="140">
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><img src="docs/sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><strong>SSY Cloud</strong></a>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><img src="docs/sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><strong>SSY Cloud</strong></a>
     </td>
     <td>
-      Thanks to <strong>SSY Cloud (胜算云)</strong> for sponsoring 神☯机▪靐SHENJI! <strong>SSY Cloud</strong> is an all-in-one OpenAI-compatible AI model router gateway — one API key unlocks leading language, vision, image, and video models, with the endpoint pre-configured in 神☯机▪靐SHENJI. Sign up via this <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI">神☯机▪靐SHENJI referral link</a> to receive <strong>¥5 free credit</strong>.
+      Thanks to <strong>SSY Cloud (胜算云)</strong> for sponsoring SHENJI剪辑! <strong>SSY Cloud</strong> is an all-in-one OpenAI-compatible AI model router gateway — one API key unlocks leading language, vision, image, and video models, with the endpoint pre-configured in SHENJI剪辑. Sign up via this <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑">SHENJI剪辑 referral link</a> to receive <strong>¥5 free credit</strong>.
     </td>
   </tr>
 </table>
 
 ### Open-Source Infrastructure & Supporters
 
-Grateful to the open-source and startup programs powering 神☯机▪靐SHENJI's engineering, CI security, documentation, and global localization:
+Grateful to the open-source and startup programs powering SHENJI剪辑's engineering, CI security, documentation, and global localization:
 
 <table>
   <tr>
@@ -486,9 +486,9 @@ Grateful to the open-source and startup programs powering 神☯机▪靐SHENJI'
 ## FAQ
 
 <details>
-<summary>Is 神☯机▪靐SHENJI free? Do I need an API key?</summary>
+<summary>Is SHENJI剪辑 free? Do I need an API key?</summary>
 
-Yes — 神☯机▪靐SHENJI is free and MIT-licensed. Cloud analysis, transcription, and AI covers use your own API keys at provider rates (local cover layout is free by default). Ollama and LM Studio require no cloud key. Direct publishing uses your own Bilibili or [Upload-Post](https://www.upload-post.com) account.
+Yes — SHENJI剪辑 is free and MIT-licensed. Cloud analysis, transcription, and AI covers use your own API keys at provider rates (local cover layout is free by default). Ollama and LM Studio require no cloud key. Direct publishing uses your own Bilibili or [Upload-Post](https://www.upload-post.com) account.
 
 </details>
 
@@ -528,17 +528,17 @@ Check the failed stage: subtitles/transcription, model connection, FFmpeg, disk 
 | Models &amp; troubleshooting | [Multi-LLM Setup](docs/MULTI_LLM_PROVIDER_GUIDE.md) (ZH) · [FAQ](docs/FAQ.en.md) |
 | Releases &amp; privacy | [Changelog](docs/CHANGELOG.md) · [Code Signing](docs/CODE_SIGNING.md) · [Code Signing Policy](CODE_SIGNING_POLICY.md) · [Roadmap](docs/ROADMAP.md) (ZH) · [Community Board](docs/COMMUNITY_BOARD.md) (ZH) · [Privacy](docs/PRIVACY.en.md) |
 | Research | [Pick the Moment, Not the Effect](docs/research/2026-10-what-drives-views/article-en.md) · [中文](docs/research/2026-10-what-drives-views/article-zh.md) |
-| Contributing &amp; i18n | [Contributing](.github/CONTRIBUTING.md) (ZH) · [Translating 神☯机▪靐SHENJI](docs/TRANSLATING.md) · [Translation Guide](docs/i18n.md) (ZH) |
+| Contributing &amp; i18n | [Contributing](.github/CONTRIBUTING.md) (ZH) · [Translating SHENJI剪辑](docs/TRANSLATING.md) · [Translation Guide](docs/i18n.md) (ZH) |
 
 ## Contribute
 
-PRs, bug reports, sample clips, and translations are welcome. If 神☯机▪靐SHENJI saves you time, a ⭐ star helps!
+PRs, bug reports, sample clips, and translations are welcome. If SHENJI剪辑 saves you time, a ⭐ star helps!
 
 - **Community:** [GitHub Discussions](https://github.com/Junyi13419/shenji-clip/discussions) · [First-Clip Q&amp;A](https://github.com/Junyi13419/shenji-clip/discussions/128) · [Feature Ideas](https://github.com/Junyi13419/shenji-clip/discussions/129)
 - **Bug reports:** use the [issue template](https://github.com/Junyi13419/shenji-clip/issues/new/choose) with OS, version, model, repro steps, and redacted logs
 - **Partnerships:** [chengjunyi1220@gmail.com](mailto:chengjunyi1220@gmail.com)
 
-神☯机▪靐SHENJI is maintained solo — please expect async replies (no live or 1-on-1 setup support).
+SHENJI剪辑 is maintained solo — please expect async replies (no live or 1-on-1 setup support).
 
 ![Star History](https://api.star-history.com/svg?repos=Junyi13419/shenji-clip&type=Date)
 

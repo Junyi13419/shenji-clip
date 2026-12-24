@@ -7,7 +7,7 @@ old window-only queue, whose pending `File` objects disappeared when the WebView
 
 - Metadata: `<data dir>/studio-import-queue.sqlite3`
 - Managed media: `<data dir>/studio-import-queue/<item-id>/`
-- Project data and the main 神☯机▪靐SHENJI database are not migrated.
+- Project data and the main SHENJI剪辑 database are not migrated.
 
 A batch manifest is committed before source upload starts. Each video is written to a temporary
 file, flushed, hashed, and atomically renamed to a content-addressed name in its item directory.

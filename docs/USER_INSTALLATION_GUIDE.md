@@ -18,7 +18,7 @@
 
 ### macOS
 
-打开 `.dmg`，将 神☯机▪靐SHENJI 拖到“应用程序”，直接双击即可打开。自 **v1.7.3** 起，macOS（Apple Silicon）安装包已通过 Apple Developer ID 签名与 Apple 公证，无需绕过 Gatekeeper。请确认安装包来自本仓库的 Releases。
+打开 `.dmg`，将 SHENJI剪辑 拖到“应用程序”，直接双击即可打开。自 **v1.7.3** 起，macOS（Apple Silicon）安装包已通过 Apple Developer ID 签名与 Apple 公证，无需绕过 Gatekeeper。请确认安装包来自本仓库的 Releases。
 
 ### Windows
 
@@ -28,8 +28,8 @@
 
 自 **v1.7.3** 起，macOS（Apple Silicon）安装包已通过 Apple Developer ID 签名与 Apple 公证。Windows x64 安装包目前尚未购置代码签名证书（进度见 [#119](https://github.com/Junyi13419/shenji-clip/issues/119)），且内置了便携 Python 与 FFmpeg，因此 Windows 新版本仍可能触发 SmartScreen 或杀毒软件启发式误报。所有正式安装包均由公开 GitHub Actions（`Desktop Build`）从对应 tag 自动构建，可在对应 Release 的附件 `build-provenance.json` 中核对源码 commit 与安装包 SHA-256：
 
-- Windows PowerShell：`Get-FileHash 神☯机▪靐SHENJI.Desktop_<version>_x64-setup.exe -Algorithm SHA256`
-- macOS 终端：`shasum -a 256 神☯机▪靐SHENJI.Desktop_<version>_aarch64.dmg`
+- Windows PowerShell：`Get-FileHash SHENJI剪辑.Desktop_<version>_x64-setup.exe -Algorithm SHA256`
+- macOS 终端：`shasum -a 256 SHENJI剪辑.Desktop_<version>_aarch64.dmg`
 
 如不希望运行未签名安装包，可改用 Docker（`DOCKER.md`）、CLI/MCP（`uvx shenjiclip-mcp`）或从源码启动。
 
@@ -60,8 +60,8 @@
 | 方式 | 准备事项 |
 | --- | --- |
 | 云端 API | 服务商账号、可用 API Key、对应的模型访问权限与网络；调用费用由服务商收取 |
-| Ollama | 启动 Ollama，运行 `ollama pull qwen2.5:7b`，在 神☯机▪靐SHENJI 选择 Ollama；长视频请把上下文调到 16384 以上（`OLLAMA_CONTEXT_LENGTH` 或 `num_ctx`） |
-| LM Studio | 下载并加载模型，启动 Local Server，再在 神☯机▪靐SHENJI 选择实际可用的模型；长视频请在加载模型时把 Context Length 调到 16384 以上 |
+| Ollama | 启动 Ollama，运行 `ollama pull qwen2.5:7b`，在 SHENJI剪辑 选择 Ollama；长视频请把上下文调到 16384 以上（`OLLAMA_CONTEXT_LENGTH` 或 `num_ctx`） |
+| LM Studio | 下载并加载模型，启动 Local Server，再在 SHENJI剪辑 选择实际可用的模型；长视频请在加载模型时把 Context Length 调到 16384 以上 |
 
 本地预设不需要云端 API Key；本地硬件仍需承担推理开销。Whisper 负责语音转文字。字幕路线用语言模型分析字幕或文案；视觉路线另需多模态模型，并显式启用后才会发送抽样画面。二者都要单独配置。
 
@@ -73,11 +73,11 @@
 
 | 平台 | 目录 |
 | --- | --- |
-| macOS | `~/Library/Application Support/神☯机▪靐SHENJI` |
-| Windows | `%APPDATA%\神☯机▪靐SHENJI` |
-| Linux / CLI | `~/.local/share/神☯机▪靐SHENJI` |
+| macOS | `~/Library/Application Support/SHENJI剪辑` |
+| Windows | `%APPDATA%\SHENJI剪辑` |
+| Linux / CLI | `~/.local/share/SHENJI剪辑` |
 
-使用 CLI 自定义 `--data-dir` / `SHENJICLIP_DATA_DIR` 时，以实际配置目录为准。日志通常在数据目录的 `logs` 中。备份应同时包含项目文件、数据库和配置；这些配置可能含 API Key，应妥善保存。不要把卸载、删除数据库或清空数据目录作为常规排错步骤，也不要假设已有自动备份。Windows 卸载默认保留数据目录；只有在卸载界面勾选「同时删除 神☯机▪靐SHENJI 数据（项目、设置、API 密钥）」才会删除 `%APPDATA%\神☯机▪靐SHENJI`，升级安装从不删除。
+使用 CLI 自定义 `--data-dir` / `SHENJICLIP_DATA_DIR` 时，以实际配置目录为准。日志通常在数据目录的 `logs` 中。备份应同时包含项目文件、数据库和配置；这些配置可能含 API Key，应妥善保存。不要把卸载、删除数据库或清空数据目录作为常规排错步骤，也不要假设已有自动备份。Windows 卸载默认保留数据目录；只有在卸载界面勾选「同时删除 SHENJI剪辑 数据（项目、设置、API 密钥）」才会删除 `%APPDATA%\SHENJI剪辑`，升级安装从不删除。
 
 ## 获取帮助
 

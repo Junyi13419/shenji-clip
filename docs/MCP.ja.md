@@ -1,8 +1,8 @@
-# 神☯机▪靐SHENJI MCP・AI エージェント連携ガイド
+# SHENJI剪辑 MCP・AI エージェント連携ガイド
 
 [English](MCP.en.md) · [简体中文](CLI_AND_MCP.md) · **日本語** · [한국어](MCP.ko.md) · [Español](MCP.es.md) · [Deutsch](MCP.de.md)
 
-Claude Code、Cursor、Windsurf、OpenCode などの MCP 対応 AI エージェントから 神☯机▪靐SHENJI を直接操作し、長尺動画や配信アーカイブからショート動画を自動生成できます。デスクトップ版と同一のローカルパイプラインを使用するため、サブスク不要・ペイウォールなし・完全ローカルレンダリングで動作します。
+Claude Code、Cursor、Windsurf、OpenCode などの MCP 対応 AI エージェントから SHENJI剪辑 を直接操作し、長尺動画や配信アーカイブからショート動画を自動生成できます。デスクトップ版と同一のローカルパイプラインを使用するため、サブスク不要・ペイウォールなし・完全ローカルレンダリングで動作します。
 
 ---
 
@@ -38,7 +38,7 @@ npx skills add Junyi13419/shenji-clip
 
 | ツール名 | 用途 |
 | :--- | :--- |
-| `get_version` | インストール済み 神☯机▪靐SHENJI のバージョンを取得 |
+| `get_version` | インストール済み SHENJI剪辑 のバージョンを取得 |
 | `list_styles` | 利用可能な編集スタイル（`editorial`、`street`、`news`、`cinema`、`classic` など）を一覧取得 |
 | `start_quick_output` | 切り抜き・字幕焼き込み・表紙生成ジョブを非同期開始 |
 | `get_quick_output_status` | 進捗（`progress` / `stage` / `eta`）をポーリングし、完成動画や投稿キットのパスを取得 |

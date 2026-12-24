@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="../../src-tauri/icons/128x128.png" alt="神☯机▪靐SHENJI" width="72" height="72">
+<img src="../../src-tauri/icons/128x128.png" alt="SHENJI剪辑" width="72" height="72">
 
-# 神☯机▪靐SHENJI
+# SHENJI剪辑
 
 ### Satu tautan. Satu klik.
 
@@ -19,7 +19,7 @@ Aplikasi ini gratis; model cloud dikenai biaya sesuai pemakaian. Buka editor kap
 
 <!-- hero-cta:start -->
 <p>
-  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download 神☯机▪靐SHENJI" width="248" height="55"></a>&nbsp;&nbsp;
+  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download SHENJI剪辑" width="248" height="55"></a>&nbsp;&nbsp;
   
 </p>
 <p><sub>macOS (Homebrew): <code>brew install --cask shenjiclip</code></sub></p>
@@ -33,8 +33,8 @@ Aplikasi ini gratis; model cloud dikenai biaya sesuai pemakaian. Buka editor kap
 <table width="100%">
   <tr>
     <td align="center">
-      <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with 神☯机▪靐SHENJI</strong></a><br>
-      <sub>Put your AI API or creator tool in front of 神☯机▪靐SHENJI users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
+      <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with SHENJI剪辑</strong></a><br>
+      <sub>Put your AI API or creator tool in front of SHENJI剪辑 users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
     </td>
   </tr>
 </table>
@@ -42,7 +42,7 @@ Aplikasi ini gratis; model cloud dikenai biaya sesuai pemakaian. Buka editor kap
 
 </div>
 
-![神☯机▪靐SHENJI v1.6 Live Stream Replays](../images/v1.6/shenjiclip-v1.6-demo.gif)
+![SHENJI剪辑 v1.6 Live Stream Replays](../images/v1.6/shenjiclip-v1.6-demo.gif)
 
 **[Rilis terbaru](https://github.com/Junyi13419/shenji-clip/releases/latest)** adalah versi yang dilaporkan oleh `shenjiclip --version`, dengan pembaruan serentak untuk desktop, CLI, dan MCP. Lihat [catatan perubahan](../CHANGELOG.md) untuk perbaikan output cepat, paginasi takarir (subtitle), pembingkaian pembicara, dan antrean video berdurasi panjang. Harap tingkatkan instalasi versi lama.
 
@@ -186,7 +186,7 @@ Pilih platform untuk menghasilkan video sesuai aturan bingkai dan durasinya. Set
 
 ### Pengemasan sudah siap pakai
 
-Douyin / Xiaohongshu secara default menggunakan gaya wawancara; TikTok / Reels / Shorts secara default menggunakan gaya podcast layar penuh. Anda dapat memilih salah satu tata letak vertikal tanpa mengubah bahasa takarir/teks platform tersebut. Bilibili / YouTube menggunakan format lanskap. Pembingkaian mengikuti pembicara dan mempertahankan bingkai penuh saat tidak ada orang yang terdeteksi. Outro merek aktif secara default dan dapat dinonaktifkan di Pengaturan; teks postingan yang disalin tidak menyertakan kredit 神☯机▪靐SHENJI.
+Douyin / Xiaohongshu secara default menggunakan gaya wawancara; TikTok / Reels / Shorts secara default menggunakan gaya podcast layar penuh. Anda dapat memilih salah satu tata letak vertikal tanpa mengubah bahasa takarir/teks platform tersebut. Bilibili / YouTube menggunakan format lanskap. Pembingkaian mengikuti pembicara dan mempertahankan bingkai penuh saat tidak ada orang yang terdeteksi. Outro merek aktif secara default dan dapat dinonaktifkan di Pengaturan; teks postingan yang disalin tidak menyertakan kredit SHENJI剪辑.
 
 ### Tetap di komputer Anda
 
@@ -297,9 +297,9 @@ Di dalam Docker, `localhost` mengacu pada kontainer itu sendiri. Arahkan ke alam
   <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><img src="../sponsors/modelgo-banner-en.jpg" alt="ModelGo" width="100%"></a>
 </p>
 
-<p>Terima kasih kepada <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a> sebagai sponsor utama 神☯机▪靐SHENJI! <strong>ModelGo</strong> adalah platform agregasi model AI serba ada untuk developer, tim, dan perusahaan — menyediakan Claude, GPT, Gemini, DeepSeek, serta model gambar, audio, dan video terbaru. Kompatibel dengan protokol OpenAI dan Anthropic, uptime <strong>99,99%</strong>, dukungan teknis 24/7, pelacakan biaya per panggilan, dan batas anggaran.</p>
+<p>Terima kasih kepada <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a> sebagai sponsor utama SHENJI剪辑! <strong>ModelGo</strong> adalah platform agregasi model AI serba ada untuk developer, tim, dan perusahaan — menyediakan Claude, GPT, Gemini, DeepSeek, serta model gambar, audio, dan video terbaru. Kompatibel dengan protokol OpenAI dan Anthropic, uptime <strong>99,99%</strong>, dukungan teknis 24/7, pelacakan biaya per panggilan, dan batas anggaran.</p>
 
-<p>🎁 Daftar melalui <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>tautan eksklusif 神☯机▪靐SHENJI</strong></a> untuk <strong>diskon 40% DeepSeek V4.1 Flash</strong> dan bonus hingga <strong>$25</strong> saat top-up pertama · <a href="../MODELGO_SETUP.en.md">Panduan</a></p>
+<p>🎁 Daftar melalui <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>tautan eksklusif SHENJI剪辑</strong></a> untuk <strong>diskon 40% DeepSeek V4.1 Flash</strong> dan bonus hingga <strong>$25</strong> saat top-up pertama · <a href="../MODELGO_SETUP.en.md">Panduan</a></p>
 
 <table>
   <tr>
@@ -313,18 +313,18 @@ Di dalam Docker, `localhost` mengacu pada kontainer itu sendiri. Arahkan ke alam
   </tr>
   <tr>
     <td align="center" width="140">
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><img src="../sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><strong>SSY Cloud</strong></a>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><img src="../sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><strong>SSY Cloud</strong></a>
     </td>
     <td>
-      Terima kasih kepada <strong>SSY Cloud (胜算云)</strong> yang telah mensponsori 神☯机▪靐SHENJI! <strong>SSY Cloud</strong> adalah gateway router model AI serba guna yang kompatibel dengan OpenAI — satu API key untuk model bahasa, visi, gambar, dan video terkemuka, dengan endpoint yang sudah terpasang di 神☯机▪靐SHENJI. Daftar melalui <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI">tautan 神☯机▪靐SHENJI ini</a> untuk mendapatkan <strong>bonus saldo ¥5</strong>.
+      Terima kasih kepada <strong>SSY Cloud (胜算云)</strong> yang telah mensponsori SHENJI剪辑! <strong>SSY Cloud</strong> adalah gateway router model AI serba guna yang kompatibel dengan OpenAI — satu API key untuk model bahasa, visi, gambar, dan video terkemuka, dengan endpoint yang sudah terpasang di SHENJI剪辑. Daftar melalui <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑">tautan SHENJI剪辑 ini</a> untuk mendapatkan <strong>bonus saldo ¥5</strong>.
     </td>
   </tr>
 </table>
 
 ### Infrastruktur & Pendukung Open Source
 
-Terima kasih kepada program open-source dan startup yang mendukung rekayasa, keamanan CI, dokumentasi, dan lokalisasi global 神☯机▪靐SHENJI:
+Terima kasih kepada program open-source dan startup yang mendukung rekayasa, keamanan CI, dokumentasi, dan lokalisasi global SHENJI剪辑:
 
 <table>
   <tr>
@@ -432,7 +432,7 @@ Periksa tahap yang gagal: takarir/transkripsi, koneksi model, FFmpeg, ruang disk
 
 ## Berkontribusi
 
-Perbaikan, contoh klip, masukan, dan penyempurnaan terjemahan sangat diterima. Jika 神☯机▪靐SHENJI membantu Anda, bintang (star) sangat diapresiasi.
+Perbaikan, contoh klip, masukan, dan penyempurnaan terjemahan sangat diterima. Jika SHENJI剪辑 membantu Anda, bintang (star) sangat diapresiasi.
 
 - **Diskusi:** [GitHub Discussions](https://github.com/Junyi13419/shenji-clip/discussions) · [Tanya jawab klip pertama](https://github.com/Junyi13419/shenji-clip/discussions/128) · [Ide](https://github.com/Junyi13419/shenji-clip/discussions/129)
 - **Bug:** gunakan [formulir isu](https://github.com/Junyi13419/shenji-clip/issues/new/choose) beserta sistem operasi, versi, model, langkah reproduksi, dan log yang telah disamarkan

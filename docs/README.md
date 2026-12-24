@@ -1,4 +1,4 @@
-# 神☯机▪靐SHENJI 文档中心
+# SHENJI剪辑 文档中心
 
 [English README](../README.md) · [简体中文 README](i18n/README-ZH.md) · [Roadmap](ROADMAP.md)
 

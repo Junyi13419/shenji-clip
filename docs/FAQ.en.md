@@ -4,11 +4,11 @@
 
 ## Cost, models, and data
 
-### Is 神☯机▪靐SHENJI free? Do I need an API key?
+### Is SHENJI剪辑 free? Do I need an API key?
 
-神☯机▪靐SHENJI itself stays free and open source under MIT. Cloud model providers bill their own usage; consult your provider for pricing, quotas, and model availability. Ollama / LM Studio presets need no cloud API key, but require downloaded models and suitable hardware. Local Whisper needs separate speech components and model files.
+SHENJI剪辑 itself stays free and open source under MIT. Cloud model providers bill their own usage; consult your provider for pricing, quotas, and model availability. Ollama / LM Studio presets need no cloud API key, but require downloaded models and suitable hardware. Local Whisper needs separate speech components and model files.
 
-As of **v1.3.2**, overseas publishing needs your own [Upload-Post](https://www.upload-post.com) account. Free and paid tiers, and daily caps for TikTok, YouTube, Instagram, and other platforms, follow Upload-Post’s own pages. They are not 神☯机▪靐SHENJI promises.
+As of **v1.3.2**, overseas publishing needs your own [Upload-Post](https://www.upload-post.com) account. Free and paid tiers, and daily caps for TikTok, YouTube, Instagram, and other platforms, follow Upload-Post’s own pages. They are not SHENJI剪辑 promises.
 
 ### Are videos uploaded? Can I work offline?
 
@@ -32,7 +32,7 @@ Setup steps are in the [installation guide](USER_INSTALLATION_GUIDE.en.md#see-th
 
 In [Releases](https://github.com/Junyi13419/shenji-clip/releases/latest), choose `aarch64.dmg` for Apple Silicon Mac or `x64-setup.exe` for Windows x64. There is no Intel Mac desktop build; use Docker or the CLI, the same as Linux. Check the actual release assets; `Source code` is not a desktop installer. For a first look, use “用示例项目看看效果” in the app. The example is inside the installer.
 
-Starting in v1.7.3, macOS (Apple Silicon) builds are Apple Developer ID signed & notarized — drag 神☯机▪靐SHENJI into Applications and double-click to open directly. Windows x64 builds remain unsigned: if Windows SmartScreen appears, choose More info → Run anyway. Routine use does not require administrator privileges. Details are in the [installation guide](USER_INSTALLATION_GUIDE.en.md).
+Starting in v1.7.3, macOS (Apple Silicon) builds are Apple Developer ID signed & notarized — drag SHENJI剪辑 into Applications and double-click to open directly. Windows x64 builds remain unsigned: if Windows SmartScreen appears, choose More info → Run anyway. Routine use does not require administrator privileges. Details are in the [installation guide](USER_INSTALLATION_GUIDE.en.md).
 
 ### What if the app is blank or cannot connect to the backend?
 
@@ -124,7 +124,7 @@ After clips are ready, open Publish on a clip. Overseas platforms and Bilibili s
 - Overseas platforms use your own Upload-Post account and the platforms you connected there: TikTok, Instagram, YouTube, Facebook, LinkedIn, X, Threads, Pinterest, Bluesky, Discord, Telegram, and Google Business, as available on that account.
 - Bilibili is one account. Paste a Cookie once in Settings. It must include `SESSDATA`, `bili_jct`, and `DedeUserID`.
 
-Publish now or on a schedule. A Bilibili schedule must be more than two hours ahead. Title and description are optional and default to the clip title. Burned-in captions default on. The title card, about four seconds at the start, defaults on. Visibility defaults to private / self where the platform supports it. 神☯机▪靐SHENJI promises that only for TikTok, YouTube, and Bilibili. You can download the file without publishing.
+Publish now or on a schedule. A Bilibili schedule must be more than two hours ahead. Title and description are optional and default to the clip title. Burned-in captions default on. The title card, about four seconds at the start, defaults on. Visibility defaults to private / self where the platform supports it. SHENJI剪辑 promises that only for TikTok, YouTube, and Bilibili. You can download the file without publishing.
 
 The project page shows publish history and a calendar, and can cancel a schedule that has not gone out. “Plan this week” is overseas only: it fills unpublished clips into Monday, Wednesday, and Friday at 09:00. It does not include Bilibili.
 
@@ -157,9 +157,9 @@ SELECT project_type, COUNT(*) FROM projects GROUP BY project_type;
 
 ### Where are known issues? How can I get help?
 
-Check [known issues](https://github.com/Junyi13419/shenji-clip/issues/96) and [release notes](https://github.com/Junyi13419/shenji-clip/releases) first. Feature ideas and how you use 神☯机▪靐SHENJI go to [Discussions](https://github.com/Junyi13419/shenji-clip/discussions): [welcome and categories](https://github.com/Junyi13419/shenji-clip/discussions/127), [first-clip Q&A](https://github.com/Junyi13419/shenji-clip/discussions/128), and [ideas](https://github.com/Junyi13419/shenji-clip/discussions/129). Reproducible bugs go to Issues. The board rules are in the [community board](COMMUNITY_BOARD.md) (Chinese). If needed, send one email to [chengjunyi1220@gmail.com](mailto:chengjunyi1220@gmail.com) with:
+Check [known issues](https://github.com/Junyi13419/shenji-clip/issues/96) and [release notes](https://github.com/Junyi13419/shenji-clip/releases) first. Feature ideas and how you use SHENJI剪辑 go to [Discussions](https://github.com/Junyi13419/shenji-clip/discussions): [welcome and categories](https://github.com/Junyi13419/shenji-clip/discussions/127), [first-clip Q&A](https://github.com/Junyi13419/shenji-clip/discussions/128), and [ideas](https://github.com/Junyi13419/shenji-clip/discussions/129). Reproducible bugs go to Issues. The board rules are in the [community board](COMMUNITY_BOARD.md) (Chinese). If needed, send one email to [chengjunyi1220@gmail.com](mailto:chengjunyi1220@gmail.com) with:
 
-- OS and CPU architecture, 神☯机▪靐SHENJI version, and desktop / Docker / CLI mode.
+- OS and CPU architecture, SHENJI剪辑 version, and desktop / Docker / CLI mode.
 - Model provider and name, video source and approximate duration, and whether subtitles were supplied.
 - Reproduction steps, failed stage, and an error screenshot or relevant recent logs.
 - API keys, Cookies, private paths, and private transcript text removed from the logs.

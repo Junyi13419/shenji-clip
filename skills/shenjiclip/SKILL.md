@@ -1,14 +1,14 @@
 ---
 name: shenjiclip
 description: >-
-  用 神☯机▪靐SHENJI 把一条 YouTube / B 站链接，或本地长视频（讲座、访谈、播客、课程），做成各平台成片、封面、发布文案和 ZIP 发布包。
+  用 SHENJI剪辑 把一条 YouTube / B 站链接，或本地长视频（讲座、访谈、播客、课程），做成各平台成片、封面、发布文案和 ZIP 发布包。
   当用户要「出片」「做封面」「写发布文案」「打包发布」「从这个链接做短视频」时使用。
   只要原始高光切片、合集，或把旧切片发到 Upload-Post 时不要用这份说明，改读 references/legacy.md。
 ---
 
-# 神☯机▪靐SHENJI：从链接或长视频到发布包
+# SHENJI剪辑：从链接或长视频到发布包
 
-神☯机▪靐SHENJI 在本机把一条素材做成可发布的成片。产物和桌面应用共用数据目录，桌面首页能看到同一个项目。
+SHENJI剪辑 在本机把一条素材做成可发布的成片。产物和桌面应用共用数据目录，桌面首页能看到同一个项目。
 
 先调用 `get_version`（或 `shenjiclip --version`）读取当前安装的版本。版本号来自安装包，不要和文档里的数字核对。首次在当前机器运行或遇到报错时，先调用 `check_environment` 确认本机 `ffmpeg`、`ffprobe` 与模型配置就绪（注意：装好 Skill 只是给 Agent 教用法，不等于本机已安装运行依赖）。
 
@@ -30,11 +30,11 @@ description: >-
 
 - 只要带评分的原始切片和合集：读 [references/legacy.md](references/legacy.md)。
 - 把已经切好的旧片段发到 TikTok / YouTube 等（Upload-Post）：同样读那份参考，不要走下面的出片流程。
-- 用户只是在问 神☯机▪靐SHENJI 怎么安装、或还没有视频：先说明装法，不要空跑任务。
+- 用户只是在问 SHENJI剪辑 怎么安装、或还没有视频：先说明装法，不要空跑任务。
 
 ## 先选调用方式
 
-1. **有 神☯机▪靐SHENJI MCP 工具** → 用工具，不要自己拼命令。
+1. **有 SHENJI剪辑 MCP 工具** → 用工具，不要自己拼命令。
 2. **没有 MCP，但能跑 shell** → `shenjiclip produce <source> --json`。
 3. **两者都没有** → 一行安装：`uvx shenjiclip-mcp`，skill 用 `npx skills add Junyi13419/shenji-clip`。备选是在仓库根目录执行 `python -m pip install -r requirements.txt`，再执行 `python -m pip install --no-deps .`。详见 `docs/CLI_AND_MCP.md`。
 
@@ -60,12 +60,12 @@ shenjiclip outputs PROJECT_ID --export-kits
 
 ## 示例 2：选剪辑风格
 
-内置风格有五个：`editorial`（杂志风）、`street`（街头快剪）、`news`（新闻）、`cinema`（电影）、`classic`（经典）；除此之外，神☯机▪靐SHENJI 还支持云端热更新目录中的 **370+ 款动态模版**（含纯代码动效模版与本地 3 层 ONNX 景深模版 `depth_billboard`、`depth_zen`、`depth_chapter_num`、`depth_neon_glow`、`depth_card_peek` 等），在 CLI/MCP `render_from_plan` 与桌面导入中均支持**按需自动下载安装**（离线时优雅降级，不报错）；省略 `template` 时竖屏自动走 V2 智能选款，传 `classic` 可显式关闭 HTML 包装。竖版版式 `portrait_style`（`auto` / `interview` / `podcast`）只改竖版布局，不代替剪辑风格；竖屏 `crop` 自动调用说话人追踪与双人全景 `fit` 防裁切。不存在的伪造模板 id 返回 `invalid_input`。
+内置风格有五个：`editorial`（杂志风）、`street`（街头快剪）、`news`（新闻）、`cinema`（电影）、`classic`（经典）；除此之外，SHENJI剪辑 还支持云端热更新目录中的 **370+ 款动态模版**（含纯代码动效模版与本地 3 层 ONNX 景深模版 `depth_billboard`、`depth_zen`、`depth_chapter_num`、`depth_neon_glow`、`depth_card_peek` 等），在 CLI/MCP `render_from_plan` 与桌面导入中均支持**按需自动下载安装**（离线时优雅降级，不报错）；省略 `template` 时竖屏自动走 V2 智能选款，传 `classic` 可显式关闭 HTML 包装。竖版版式 `portrait_style`（`auto` / `interview` / `podcast`）只改竖版布局，不代替剪辑风格；竖屏 `crop` 自动调用说话人追踪与双人全景 `fit` 防裁切。不存在的伪造模板 id 返回 `invalid_input`。
 
 1. 如果工具列表里有 `list_styles`，先调用它获取本机已安装及可用的全部风格 id 和名称给用户选。没有 list_styles 就不要传 template。
 2. 用户选定后，MCP 在 `start_quick_output` 上传 `template`。命令行用 `--template`。开关关闭时不要传；不传则按经典制作。注意：桌面导入页默认是杂志风，但 CLI / MCP 不传时默认经典；用户想要和桌面一样的效果，就显式传 `editorial` 或具体已安装的目录模版 id（如 `solo_magenta`、`depth_billboard`）。
 3. 以返回结果里的风格为准。`template` 是实际用的风格，`requested_template` 是请求值。`pkg_templates_v1` 关闭时，即使请求了杂志风或街头快剪，实际风格也是 `classic`。
-4. 如果用户给了一条参考爆款视频并希望「克隆成全新的 神☯机▪靐SHENJI 模版」，改用 `skills/template-cloner/SKILL.md` 完成抽帧拆解、校验并一键热装到本机，再回到这里出片。
+4. 如果用户给了一条参考爆款视频并希望「克隆成全新的 SHENJI剪辑 模版」，改用 `skills/template-cloner/SKILL.md` 完成抽帧拆解、校验并一键热装到本机，再回到这里出片。
 5. 其余步骤与示例 1 相同：轮询到终态，再 `export_kits=true`。
 
 ```bash

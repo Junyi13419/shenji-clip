@@ -4,11 +4,11 @@
 
 ## 费用、模型与数据
 
-### 神☯机▪靐SHENJI 收费吗？必须有 API Key 吗？
+### SHENJI剪辑 收费吗？必须有 API Key 吗？
 
-神☯机▪靐SHENJI 本身仍然免费、开源（MIT）。云端模型调用由你选择的服务商计费，价格、额度和可用模型以服务商为准。Ollama / LM Studio 本地预设无需云端 API Key，但需要下载模型并具备相应硬件；本地 Whisper 也需要单独安装组件和语音模型。
+SHENJI剪辑 本身仍然免费、开源（MIT）。云端模型调用由你选择的服务商计费，价格、额度和可用模型以服务商为准。Ollama / LM Studio 本地预设无需云端 API Key，但需要下载模型并具备相应硬件；本地 Whisper 也需要单独安装组件和语音模型。
 
-自 **v1.3.2** 起，海外发布需要你自己的 [Upload-Post](https://www.upload-post.com) 账号。免费档、付费档，以及 TikTok、YouTube、Instagram 等平台的每日额度，以 Upload-Post 自己的页面为准，不是 神☯机▪靐SHENJI 的承诺。
+自 **v1.3.2** 起，海外发布需要你自己的 [Upload-Post](https://www.upload-post.com) 账号。免费档、付费档，以及 TikTok、YouTube、Instagram 等平台的每日额度，以 Upload-Post 自己的页面为准，不是 SHENJI剪辑 的承诺。
 
 ### 视频会上传吗？可以离线使用吗？
 
@@ -124,7 +124,7 @@ shenjiclip export PROJECT_ID --preset shorts
 - 海外平台走你自己的 Upload-Post 账号，以及你在那里连接的平台。范围是 TikTok、Instagram、YouTube、Facebook、LinkedIn、X、Threads、Pinterest、Bluesky、Discord、Telegram、Google Business，以该账号实际连接的为准。
 - B 站在设置里粘贴一次 Cookie。Cookie 须包含 `SESSDATA`、`bili_jct`、`DedeUserID`。一个 B 站账号。
 
-可以现在发，也可以定时。B 站的定时须晚于现在两小时。标题和描述可以不填，默认用切片标题。字幕烧录默认打开。片头约 4 秒的标题卡默认打开。可见范围在平台支持时默认「仅自己」。神☯机▪靐SHENJI 对外只对 TikTok、YouTube、B 站承诺仅自己 / private。也可以只下载成片、不发布。
+可以现在发，也可以定时。B 站的定时须晚于现在两小时。标题和描述可以不填，默认用切片标题。字幕烧录默认打开。片头约 4 秒的标题卡默认打开。可见范围在平台支持时默认「仅自己」。SHENJI剪辑 对外只对 TikTok、YouTube、B 站承诺仅自己 / private。也可以只下载成片、不发布。
 
 项目页可以查看发布记录和月历，并取消尚未发出的排期。「排这一周」只排海外平台，把还没发的切片填进周一、周三、周五的 09:00，不包含 B 站。
 
@@ -159,7 +159,7 @@ SELECT project_type, COUNT(*) FROM projects GROUP BY project_type;
 
 先查 [已知问题](https://github.com/Junyi13419/shenji-clip/issues/96) 和 [版本记录](https://github.com/Junyi13419/shenji-clip/releases)。希望增加的能力、用法和模型发到 [Discussions](https://github.com/Junyi13419/shenji-clip/discussions)：[欢迎与分类](https://github.com/Junyi13419/shenji-clip/discussions/127)、[第一次出片问答](https://github.com/Junyi13419/shenji-clip/discussions/128)、[想法](https://github.com/Junyi13419/shenji-clip/discussions/129)。能复现的故障开 Issue。规则见 [社区看板](COMMUNITY_BOARD.md)。仍需联系时，将以下信息一次性发到 [chengjunyi1220@gmail.com](mailto:chengjunyi1220@gmail.com)：
 
-- 系统和 CPU 架构、神☯机▪靐SHENJI 版本、桌面 / Docker / CLI 使用方式。
+- 系统和 CPU 架构、SHENJI剪辑 版本、桌面 / Docker / CLI 使用方式。
 - 模型提供商、模型名、视频来源与大致时长、是否提供字幕。
 - 复现步骤、失败阶段、错误截图或最近的相关日志。
 - 日志中移除 API Key、Cookies、私人路径和不希望公开的字幕内容。

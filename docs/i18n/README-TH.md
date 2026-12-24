@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="../../src-tauri/icons/128x128.png" alt="神☯机▪靐SHENJI" width="76" height="76">
+<img src="../../src-tauri/icons/128x128.png" alt="SHENJI剪辑" width="76" height="76">
 
-# 神☯机▪靐SHENJI
+# SHENJI剪辑
 
 ### เปลี่ยนวิดีโอ ลิงก์ หรือไลฟ์สตรีมใด ๆ ให้เป็นคลิปพร้อมโพสต์ได้ทันที
 
@@ -24,7 +24,7 @@
 
 <!-- hero-cta:start -->
 <p>
-  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download 神☯机▪靐SHENJI" width="248" height="55"></a>&nbsp;&nbsp;
+  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download SHENJI剪辑" width="248" height="55"></a>&nbsp;&nbsp;
   
 </p>
 <p><sub>macOS (Homebrew): <code>brew install --cask shenjiclip</code></sub></p>
@@ -64,8 +64,8 @@
 <table width="100%">
   <tr>
     <td align="center">
-      <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with 神☯机▪靐SHENJI</strong></a><br>
-      <sub>Put your AI API or creator tool in front of 神☯机▪靐SHENJI users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
+      <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with SHENJI剪辑</strong></a><br>
+      <sub>Put your AI API or creator tool in front of SHENJI剪辑 users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
     </td>
   </tr>
 </table>
@@ -77,11 +77,11 @@
 
 ## ภาพรวม
 
-วางลิงก์ ไฟล์วิดีโอในเครื่อง หรือ **รีเพลย์ไลฟ์สตรีม** — 神☯机▪靐SHENJI จะค้นหาช่วงเวลาที่ดีที่สุด ติดตามผู้พูด ฝังคำบรรยาย สร้างภาพปก และส่งออกคลิปพร้อมโพสต์สำหรับ TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu และ Bilibili
+วางลิงก์ ไฟล์วิดีโอในเครื่อง หรือ **รีเพลย์ไลฟ์สตรีม** — SHENJI剪辑 จะค้นหาช่วงเวลาที่ดีที่สุด ติดตามผู้พูด ฝังคำบรรยาย สร้างภาพปก และส่งออกคลิปพร้อมโพสต์สำหรับ TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu และ Bilibili
 
 **ออกแบบให้ทำงานบนเครื่องเป็นหลัก:** การตัดต่อและเรนเดอร์รันบนคอมพิวเตอร์ของคุณโดยตรง ไม่มีคิวอัปโหลดและไม่มีค่าบริการรายเดือน นำ API Key ของคุณมาใช้เอง หรือรันแบบออฟไลน์ 100% ด้วย **Ollama / LM Studio + Whisper / SenseVoice**
 
-![神☯机▪靐SHENJI v1.6 Live Stream Replays Walkthrough](../images/v1.6/shenjiclip-v1.6-demo.gif)
+![SHENJI剪辑 v1.6 Live Stream Replays Walkthrough](../images/v1.6/shenjiclip-v1.6-demo.gif)
 
 <p align="center"><em>หน้าแรก → แหล่งรีเพลย์ไลฟ์ 6 ช่องทาง → ตั้งค่า OBS WebSocket → นำเข้าจาก Twitch → คลิปสำเร็จรูปพร้อมคำบรรยายและเผยแพร่ในคลิกเดียว</em></p>
 
@@ -135,7 +135,7 @@
 
 ## ตัวอย่างผลงาน
 
-คลิกภาพขนาดย่อหรือ **▶ เล่น** เพื่อรับชมคลิปเต็มที่เรนเดอร์โดย 神☯机▪靐SHENJI ป้ายภาษาระบุภาษาของคำบรรยายที่ฝังในวิดีโอ
+คลิกภาพขนาดย่อหรือ **▶ เล่น** เพื่อรับชมคลิปเต็มที่เรนเดอร์โดย SHENJI剪辑 ป้ายภาษาระบุภาษาของคำบรรยายที่ฝังในวิดีโอ
 
 ### แนวตั้ง · บทสัมภาษณ์และพอดแคสต์
 
@@ -348,9 +348,9 @@ docker compose up -d --build
   <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><img src="../sponsors/modelgo-banner-en.jpg" alt="ModelGo" width="100%"></a>
 </p>
 
-<p>ขอบคุณ <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a> ผู้สนับสนุนหลักของ 神☯机▪靐SHENJI! <strong>ModelGo</strong> คือแพลตฟอร์มรวม API โมเดล AI แบบครบวงจรสำหรับนักพัฒนา ทีม และองค์กร รองรับ Claude, GPT, Gemini, DeepSeek รวมถึงโมเดลภาพ เสียง และวิดีโอล่าสุด ใช้งานได้ทั้งโปรโตคอล OpenAI และ Anthropic เสถียรภาพ <strong>99.99%</strong> พร้อมทีมซัพพอร์ต 24/7 ตรวจสอบค่าใช้จ่ายรายคำขอและตั้งงบประมาณได้</p>
+<p>ขอบคุณ <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a> ผู้สนับสนุนหลักของ SHENJI剪辑! <strong>ModelGo</strong> คือแพลตฟอร์มรวม API โมเดล AI แบบครบวงจรสำหรับนักพัฒนา ทีม และองค์กร รองรับ Claude, GPT, Gemini, DeepSeek รวมถึงโมเดลภาพ เสียง และวิดีโอล่าสุด ใช้งานได้ทั้งโปรโตคอล OpenAI และ Anthropic เสถียรภาพ <strong>99.99%</strong> พร้อมทีมซัพพอร์ต 24/7 ตรวจสอบค่าใช้จ่ายรายคำขอและตั้งงบประมาณได้</p>
 
-<p>🎁 สมัครผ่าน<a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ลิงก์พิเศษของ 神☯机▪靐SHENJI</strong></a> เพื่อรับส่วนลด <strong>DeepSeek V4.1 Flash 40%</strong> และโบนัสสูงสุด <strong>$25</strong> เมื่อเติมเงินครั้งแรก · <a href="../MODELGO_SETUP.en.md">คู่มือ</a></p>
+<p>🎁 สมัครผ่าน<a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ลิงก์พิเศษของ SHENJI剪辑</strong></a> เพื่อรับส่วนลด <strong>DeepSeek V4.1 Flash 40%</strong> และโบนัสสูงสุด <strong>$25</strong> เมื่อเติมเงินครั้งแรก · <a href="../MODELGO_SETUP.en.md">คู่มือ</a></p>
 
 <table>
   <tr>
@@ -359,23 +359,23 @@ docker compose up -d --build
       <a href="https://go.apimart.ai/tw-shenjiclip"><strong>APIMart</strong></a>
     </td>
     <td>
-      ขอขอบคุณ <strong>APIMart</strong> ที่สนับสนุน 神☯机▪靐SHENJI! <strong>APIMart</strong> คือแพลตฟอร์ม API ราคาประหยัดสำหรับการสร้างภาพและวิดีโอด้วย AI — GPT-Image-2 เริ่มต้นที่ <strong>$0.006/ภาพ</strong> (ได้มากกว่า <strong>160+</strong> ภาพต่อดอลลาร์) ใช้ Async API เดียวครอบคลุมทั้งภาพและวิดีโอ: ส่งงาน รับ ID แล้วดึงผลลัพธ์ผ่าน polling หรือ callback ประมวลผลภาพนับหมื่นได้พร้อมกันโดยไม่หมดเวลา และสลับโมเดลได้โดยไม่ต้องแก้โค้ด จ่ายตามจริง ไม่มีค่าบริการรายเดือน — <a href="https://go.apimart.ai/tw-shenjiclip">สมัครใช้งานที่นี่</a>
+      ขอขอบคุณ <strong>APIMart</strong> ที่สนับสนุน SHENJI剪辑! <strong>APIMart</strong> คือแพลตฟอร์ม API ราคาประหยัดสำหรับการสร้างภาพและวิดีโอด้วย AI — GPT-Image-2 เริ่มต้นที่ <strong>$0.006/ภาพ</strong> (ได้มากกว่า <strong>160+</strong> ภาพต่อดอลลาร์) ใช้ Async API เดียวครอบคลุมทั้งภาพและวิดีโอ: ส่งงาน รับ ID แล้วดึงผลลัพธ์ผ่าน polling หรือ callback ประมวลผลภาพนับหมื่นได้พร้อมกันโดยไม่หมดเวลา และสลับโมเดลได้โดยไม่ต้องแก้โค้ด จ่ายตามจริง ไม่มีค่าบริการรายเดือน — <a href="https://go.apimart.ai/tw-shenjiclip">สมัครใช้งานที่นี่</a>
     </td>
   </tr>
   <tr>
     <td align="center" width="140">
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><img src="../sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><strong>SSY Cloud</strong></a>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><img src="../sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><strong>SSY Cloud</strong></a>
     </td>
     <td>
-      ขอขอบคุณ <strong>SSY Cloud (胜算云)</strong> ที่สนับสนุน 神☯机▪靐SHENJI! <strong>SSY Cloud</strong> คือเกตเวย์รวมโมเดล AI ที่รองรับ OpenAI — ใช้ API Key เดียวเรียกใช้งานโมเดลภาษา วิชัน ภาพ และวิดีโอชั้นนำได้ครบ พร้อมตั้งค่า Endpoint ล่วงหน้าใน 神☯机▪靐SHENJI สมัครผ่าน<a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI">ลิงก์เฉพาะของ 神☯机▪靐SHENJI</a> เพื่อรับ<strong>เครดิตฟรี ¥5</strong>
+      ขอขอบคุณ <strong>SSY Cloud (胜算云)</strong> ที่สนับสนุน SHENJI剪辑! <strong>SSY Cloud</strong> คือเกตเวย์รวมโมเดล AI ที่รองรับ OpenAI — ใช้ API Key เดียวเรียกใช้งานโมเดลภาษา วิชัน ภาพ และวิดีโอชั้นนำได้ครบ พร้อมตั้งค่า Endpoint ล่วงหน้าใน SHENJI剪辑 สมัครผ่าน<a href="https://www.shengsuanyun.com/?from=SHENJI剪辑">ลิงก์เฉพาะของ SHENJI剪辑</a> เพื่อรับ<strong>เครดิตฟรี ¥5</strong>
     </td>
   </tr>
 </table>
 
 ### โครงสร้างพื้นฐานและผู้สนับสนุนโอเพนซอร์ส
 
-ขอขอบคุณโครงการโอเพนซอร์สและสตาร์ทอัพที่สนับสนุนด้านวิศวกรรม ความปลอดภัย CI เอกสาร และการแปลภาษาทั่วโลกของ 神☯机▪靐SHENJI:
+ขอขอบคุณโครงการโอเพนซอร์สและสตาร์ทอัพที่สนับสนุนด้านวิศวกรรม ความปลอดภัย CI เอกสาร และการแปลภาษาทั่วโลกของ SHENJI剪辑:
 
 <table>
   <tr>
@@ -439,9 +439,9 @@ docker compose up -d --build
 ## คำถามที่พบบ่อย (FAQ)
 
 <details>
-<summary>神☯机▪靐SHENJI ใช้งานฟรีหรือไม่? จำเป็นต้องมี API Key หรือไม่?</summary>
+<summary>SHENJI剪辑 ใช้งานฟรีหรือไม่? จำเป็นต้องมี API Key หรือไม่?</summary>
 
-ฟรี — 神☯机▪靐SHENJI เปิดให้ใช้งานฟรีภายใต้สัญญาอนุญาต MIT การวิเคราะห์บนคลาวด์ การถอดเสียงบนคลาวด์ และภาพปก AI จะใช้ API Key ของคุณเองตามอัตราค่าบริการของผู้ให้บริการ (การจัดวางภาพปกบนเครื่องใช้งานได้ฟรีเป็นค่าเริ่มต้น) ส่วน Ollama และ LM Studio ไม่ต้องใช้คีย์คลาวด์ การเผยแพร่โดยตรงจะใช้บัญชี Bilibili หรือ [Upload-Post](https://www.upload-post.com) ของคุณเอง
+ฟรี — SHENJI剪辑 เปิดให้ใช้งานฟรีภายใต้สัญญาอนุญาต MIT การวิเคราะห์บนคลาวด์ การถอดเสียงบนคลาวด์ และภาพปก AI จะใช้ API Key ของคุณเองตามอัตราค่าบริการของผู้ให้บริการ (การจัดวางภาพปกบนเครื่องใช้งานได้ฟรีเป็นค่าเริ่มต้น) ส่วน Ollama และ LM Studio ไม่ต้องใช้คีย์คลาวด์ การเผยแพร่โดยตรงจะใช้บัญชี Bilibili หรือ [Upload-Post](https://www.upload-post.com) ของคุณเอง
 
 </details>
 
@@ -481,17 +481,17 @@ docker compose up -d --build
 | โมเดลและการแก้ไขปัญหา | [การตั้งค่าหลาย LLM](../MULTI_LLM_PROVIDER_GUIDE.md) (ZH) · [FAQ](../FAQ.en.md) |
 | รีลีสและความเป็นส่วนตัว | [บันทึกการเปลี่ยนแปลง](../CHANGELOG.md) · [การลงนามโค้ด](../CODE_SIGNING.md) · [แผนพัฒนา](../ROADMAP.md) (ZH) · [กระดานชุมชน](../COMMUNITY_BOARD.md) (ZH) · [ความเป็นส่วนตัว](../PRIVACY.en.md) |
 | บทความวิจัย | [Pick the Moment, Not the Effect](../research/2026-10-what-drives-views/article-en.md) · [中文](../research/2026-10-what-drives-views/article-zh.md) |
-| การมีส่วนร่วมและแปลภาษา | [แนวทางการมีส่วนร่วม](../../.github/CONTRIBUTING.md) (ZH) · [การแปล 神☯机▪靐SHENJI](../TRANSLATING.md) · [คู่มือการแปล](../i18n.md) (ZH) |
+| การมีส่วนร่วมและแปลภาษา | [แนวทางการมีส่วนร่วม](../../.github/CONTRIBUTING.md) (ZH) · [การแปล SHENJI剪辑](../TRANSLATING.md) · [คู่มือการแปล](../i18n.md) (ZH) |
 
 ## ร่วมพัฒนาโครงการ
 
-ยินดีต้อนรับทุก PR รายงานบั๊ก คลิปตัวอย่าง และงานแปล หาก 神☯机▪靐SHENJI ช่วยประหยัดเวลาให้คุณ กด ⭐ Star ให้โปรเจกต์เพื่อเป็นกำลังใจได้เลย!
+ยินดีต้อนรับทุก PR รายงานบั๊ก คลิปตัวอย่าง และงานแปล หาก SHENJI剪辑 ช่วยประหยัดเวลาให้คุณ กด ⭐ Star ให้โปรเจกต์เพื่อเป็นกำลังใจได้เลย!
 
 - **ชุมชน:** [GitHub Discussions](https://github.com/Junyi13419/shenji-clip/discussions) · [ถาม-ตอบคลิปแรก](https://github.com/Junyi13419/shenji-clip/discussions/128) · [เสนอไอเดียฟีเจอร์](https://github.com/Junyi13419/shenji-clip/discussions/129)
 - **รายงานบั๊ก:** ใช้ [เทมเพลต Issue](https://github.com/Junyi13419/shenji-clip/issues/new/choose) พร้อมระบุระบบปฏิบัติการ เวอร์ชัน โมเดล ขั้นตอนการจำลองปัญหา และ log ที่ลบข้อมูลสำคัญออกแล้ว
 - **ความร่วมมือและพาร์ตเนอร์:** [chengjunyi1220@gmail.com](mailto:chengjunyi1220@gmail.com)
 
-神☯机▪靐SHENJI ดูแลโดยผู้พัฒนาเพียงคนเดียว — การตอบกลับอาจใช้เวลาสักครู่ (ไม่มีบริการซัพพอร์ตแบบสดหรือแบบตัวต่อตัว)
+SHENJI剪辑 ดูแลโดยผู้พัฒนาเพียงคนเดียว — การตอบกลับอาจใช้เวลาสักครู่ (ไม่มีบริการซัพพอร์ตแบบสดหรือแบบตัวต่อตัว)
 
 ![Star History](https://api.star-history.com/svg?repos=Junyi13419/shenji-clip&type=Date)
 

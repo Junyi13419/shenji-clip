@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="../../src-tauri/icons/128x128.png" alt="神☯机▪靐SHENJI" width="76" height="76">
+<img src="../../src-tauri/icons/128x128.png" alt="SHENJI剪辑" width="76" height="76">
 
-# 神☯机▪靐SHENJI
+# SHENJI剪辑
 
 ### Перетворюйте будь-яке відео, посилання чи пряму трансляцію на готові до публікації кліпи.
 
@@ -24,7 +24,7 @@
 
 <!-- hero-cta:start -->
 <p>
-  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download 神☯机▪靐SHENJI" width="248" height="55"></a>&nbsp;&nbsp;
+  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download SHENJI剪辑" width="248" height="55"></a>&nbsp;&nbsp;
   
 </p>
 <p><sub>macOS (Homebrew): <code>brew install --cask shenjiclip</code></sub></p>
@@ -64,8 +64,8 @@
 <table width="100%">
   <tr>
     <td align="center">
-      <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with 神☯机▪靐SHENJI</strong></a><br>
-      <sub>Put your AI API or creator tool in front of 神☯机▪靐SHENJI users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
+      <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with SHENJI剪辑</strong></a><br>
+      <sub>Put your AI API or creator tool in front of SHENJI剪辑 users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
     </td>
   </tr>
 </table>
@@ -77,11 +77,11 @@
 
 ## Огляд
 
-Вставте посилання, локальне відео або **повтор прямої трансляції** — 神☯机▪靐SHENJI знаходить найкращі моменти, стежить за мовцем, вшиває субтитри, генерує обкладинки та експортує готові до публікації кліпи для TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu й Bilibili.
+Вставте посилання, локальне відео або **повтор прямої трансляції** — SHENJI剪辑 знаходить найкращі моменти, стежить за мовцем, вшиває субтитри, генерує обкладинки та експортує готові до публікації кліпи для TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu й Bilibili.
 
 **Локальний підхід за задумом:** нарізка та рендеринг виконуються безпосередньо на вашому комп'ютері без черг завантаження та щомісячних платежів. Використовуйте власний API-ключ або працюйте на 100% офлайн з **Ollama / LM Studio + Whisper / SenseVoice**.
 
-![神☯机▪靐SHENJI v1.6 Live Stream Replays Walkthrough](../images/v1.6/shenjiclip-v1.6-demo.gif)
+![SHENJI剪辑 v1.6 Live Stream Replays Walkthrough](../images/v1.6/shenjiclip-v1.6-demo.gif)
 
 <p align="center"><em>Головна → 6 джерел повторів трансляцій → налаштування OBS WebSocket → імпорт із Twitch → готовий кліп із субтитрами та публікацією в один клік.</em></p>
 
@@ -135,7 +135,7 @@
 
 ## Приклади
 
-Натисніть на будь-яку мініатюру або **▶ Відтворити**, щоб переглянути повні кліпи, відрендерені 神☯机▪靐SHENJI. Позначки мов вказують на мову вшитих субтитрів.
+Натисніть на будь-яку мініатюру або **▶ Відтворити**, щоб переглянути повні кліпи, відрендерені SHENJI剪辑. Позначки мов вказують на мову вшитих субтитрів.
 
 ### Вертикальні · Інтерв'ю та подкасти
 
@@ -348,9 +348,9 @@ docker compose up -d --build
   <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><img src="../sponsors/modelgo-banner-en.jpg" alt="ModelGo" width="100%"></a>
 </p>
 
-<p>Дякуємо <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a> за генеральне спонсорство 神☯机▪靐SHENJI! <strong>ModelGo</strong> — універсальна платформа агрегації ШІ-моделей для розробників, команд і підприємств: Claude, GPT, Gemini, DeepSeek, а також найновіші моделі для зображень, аудіо й відео. Сумісність із протоколами OpenAI та Anthropic, доступність <strong>99,99%</strong>, підтримка 24/7, прозорий облік кожного виклику та ліміти бюджету.</p>
+<p>Дякуємо <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a> за генеральне спонсорство SHENJI剪辑! <strong>ModelGo</strong> — універсальна платформа агрегації ШІ-моделей для розробників, команд і підприємств: Claude, GPT, Gemini, DeepSeek, а також найновіші моделі для зображень, аудіо й відео. Сумісність із протоколами OpenAI та Anthropic, доступність <strong>99,99%</strong>, підтримка 24/7, прозорий облік кожного виклику та ліміти бюджету.</p>
 
-<p>🎁 Зареєструйтеся за <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ексклюзивним посиланням 神☯机▪靐SHENJI</strong></a>, щоб отримати <strong>знижку 40% на DeepSeek V4.1 Flash</strong> і до <strong>$25 бонусу</strong> за перше поповнення · <a href="../MODELGO_SETUP.en.md">Гайд</a></p>
+<p>🎁 Зареєструйтеся за <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ексклюзивним посиланням SHENJI剪辑</strong></a>, щоб отримати <strong>знижку 40% на DeepSeek V4.1 Flash</strong> і до <strong>$25 бонусу</strong> за перше поповнення · <a href="../MODELGO_SETUP.en.md">Гайд</a></p>
 
 <table>
   <tr>
@@ -359,23 +359,23 @@ docker compose up -d --build
       <a href="https://go.apimart.ai/tw-shenjiclip"><strong>APIMart</strong></a>
     </td>
     <td>
-      Дякуємо <strong>APIMart</strong> за спонсорську підтримку 神☯机▪靐SHENJI! <strong>APIMart</strong> — це доступна API-платформа для генерації зображень і відео за допомогою ШІ: GPT-Image-2 від <strong>$0.006/зображення</strong> (<strong>160+</strong> зображень за долар). Один асинхронний API охоплює й зображення, і відео: надішліть завдання, отримайте ID та забирайте результати через опитування або callback. Обробляйте десятки тисяч зображень пакетами без тайм-аутів і перемикайте моделі без зміни коду. Оплата за фактом використання без щомісячної підписки — <a href="https://go.apimart.ai/tw-shenjiclip">зареєструйтеся тут</a>.
+      Дякуємо <strong>APIMart</strong> за спонсорську підтримку SHENJI剪辑! <strong>APIMart</strong> — це доступна API-платформа для генерації зображень і відео за допомогою ШІ: GPT-Image-2 від <strong>$0.006/зображення</strong> (<strong>160+</strong> зображень за долар). Один асинхронний API охоплює й зображення, і відео: надішліть завдання, отримайте ID та забирайте результати через опитування або callback. Обробляйте десятки тисяч зображень пакетами без тайм-аутів і перемикайте моделі без зміни коду. Оплата за фактом використання без щомісячної підписки — <a href="https://go.apimart.ai/tw-shenjiclip">зареєструйтеся тут</a>.
     </td>
   </tr>
   <tr>
     <td align="center" width="140">
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><img src="../sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><strong>SSY Cloud</strong></a>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><img src="../sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><strong>SSY Cloud</strong></a>
     </td>
     <td>
-      Дякуємо <strong>SSY Cloud (胜算云)</strong> за спонсорство 神☯机▪靐SHENJI! <strong>SSY Cloud</strong> — це універсальний AI-шлюз, сумісний з OpenAI: один API-ключ відкриває доступ до провідних мовних, візуальних, графічних і відеомоделей, а ендпоїнт уже налаштовано в 神☯机▪靐SHENJI. Зареєструйтеся за цим <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI">посиланням 神☯机▪靐SHENJI</a>, щоб отримати <strong>¥5 безкоштовного кредиту</strong>.
+      Дякуємо <strong>SSY Cloud (胜算云)</strong> за спонсорство SHENJI剪辑! <strong>SSY Cloud</strong> — це універсальний AI-шлюз, сумісний з OpenAI: один API-ключ відкриває доступ до провідних мовних, візуальних, графічних і відеомоделей, а ендпоїнт уже налаштовано в SHENJI剪辑. Зареєструйтеся за цим <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑">посиланням SHENJI剪辑</a>, щоб отримати <strong>¥5 безкоштовного кредиту</strong>.
     </td>
   </tr>
 </table>
 
 ### Open-Source інфраструктура та підтримка
 
-Дякуємо програмам підтримки open-source і стартапів, що забезпечують розробку, CI-безпеку, документацію та глобальну локалізацію 神☯机▪靐SHENJI:
+Дякуємо програмам підтримки open-source і стартапів, що забезпечують розробку, CI-безпеку, документацію та глобальну локалізацію SHENJI剪辑:
 
 <table>
   <tr>
@@ -439,9 +439,9 @@ docker compose up -d --build
 ## Часті запитання
 
 <details>
-<summary>神☯机▪靐SHENJI безкоштовний? Чи потрібен API-ключ?</summary>
+<summary>SHENJI剪辑 безкоштовний? Чи потрібен API-ключ?</summary>
 
-Так — 神☯机▪靐SHENJI безкоштовний і поширюється за ліцензією MIT. Хмарний аналіз, транскрипція та ШІ-обкладинки використовують ваші власні API-ключі за тарифами провайдера (локальний макет обкладинки безкоштовний за замовчуванням). Ollama та LM Studio не потребують хмарного ключа. Пряма публікація використовує ваш власний акаунт Bilibili або [Upload-Post](https://www.upload-post.com).
+Так — SHENJI剪辑 безкоштовний і поширюється за ліцензією MIT. Хмарний аналіз, транскрипція та ШІ-обкладинки використовують ваші власні API-ключі за тарифами провайдера (локальний макет обкладинки безкоштовний за замовчуванням). Ollama та LM Studio не потребують хмарного ключа. Пряма публікація використовує ваш власний акаунт Bilibili або [Upload-Post](https://www.upload-post.com).
 
 </details>
 
@@ -481,17 +481,17 @@ docker compose up -d --build
 | Моделі та діагностика | [Налаштування Multi-LLM](../MULTI_LLM_PROVIDER_GUIDE.md) (ZH) · [FAQ](../FAQ.en.md) |
 | Релізи та приватність | [Changelog](../CHANGELOG.md) · [Підпис коду](../CODE_SIGNING.md) · [Дорожня карта](../ROADMAP.md) (ZH) · [Дошка спільноти](../COMMUNITY_BOARD.md) (ZH) · [Приватність](../PRIVACY.en.md) |
 | Дослідження | [Pick the Moment, Not the Effect](../research/2026-10-what-drives-views/article-en.md) · [中文](../research/2026-10-what-drives-views/article-zh.md) |
-| Участь та i18n | [Участь у розробці](../../.github/CONTRIBUTING.md) (ZH) · [Переклад 神☯机▪靐SHENJI](../TRANSLATING.md) · [Посібник із перекладу](../i18n.md) (ZH) |
+| Участь та i18n | [Участь у розробці](../../.github/CONTRIBUTING.md) (ZH) · [Переклад SHENJI剪辑](../TRANSLATING.md) · [Посібник із перекладу](../i18n.md) (ZH) |
 
 ## Долучайтеся
 
-PR, звіти про помилки, приклади кліпів і переклади завжди вітаються. Якщо 神☯机▪靐SHENJI економить ваш час, ⭐ зірочка дуже допоможе!
+PR, звіти про помилки, приклади кліпів і переклади завжди вітаються. Якщо SHENJI剪辑 економить ваш час, ⭐ зірочка дуже допоможе!
 
 - **Спільнота:** [GitHub Discussions](https://github.com/Junyi13419/shenji-clip/discussions) · [Питання про перший кліп](https://github.com/Junyi13419/shenji-clip/discussions/128) · [Ідеї функцій](https://github.com/Junyi13419/shenji-clip/discussions/129)
 - **Звіти про помилки:** скористайтеся [шаблоном Issue](https://github.com/Junyi13419/shenji-clip/issues/new/choose), додавши ОС, версію, модель, кроки відтворення та очищені логи
 - **Партнерство:** [chengjunyi1220@gmail.com](mailto:chengjunyi1220@gmail.com)
 
-神☯机▪靐SHENJI підтримується одним розробником — очікуйте асинхронних відповідей (підтримки в реальному часі чи індивідуального налаштування немає).
+SHENJI剪辑 підтримується одним розробником — очікуйте асинхронних відповідей (підтримки в реальному часі чи індивідуального налаштування немає).
 
 ![Star History](https://api.star-history.com/svg?repos=Junyi13419/shenji-clip&type=Date)
 

@@ -1,8 +1,8 @@
-# 神☯机▪靐SHENJI Roadmap
+# SHENJI剪辑 Roadmap
 
 > **Last updated:** December 2026 · **License:** MIT Open Source · **Architecture:** Local-first desktop app (macOS & Windows), BYOK / local models, zero cloud lock-in.
 
-神☯机▪靐SHENJI is an open-source, local-first AI video repurposing engine for creators worldwide. This roadmap tracks what has shipped, what is actively landing next, and where we are investing next. Community ideas are collected in [GitHub Discussions](https://github.com/Junyi13419/shenji-clip/discussions) and tracked on the [Community Board](COMMUNITY_BOARD.md).
+SHENJI剪辑 is an open-source, local-first AI video repurposing engine for creators worldwide. This roadmap tracks what has shipped, what is actively landing next, and where we are investing next. Community ideas are collected in [GitHub Discussions](https://github.com/Junyi13419/shenji-clip/discussions) and tracked on the [Community Board](COMMUNITY_BOARD.md).
 
 ---
 
@@ -44,7 +44,7 @@
   - Faster local hardware acceleration and memory efficiency on 6–8 GB RAM Windows machines, plus deeper multi-speaker / podcast framing and richer NLE round-trip fidelity.
   - Expanded multi-language documentation (including community languages like Farsi), platform guides, community template sharing, and stronger CLI / MCP agentic pipelines.
 - **Sustainable Open-Source Economics**:
-  - Keep 神☯机▪靐SHENJI core **free and MIT open source** with BYOK and local models forever; sustain development through transparent, clearly disclosed optional sponsor/partner integrations—never hosted credit lock-in or paywalling local editing.
+  - Keep SHENJI剪辑 core **free and MIT open source** with BYOK and local models forever; sustain development through transparent, clearly disclosed optional sponsor/partner integrations—never hosted credit lock-in or paywalling local editing.
 
 ---
 

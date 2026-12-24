@@ -1,7 +1,7 @@
-# 接入 opencode CLI（神☯机▪靐SHENJI MCP）
+# 接入 opencode CLI（SHENJI剪辑 MCP）
 
-[opencode](https://opencode.ai) 是终端里的 AI agent。把 神☯机▪靐SHENJI 作为本地 MCP server 接进去之后，
-你在 opencode 里给出一个视频路径，它就会调 神☯机▪靐SHENJI 出片——切高光、看结果、导 9:16、发平台，
+[opencode](https://opencode.ai) 是终端里的 AI agent。把 SHENJI剪辑 作为本地 MCP server 接进去之后，
+你在 opencode 里给出一个视频路径，它就会调 SHENJI剪辑 出片——切高光、看结果、导 9:16、发平台，
 不用自己拼 `shenjiclip` 参数。
 
 | 你想做的 | 怎么做 |
@@ -13,7 +13,7 @@
 
 ## 1. 前置条件
 
-- 神☯机▪靐SHENJI CLI 装好（MCP server 与 CLI 同源）：`pip install -r requirements.txt && pip install -e .`，
+- SHENJI剪辑 CLI 装好（MCP server 与 CLI 同源）：`pip install -r requirements.txt && pip install -e .`，
   见 [CLI / MCP 指南](CLI_AND_MCP.md) 第 1 节；不装包也能用仓库里的 `python -m backend.mcp_server`
 - `ffmpeg` 在 PATH、模型能连上：`shenjiclip doctor` 检查（云端 key，或本地 Ollama / LM Studio）
 - opencode 已安装（`opencode --version`）
@@ -98,6 +98,6 @@ cp -r skills/shenjiclip ~/.config/opencode/skills/shenjiclip   # 全局（Window
 | 工具能列出但一调就报错 | 先在终端 `shenjiclip doctor`：多半是 ffmpeg 不在 PATH、Whisper 没装（传 `srt_path` 可绕过）、模型没 key |
 | 切片数为 0 | 让 opencode 用 `min_score=0.5` 重试；纯音乐 / 无对话的视频本身不适合切高光 |
 | 首次出片特别慢 | 无字幕时本地 Whisper 转写，首次要下模型；已有 SRT 就传进去，或改用 `ollama` |
-| MCP 协议被日志污染 | 神☯机▪靐SHENJI 已把 stdout 留给协议（print 都进 stderr）；自建包装脚本时别往 stdout 打日志 |
+| MCP 协议被日志污染 | SHENJI剪辑 已把 stdout 留给协议（print 都进 stderr）；自建包装脚本时别往 stdout 打日志 |
 
 相关：[CLI / MCP 全量说明](CLI_AND_MCP.md) · [opencode MCP 文档](https://opencode.ai/docs/mcp-servers/) · [opencode skills 文档](https://opencode.ai/docs/skills/)

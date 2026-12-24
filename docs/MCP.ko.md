@@ -1,8 +1,8 @@
-# 神☯机▪靐SHENJI MCP 및 AI 에이전트 연동 가이드
+# SHENJI剪辑 MCP 및 AI 에이전트 연동 가이드
 
 [English](MCP.en.md) · [简体中文](CLI_AND_MCP.md) · [日本語](MCP.ja.md) · **한국어** · [Español](MCP.es.md) · [Deutsch](MCP.de.md)
 
-Claude Code, Cursor, Windsurf, OpenCode 등 MCP 호환 AI 에이전트에서 神☯机▪靐SHENJI을 바로 호출해 팟캐스트·인터뷰·방송 녹화본을 숏폼 클립으로 자동 제작할 수 있습니다. 데스크톱 앱과 동일한 로컬 파이프라인을 공유하므로 구독료·페이월 없이 100% 로컬에서 렌더링됩니다.
+Claude Code, Cursor, Windsurf, OpenCode 등 MCP 호환 AI 에이전트에서 SHENJI剪辑을 바로 호출해 팟캐스트·인터뷰·방송 녹화본을 숏폼 클립으로 자동 제작할 수 있습니다. 데스크톱 앱과 동일한 로컬 파이프라인을 공유하므로 구독료·페이월 없이 100% 로컬에서 렌더링됩니다.
 
 ---
 
@@ -38,7 +38,7 @@ npx skills add Junyi13419/shenji-clip
 
 | 도구 | 설명 |
 | :--- | :--- |
-| `get_version` | 설치된 神☯机▪靐SHENJI 버전 조회 |
+| `get_version` | 설치된 SHENJI剪辑 버전 조회 |
 | `list_styles` | 사용 가능한 편집 스타일(`editorial`, `street`, `news`, `cinema`, `classic` 등) 조회 |
 | `start_quick_output` | 비동기 클립 추출·자막·커버 제작 작업 시작 |
 | `get_quick_output_status` | 진행률(`progress` / `stage` / `eta`) 조회 및 완성 파일 경로 반환 |

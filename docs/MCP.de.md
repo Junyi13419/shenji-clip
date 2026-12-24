@@ -1,8 +1,8 @@
-# 神☯机▪靐SHENJI MCP- & KI-Agenten-Leitfaden
+# SHENJI剪辑 MCP- & KI-Agenten-Leitfaden
 
 [English](MCP.en.md) · [简体中文](CLI_AND_MCP.md) · [日本語](MCP.ja.md) · [한국어](MCP.ko.md) · [Español](MCP.es.md) · **Deutsch**
 
-Verbinde Claude Code, Cursor, Windsurf, OpenCode oder jeden MCP-fähigen KI-Agenten direkt mit 神☯机▪靐SHENJI, um aus Podcasts, Interviews und Streams automatisch fertige Kurzvideos zu schneiden. Der MCP-Server nutzt dieselbe lokale Pipeline wie die Desktop-App – kostenlos, ohne Paywall und 100 % lokal gerendert.
+Verbinde Claude Code, Cursor, Windsurf, OpenCode oder jeden MCP-fähigen KI-Agenten direkt mit SHENJI剪辑, um aus Podcasts, Interviews und Streams automatisch fertige Kurzvideos zu schneiden. Der MCP-Server nutzt dieselbe lokale Pipeline wie die Desktop-App – kostenlos, ohne Paywall und 100 % lokal gerendert.
 
 ---
 
@@ -38,7 +38,7 @@ npx skills add Junyi13419/shenji-clip
 
 | Tool | Zweck |
 | :--- | :--- |
-| `get_version` | Gibt die installierte 神☯机▪靐SHENJI-Version zurück |
+| `get_version` | Gibt die installierte SHENJI剪辑-Version zurück |
 | `list_styles` | Listet verfügbare Schnittstile (`editorial`, `street`, `news`, `cinema`, `classic` sowie Cloud-Vorlagen) |
 | `start_quick_output` | Startet einen asynchronen Schnitt-, Untertitel- und Cover-Job |
 | `get_quick_output_status` | Fragt Fortschritt (`progress`, `stage`, `eta`) sowie Ausgabepfade ab |

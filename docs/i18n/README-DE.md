@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="../../src-tauri/icons/128x128.png" alt="神☯机▪靐SHENJI" width="72" height="72">
+<img src="../../src-tauri/icons/128x128.png" alt="SHENJI剪辑" width="72" height="72">
 
-# 神☯机▪靐SHENJI
+# SHENJI剪辑
 
 ### Ein Link. Ein Klick.
 
@@ -19,7 +19,7 @@ Die App ist kostenlos; Cloud-Modelle werden nach Verbrauch abgerechnet. Öffne j
 
 <!-- hero-cta:start -->
 <p>
-  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download 神☯机▪靐SHENJI" width="248" height="55"></a>&nbsp;&nbsp;
+  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download SHENJI剪辑" width="248" height="55"></a>&nbsp;&nbsp;
   
 </p>
 <p><sub>macOS (Homebrew): <code>brew install --cask shenjiclip</code></sub></p>
@@ -33,8 +33,8 @@ Die App ist kostenlos; Cloud-Modelle werden nach Verbrauch abgerechnet. Öffne j
 <table width="100%">
   <tr>
     <td align="center">
-      <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with 神☯机▪靐SHENJI</strong></a><br>
-      <sub>Put your AI API or creator tool in front of 神☯机▪靐SHENJI users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
+      <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with SHENJI剪辑</strong></a><br>
+      <sub>Put your AI API or creator tool in front of SHENJI剪辑 users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
     </td>
   </tr>
 </table>
@@ -42,7 +42,7 @@ Die App ist kostenlos; Cloud-Modelle werden nach Verbrauch abgerechnet. Öffne j
 
 </div>
 
-![神☯机▪靐SHENJI v1.6 Live Stream Replays](../images/v1.6/shenjiclip-v1.6-demo.gif)
+![SHENJI剪辑 v1.6 Live Stream Replays](../images/v1.6/shenjiclip-v1.6-demo.gif)
 
 **[Das neueste Release](https://github.com/Junyi13419/shenji-clip/releases/latest)** entspricht der Ausgabe von `shenjiclip --version`, wobei Desktop-App, CLI und MCP gemeinsam aktualisiert werden. Im [Changelog](../CHANGELOG.md) findest du Details zu Quick-Output, Untertitel-Seitenumbruch, Speaker-Framing und Fixes für die Warteschlange bei langen Videos. Bitte aktualisiere ältere Installationen.
 
@@ -178,7 +178,7 @@ Vollbild-Podcast · TikTok · Englisch<br>
 
 Videos, Cover und Post-Texte findest du in der **[Beispielsammlung →](https://1985.bbroot.com/en/cases/)** – dort kannst du auch [deine eigenen Clips teilen](https://github.com/Junyi13419/shenji-clip/discussions/new?category=show-and-tell). Die Quellvideos gehören ihren jeweiligen Urhebern; die Clips dienen ausschließlich zu Demonstrationszwecken.
 
-## Was 神☯机▪靐SHENJI kann
+## Was SHENJI剪辑 kann
 
 ### Link einfügen, Clips erhalten
 
@@ -186,7 +186,7 @@ Wähle eine Plattform, um Clips passend zu deren Bildformat- und Längenregeln z
 
 ### Packaging inklusive
 
-Douyin / Xiaohongshu verwenden standardmäßig den Interview-Stil; TikTok / Reels / Shorts nutzen standardmäßig den Vollbild-Podcast-Stil. Du kannst jedes vertikale Layout frei wählen, ohne die Sprache von Untertiteln oder Post-Texten der Plattform zu verändern. Bilibili / YouTube nutzen das Querformat. Das Framing folgt der sprechenden Person und behält das volle Bild bei, wenn keine Person erkannt wird. Das Marken-Outro ist standardmäßig aktiv und lässt sich in den Einstellungen deaktivieren; kopierte Post-Texte enthalten keinen 神☯机▪靐SHENJI-Hinweis.
+Douyin / Xiaohongshu verwenden standardmäßig den Interview-Stil; TikTok / Reels / Shorts nutzen standardmäßig den Vollbild-Podcast-Stil. Du kannst jedes vertikale Layout frei wählen, ohne die Sprache von Untertiteln oder Post-Texten der Plattform zu verändern. Bilibili / YouTube nutzen das Querformat. Das Framing folgt der sprechenden Person und behält das volle Bild bei, wenn keine Person erkannt wird. Das Marken-Outro ist standardmäßig aktiv und lässt sich in den Einstellungen deaktivieren; kopierte Post-Texte enthalten keinen SHENJI剪辑-Hinweis.
 
 ### Bleibt auf deinem Computer
 
@@ -297,9 +297,9 @@ Innerhalb von Docker verweist `localhost` auf den Container selbst. Gib dort ein
   <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><img src="../sponsors/modelgo-banner-en.jpg" alt="ModelGo" width="100%"></a>
 </p>
 
-<p>Vielen Dank an <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a> für das Hauptsponsoring von 神☯机▪靐SHENJI! <strong>ModelGo</strong> ist ein All-in-One-KI-Gateway für Entwickler, Teams und Unternehmen mit Claude, GPT, Gemini, DeepSeek sowie modernen Bild-, Audio- und Videomodellen. Kompatibel mit OpenAI- und Anthropic-Protokollen, <strong>99,99%</strong> Verfügbarkeit, 24/7-Support, transparenter Abrechnung pro Aufruf und Budgetlimits.</p>
+<p>Vielen Dank an <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a> für das Hauptsponsoring von SHENJI剪辑! <strong>ModelGo</strong> ist ein All-in-One-KI-Gateway für Entwickler, Teams und Unternehmen mit Claude, GPT, Gemini, DeepSeek sowie modernen Bild-, Audio- und Videomodellen. Kompatibel mit OpenAI- und Anthropic-Protokollen, <strong>99,99%</strong> Verfügbarkeit, 24/7-Support, transparenter Abrechnung pro Aufruf und Budgetlimits.</p>
 
-<p>🎁 Über diesen <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>exklusiven 神☯机▪靐SHENJI-Link</strong></a> registrieren für <strong>40% Rabatt auf DeepSeek V4.1 Flash</strong> und bis zu <strong>$25 Bonusguthaben</strong> bei der ersten Aufladung · <a href="../MODELGO_SETUP.en.md">Anleitung</a></p>
+<p>🎁 Über diesen <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>exklusiven SHENJI剪辑-Link</strong></a> registrieren für <strong>40% Rabatt auf DeepSeek V4.1 Flash</strong> und bis zu <strong>$25 Bonusguthaben</strong> bei der ersten Aufladung · <a href="../MODELGO_SETUP.en.md">Anleitung</a></p>
 
 <table>
   <tr>
@@ -313,18 +313,18 @@ Innerhalb von Docker verweist `localhost` auf den Container selbst. Gib dort ein
   </tr>
   <tr>
     <td align="center" width="140">
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><img src="../sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><strong>SSY Cloud</strong></a>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><img src="../sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><strong>SSY Cloud</strong></a>
     </td>
     <td>
-      Vielen Dank an <strong>SSY Cloud (胜算云)</strong> für das Sponsoring von 神☯机▪靐SHENJI! <strong>SSY Cloud</strong> ist ein OpenAI-kompatibles All-in-One-KI-Modell-Gateway — ein API-Schlüssel schaltet führende Sprach-, Vision-, Bild- und Videomodelle frei, und der Endpunkt ist in 神☯机▪靐SHENJI bereits voreingestellt. Registriere dich über diesen <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI">神☯机▪靐SHENJI-Link</a> für <strong>5 ¥ Startguthaben</strong>.
+      Vielen Dank an <strong>SSY Cloud (胜算云)</strong> für das Sponsoring von SHENJI剪辑! <strong>SSY Cloud</strong> ist ein OpenAI-kompatibles All-in-One-KI-Modell-Gateway — ein API-Schlüssel schaltet führende Sprach-, Vision-, Bild- und Videomodelle frei, und der Endpunkt ist in SHENJI剪辑 bereits voreingestellt. Registriere dich über diesen <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑">SHENJI剪辑-Link</a> für <strong>5 ¥ Startguthaben</strong>.
     </td>
   </tr>
 </table>
 
 ### Open-Source-Infrastruktur & Unterstützer
 
-Vielen Dank an die Open-Source- und Startup-Programme, die Entwicklung, CI-Sicherheit, Dokumentation und globale Lokalisierung von 神☯机▪靐SHENJI unterstützen:
+Vielen Dank an die Open-Source- und Startup-Programme, die Entwicklung, CI-Sicherheit, Dokumentation und globale Lokalisierung von SHENJI剪辑 unterstützen:
 
 <table>
   <tr>
@@ -432,7 +432,7 @@ Prüfe den fehlgeschlagenen Schritt: Untertitel/Transkription, Modellverbindung,
 
 ## Mitwirken
 
-Fixes, Clip-Beispiele, Feedback und Verbesserungen an Übersetzungen sind herzlich willkommen. Wenn dir 神☯机▪靐SHENJI hilft, freuen wir uns über einen Star.
+Fixes, Clip-Beispiele, Feedback und Verbesserungen an Übersetzungen sind herzlich willkommen. Wenn dir SHENJI剪辑 hilft, freuen wir uns über einen Star.
 
 - **Austausch:** [GitHub Discussions](https://github.com/Junyi13419/shenji-clip/discussions) · [First-clip Q&A](https://github.com/Junyi13419/shenji-clip/discussions/128) · [Ideen](https://github.com/Junyi13419/shenji-clip/discussions/129)
 - **Bugs:** Nutze das [Issue-Formular](https://github.com/Junyi13419/shenji-clip/issues/new/choose) mit Betriebssystem, Version, Modell, Schritten zur Reproduktion und bereinigten Logs

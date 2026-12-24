@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="../../src-tauri/icons/128x128.png" alt="神☯机▪靐SHENJI" width="72" height="72">
+<img src="../../src-tauri/icons/128x128.png" alt="SHENJI剪辑" width="72" height="72">
 
-# 神☯机▪靐SHENJI
+# SHENJI剪辑
 
 ### Un enlace. Un clic.
 
@@ -19,7 +19,7 @@ La app es gratis; los modelos cloud cobran por uso. Puedes ajustar el resultado 
 
 <!-- hero-cta:start -->
 <p>
-  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download 神☯机▪靐SHENJI" width="248" height="55"></a>&nbsp;&nbsp;
+  <a href="https://1985.bbroot.com/en/"><img src="../../docs/images/download-button.svg" alt="Download SHENJI剪辑" width="248" height="55"></a>&nbsp;&nbsp;
   
 </p>
 <p><sub>macOS (Homebrew): <code>brew install --cask shenjiclip</code></sub></p>
@@ -33,8 +33,8 @@ La app es gratis; los modelos cloud cobran por uso. Puedes ajustar el resultado 
 <table width="100%">
   <tr>
     <td align="center">
-      <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with 神☯机▪靐SHENJI</strong></a><br>
-      <sub>Put your AI API or creator tool in front of 神☯机▪靐SHENJI users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=神☯机▪靐SHENJI%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
+      <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership"><strong>🤝 Sponsor / Partner with SHENJI剪辑</strong></a><br>
+      <sub>Put your AI API or creator tool in front of SHENJI剪辑 users worldwide (cloud dynamic provider listing supported, zero client release needed) · <a href="mailto:chengjunyi1220@gmail.com?subject=SHENJI剪辑%20Sponsor%20%2F%20Provider%20Partnership">chengjunyi1220@gmail.com</a></sub>
     </td>
   </tr>
 </table>
@@ -42,7 +42,7 @@ La app es gratis; los modelos cloud cobran por uso. Puedes ajustar el resultado 
 
 </div>
 
-![神☯机▪靐SHENJI v1.6 Live Stream Replays](../images/v1.6/shenjiclip-v1.6-demo.gif)
+![SHENJI剪辑 v1.6 Live Stream Replays](../images/v1.6/shenjiclip-v1.6-demo.gif)
 
 **[La última versión](https://github.com/Junyi13419/shenji-clip/releases/latest)** es la que muestra `shenjiclip --version`, con escritorio, CLI y MCP actualizados. El [registro de cambios](../CHANGELOG.md) detalla la producción automática, paginación de subtítulos, encuadre y cola de vídeos largos. Actualiza versiones anteriores.
 
@@ -186,7 +186,7 @@ Genera según formato y duración de la plataforma. Cada plataforma produce auto
 
 ### El empaquetado va incluido
 
-Douyin / Xiaohongshu usan entrevista por defecto; TikTok / Reels / Shorts, pódcast a pantalla completa. Puedes elegir el diseño vertical sin cambiar el idioma de subtítulos y texto de la plataforma. Bilibili / YouTube son horizontales. El encuadre sigue al hablante y conserva escenas sin personas. El cierre de marca está activo por defecto y se desactiva en Ajustes; el texto copiado no lleva firma 神☯机▪靐SHENJI.
+Douyin / Xiaohongshu usan entrevista por defecto; TikTok / Reels / Shorts, pódcast a pantalla completa. Puedes elegir el diseño vertical sin cambiar el idioma de subtítulos y texto de la plataforma. Bilibili / YouTube son horizontales. El encuadre sigue al hablante y conserva escenas sin personas. El cierre de marca está activo por defecto y se desactiva en Ajustes; el texto copiado no lleva firma SHENJI剪辑.
 
 ### Se queda en tu ordenador
 
@@ -295,9 +295,9 @@ Dentro de Docker, `localhost` es el contenedor. Usa una dirección del host alca
   <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><img src="../sponsors/modelgo-banner-en.jpg" alt="ModelGo" width="100%"></a>
 </p>
 
-<p>¡Gracias a <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a> por el patrocinio principal de 神☯机▪靐SHENJI! <strong>ModelGo</strong> es una pasarela unificada de modelos de IA para desarrolladores, equipos y empresas con Claude, GPT, Gemini, DeepSeek y los últimos modelos multimodales de imagen, audio y video. Compatible con protocolos OpenAI y Anthropic, <strong>99.99%</strong> de disponibilidad, soporte 24/7, facturación por llamada y límites de presupuesto.</p>
+<p>¡Gracias a <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>ModelGo</strong></a> por el patrocinio principal de SHENJI剪辑! <strong>ModelGo</strong> es una pasarela unificada de modelos de IA para desarrolladores, equipos y empresas con Claude, GPT, Gemini, DeepSeek y los últimos modelos multimodales de imagen, audio y video. Compatible con protocolos OpenAI y Anthropic, <strong>99.99%</strong> de disponibilidad, soporte 24/7, facturación por llamada y límites de presupuesto.</p>
 
-<p>🎁 Regístrate con este <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>enlace exclusivo de 神☯机▪靐SHENJI</strong></a> para obtener <strong>40% de descuento en DeepSeek V4.1 Flash</strong> y hasta <strong>$25 de bono</strong> en tu primera recarga · <a href="../MODELGO_SETUP.en.md">Guía</a></p>
+<p>🎁 Regístrate con este <a href="https://modelgo.ai/?utm_source=shenjiclip&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=shenjiclip&amp;ad_group_id=readme"><strong>enlace exclusivo de SHENJI剪辑</strong></a> para obtener <strong>40% de descuento en DeepSeek V4.1 Flash</strong> y hasta <strong>$25 de bono</strong> en tu primera recarga · <a href="../MODELGO_SETUP.en.md">Guía</a></p>
 
 <table>
   <tr>
@@ -311,18 +311,18 @@ Dentro de Docker, `localhost` es el contenedor. Usa una dirección del host alca
   </tr>
   <tr>
     <td align="center" width="140">
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><img src="../sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
-      <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI"><strong>SSY Cloud</strong></a>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><img src="../sponsors/shengsuanyun.png" alt="SSY Cloud" width="88"></a><br>
+      <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑"><strong>SSY Cloud</strong></a>
     </td>
     <td>
-      ¡Gracias a <strong>SSY Cloud (胜算云)</strong> por patrocinar 神☯机▪靐SHENJI! <strong>SSY Cloud</strong> es una pasarela todo en uno compatible con OpenAI: una sola clave API da acceso a los principales modelos de lenguaje, visión, imagen y video, con el endpoint preconfigurado en 神☯机▪靐SHENJI. Regístrate con este <a href="https://www.shengsuanyun.com/?from=神☯机▪靐SHENJI">enlace de 神☯机▪靐SHENJI</a> para recibir <strong>¥5 de crédito gratis</strong>.
+      ¡Gracias a <strong>SSY Cloud (胜算云)</strong> por patrocinar SHENJI剪辑! <strong>SSY Cloud</strong> es una pasarela todo en uno compatible con OpenAI: una sola clave API da acceso a los principales modelos de lenguaje, visión, imagen y video, con el endpoint preconfigurado en SHENJI剪辑. Regístrate con este <a href="https://www.shengsuanyun.com/?from=SHENJI剪辑">enlace de SHENJI剪辑</a> para recibir <strong>¥5 de crédito gratis</strong>.
     </td>
   </tr>
 </table>
 
 ### Infraestructura y apoyo Open Source
 
-Agradecemos a los programas open-source y para startups que impulsan la ingeniería, seguridad CI, documentación y localización global de 神☯机▪靐SHENJI:
+Agradecemos a los programas open-source y para startups que impulsan la ingeniería, seguridad CI, documentación y localización global de SHENJI剪辑:
 
 <table>
   <tr>
@@ -428,7 +428,7 @@ Revisa transcripción, conexión del modelo, FFmpeg, disco y reglas de plataform
 
 ## Contribuir
 
-Se aceptan arreglos, ejemplos, comentarios y traducciones. Si 神☯机▪靐SHENJI te sirve, un star ayuda.
+Se aceptan arreglos, ejemplos, comentarios y traducciones. Si SHENJI剪辑 te sirve, un star ayuda.
 
 - **Hablar:** [Discussions](https://github.com/Junyi13419/shenji-clip/discussions) · [Primer clip](https://github.com/Junyi13419/shenji-clip/discussions/128) · [Ideas](https://github.com/Junyi13419/shenji-clip/discussions/129)
 - **Fallos:** [formulario](https://github.com/Junyi13419/shenji-clip/issues/new/choose) con SO, versión, modelo, pasos y registros sin secretos

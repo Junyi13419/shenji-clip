@@ -2,14 +2,14 @@
 name: template-cloner
 description: >-
   将一条爆款切片参考视频（.mp4/.mov）、几张小红书/抖音截图，或风格需求描述，
-  逆向拆解并克隆成符合 神☯机▪靐SHENJI TemplateSpec v2 契约的动态成片模板包，
-  完成安全与契约校验、一键热安装到本机 神☯机▪靐SHENJI，或打包发布到 GitHub Releases catalog.json。
+  逆向拆解并克隆成符合 SHENJI剪辑 TemplateSpec v2 契约的动态成片模板包，
+  完成安全与契约校验、一键热安装到本机 SHENJI剪辑，或打包发布到 GitHub Releases catalog.json。
   当用户说「克隆这个视频样式」「扒一下这条切片模板」「做一个类似小红书/访谈风格的成片模板」时使用。
 ---
 
-# 神☯机▪靐SHENJI Template Cloner：参考视频 → 可热更新成片模板
+# SHENJI剪辑 Template Cloner：参考视频 → 可热更新成片模板
 
-把任意爆款切片样式（如小红书技术访谈、播客金句、街头快剪、双语演讲）逆向还原成**确定性、离线安全、可热更新**的 神☯机▪靐SHENJI 模板包，无需修改任何 神☯机▪靐SHENJI 源码或重新发版。
+把任意爆款切片样式（如小红书技术访谈、播客金句、街头快剪、双语演讲）逆向还原成**确定性、离线安全、可热更新**的 SHENJI剪辑 模板包，无需修改任何 SHENJI剪辑 源码或重新发版。
 
 开始写模板前，先快速查阅 [references/spec-v2-cheatsheet.md](references/spec-v2-cheatsheet.md) 里的 `TemplateSpec v2` 字段与 `window.setData` 数据结构。
 
@@ -35,7 +35,7 @@ python scripts/template_cloner.py extract-ref /path/to/shot1.png /path/to/shot2.
 
 ### 第 2 步：按 7 个维度拆解视觉语法
 
-不要凭感觉写样式，逐项把参考画面的视觉语法映射到 神☯机▪靐SHENJI 的声明式契约：
+不要凭感觉写样式，逐项把参考画面的视觉语法映射到 SHENJI剪辑 的声明式契约：
 
 1. **画布与构图（`base.framing` / `head_zone` / `zoom`）**：满屏人像（`full_face`）、画框窗口（`window`）还是方形（`square`）？镜头是缓慢推进（`creep`）还是节拍跳切（`step` + `step_window: true`）？
 2. **调色与底部暗角（`base.grade` / `base.scrim`）**：冷调、暖胶片还是高对比？底部字幕区是否需要渐变暗角衬托（用 `base.scrim` 声明，由 FFmpeg 单帧循环合成，不要在 CSS 里做大面积模糊）。
@@ -51,7 +51,7 @@ python scripts/template_cloner.py extract-ref /path/to/shot1.png /path/to/shot2.
 9. **包装引擎 v2：品牌变量 & `ACMotion` 原子动效库（`1.6.4+` 推荐）**：
    - 在 `template.yaml` 顶层声明 `variables:`（支持 `kind: color | number | boolean | select`，如 `accent_color`、`font_scale` (`S/M/L`)、`depth_enabled`），用户选中模板后即可在单行工具条实时改色/调字号/开关景深，渲染前引擎自动注入 `fill.vars`；
    - 共享 SDK `./ac-template-sdk.js` 内置 `window.ACMotion` 原子动效套件（`springPop` / `blurIn` / `clipWipe` / `kineticSlam` / `staggerIndex` / `chunkCaption` / `safeBands` / `renderVignette` / `renderGrain` / `getVar`），以及面向 GSAP 模板的 `ACMotion.bindTimeline(tl)` 确定性暂停时间轴桥接（`motion_runtime: gsap`）。
-   - 支持 `.zip` 模板包标准互传：用户可在 神☯机▪靐SHENJI 桌面端模板栏直接点击「导入模板包」导入 `.zip`，或在已安装模板下点击「导出」分享给他人。
+   - 支持 `.zip` 模板包标准互传：用户可在 SHENJI剪辑 桌面端模板栏直接点击「导入模板包」导入 `.zip`，或在已安装模板下点击「导出」分享给他人。
 
 ### 第 3 步：生成骨架并编写模板
 
@@ -75,7 +75,7 @@ python scripts/template_factory.py scaffold <slug> \
   - **时间轴字段**：`ACTemplate.moments(state)` 返回的每条 cue 起止时间字段是 `t0` / `t1`（兼容 `start` / `end`）；
   - **SVG 字体引号**：在 SVG 字符串中写 `font-family` 属性时，内部字体名用单引号（如 `var SANS = "'ACSpace', Inter, sans-serif"`），避免嵌套双引号导致 XML 静默回退为默认衬线体。
 
-### 第 4 步：自动化校验并热安装到本机 神☯机▪靐SHENJI
+### 第 4 步：自动化校验并热安装到本机 SHENJI剪辑
 
 ```bash
 python scripts/template_factory.py verify ./custom_templates/<slug>
@@ -83,11 +83,11 @@ python scripts/template_cloner.py install-local ./custom_templates/<slug>
 ```
 
 安装完成后，模板已原子写入 `<SHENJICLIP_DATA_DIR>/templates/<slug>/`：
-- 无需重启或重编桌面端，神☯机▪靐SHENJI 的风格选择器、`GET /api/v1/studio/templates`、CLI `--template <slug>` 和 MCP `list_styles` / `start_quick_output` 会立即识别并可直接出片。
+- 无需重启或重编桌面端，SHENJI剪辑 的风格选择器、`GET /api/v1/studio/templates`、CLI `--template <slug>` 和 MCP `list_styles` / `start_quick_output` 会立即识别并可直接出片。
 
 ### 第 5 步：打包并发布到云端目录（可选）
 
-要把新模板推送给所有 神☯机▪靐SHENJI 用户热更新：
+要把新模板推送给所有 SHENJI剪辑 用户热更新：
 
 ```bash
 python scripts/template_factory.py pack ./custom_templates/<slug> --out ./dist-templates

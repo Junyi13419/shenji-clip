@@ -1,4 +1,4 @@
-# 神☯机▪靐SHENJI 一句话 Prompt 配方手册（Claude Code / Cursor / Codex / Antigravity）
+# SHENJI剪辑 一句话 Prompt 配方手册（Claude Code / Cursor / Codex / Antigravity）
 
 安装 `uvx shenjiclip-mcp` 与 `npx skills add Junyi13419/shenji-clip` 后，直接在任意 Agent 对话框里复制以下一句话即可开箱跑通全流程（或直接输入 `/` 调用内置 MCP Prompt）。
 
@@ -30,7 +30,7 @@
 ## 配方 3：零 API Key 模式（复用 Claude Code / Cursor / Codex 订阅额度）
 - **内置 MCP Prompt**：`/clip_zero_api_key`
 - **直接对 Agent 说**：
-  > 「我没配 神☯机▪靐SHENJI API Key，用零 Key 模式把 `~/Movies/talk.mp4` 本地转写完，由你直接读字幕挑 4 条最抓人的观点，用 `street` 模板渲染成竖屏抖音并打包。」
+  > 「我没配 SHENJI剪辑 API Key，用零 Key 模式把 `~/Movies/talk.mp4` 本地转写完，由你直接读字幕挑 4 条最抓人的观点，用 `street` 模板渲染成竖屏抖音并打包。」
 - **工具链**：`prepare_media(source=...)`（0 LLM 调用）→ 宿主 Agent 读字幕规划 `clips` → `render_from_plan(project_id=..., clips=[...], platforms=["douyin"], template="street", export_kits=true)`
 
 ---
@@ -38,7 +38,7 @@
 ## 配方 4：参考爆款视频 → 克隆同款模板 → 套用出片
 - **内置 MCP Prompt**：`/clone_viral_style`
 - **直接对 Agent 说**：
-  > 「照着 `~/Downloads/viral_ref.mp4` 的字幕和版式克隆一套新的 神☯机▪靐SHENJI 模板，然后用这套模板把 `~/Movies/interview.mp4` 切成 3 条小红书成片。」
+  > 「照着 `~/Downloads/viral_ref.mp4` 的字幕和版式克隆一套新的 SHENJI剪辑 模板，然后用这套模板把 `~/Movies/interview.mp4` 切成 3 条小红书成片。」
 - **工具链**：调用 `skills/template-cloner/SKILL.md` 生成并热装模板 → `list_styles()` 校验 → `start_quick_output(template=新模板ID)`
 
 ---
